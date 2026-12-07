@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 263 198" width="263" height="198" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">할 수 있다</title>
+<desc id="tree-description">할 수 있다. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M131.6 34.0L56.8 64.0"/>
+<path class="edge" d="M131.6 34.0L171.4 64.0"/>
+<text class="phrase" x="131.6" y="26.0">VP</text>
+<path class="edge" d="M56.8 88.0L56.8 118.0"/>
+<text class="phrase" x="56.8" y="80.0">VP</text>
+<path class="edge" d="M56.8 142.0V157.0"/>
+<text class="pos" x="56.8" y="134.0">VERB</text>
+<text class="word" x="56.8" y="173.0">할</text>
+<path class="edge" d="M171.4 88.0L136.4 118.0"/>
+<path class="edge" d="M171.4 88.0L211.2 118.0"/>
+<text class="phrase" x="171.4" y="80.0">VP</text>
+<path class="edge" d="M136.4 142.0V157.0"/>
+<text class="pos" x="136.4" y="134.0">NOUN</text>
+<text class="word" x="136.4" y="173.0">수</text>
+<path class="edge" d="M211.2 142.0V157.0"/>
+<text class="pos" x="211.2" y="134.0">AUX</text>
+<text class="word" x="211.2" y="173.0">있다</text>
+</svg>

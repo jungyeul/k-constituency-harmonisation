@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 493 414" width="493" height="414" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">그는 모으는 것을 좋아한다 .</title>
+<desc id="tree-description">그는 모으는 것을 좋아한다 .. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M246.4 34.0L246.4 64.0"/>
+<text class="phrase" x="246.4" y="26.0">TOP</text>
+<path class="edge" d="M246.4 88.0L67.6 280.0"/>
+<path class="edge" d="M246.4 88.0L252.1 118.0"/>
+<path class="edge" d="M246.4 88.0L430.9 334.0"/>
+<text class="phrase" x="246.4" y="80.0">S</text>
+<path class="edge" d="M67.6 304.0L67.6 334.0"/>
+<text class="phrase" x="67.6" y="296.0">NP-SBJ</text>
+<path class="edge" d="M67.6 358.0V373.0"/>
+<text class="pos" x="67.6" y="350.0">PRON</text>
+<text class="word" x="67.6" y="389.0">그는</text>
+<path class="edge" d="M252.1 142.0L201.1 172.0"/>
+<path class="edge" d="M252.1 142.0L334.9 334.0"/>
+<text class="phrase" x="252.1" y="134.0">VP</text>
+<path class="edge" d="M201.1 196.0L161.3 226.0"/>
+<path class="edge" d="M201.1 196.0L244.1 334.0"/>
+<text class="phrase" x="201.1" y="188.0">NP-OBJ</text>
+<path class="edge" d="M161.3 250.0L161.3 280.0"/>
+<text class="phrase" x="161.3" y="242.0">S</text>
+<path class="edge" d="M161.3 304.0L161.3 334.0"/>
+<text class="phrase" x="161.3" y="296.0">VP</text>
+<path class="edge" d="M161.3 358.0V373.0"/>
+<text class="pos" x="161.3" y="350.0">VERB</text>
+<text class="word" x="161.3" y="389.0">모으는</text>
+<path class="edge" d="M244.1 358.0V373.0"/>
+<text class="pos" x="244.1" y="350.0">NOUN</text>
+<text class="word" x="244.1" y="389.0">것을</text>
+<path class="edge" d="M334.9 358.0V373.0"/>
+<text class="pos" x="334.9" y="350.0">VERB</text>
+<text class="word" x="334.9" y="389.0">좋아한다</text>
+<path class="edge" d="M430.9 358.0V373.0"/>
+<text class="pos" x="430.9" y="350.0">PUNCT</text>
+<text class="word" x="430.9" y="389.0">.</text>
+</svg>

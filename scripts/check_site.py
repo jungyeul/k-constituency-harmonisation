@@ -11,7 +11,7 @@ import xml.etree.ElementTree as ET
 from trees import parse
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = ROOT / 'docs'
+SITE = ROOT
 
 
 class Page(HTMLParser):
@@ -89,8 +89,7 @@ def main():
         for node in svg.findall('s:text', ns):
             assert 0 < float(node.get('x')) < float(svg.get('width')), ex['id']
             assert 0 < float(node.get('y')) < float(svg.get('height')), ex['id']
-    for ext in ('pdf', 'tex'):
-        assert (ROOT / 'source' / f'guidelines.{ext}').read_bytes() == (SITE / 'downloads' / f'guidelines.{ext}').read_bytes()
+    assert (SITE / 'source/guidelines.pdf').read_bytes().startswith(b'%PDF-')
     assert sha256((ROOT / 'source/guidelines.tex').read_bytes()).hexdigest() == manifest['source_sha256']
     print('Checked 81 pages, all local links and anchors, 88 exact trees, source downloads and current-guideline prose.')
 

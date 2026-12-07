@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 489 414" width="489" height="414" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">그에게는 모순된 일면이 있다 .</title>
+<desc id="tree-description">그에게는 모순된 일면이 있다 .. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M244.6 34.0L244.6 64.0"/>
+<text class="phrase" x="244.6" y="26.0">TOP</text>
+<path class="edge" d="M244.6 88.0L72.8 280.0"/>
+<path class="edge" d="M244.6 88.0L255.5 118.0"/>
+<path class="edge" d="M244.6 88.0L427.3 334.0"/>
+<text class="phrase" x="244.6" y="80.0">S</text>
+<path class="edge" d="M72.8 304.0L72.8 334.0"/>
+<text class="phrase" x="72.8" y="296.0">NP-COMP</text>
+<path class="edge" d="M72.8 358.0V373.0"/>
+<text class="pos" x="72.8" y="350.0">PRON</text>
+<text class="word" x="72.8" y="389.0">그에게는</text>
+<path class="edge" d="M255.5 142.0L214.7 172.0"/>
+<path class="edge" d="M255.5 142.0L341.5 280.0"/>
+<text class="phrase" x="255.5" y="134.0">S</text>
+<path class="edge" d="M214.7 196.0L171.7 226.0"/>
+<path class="edge" d="M214.7 196.0L257.7 334.0"/>
+<text class="phrase" x="214.7" y="188.0">NP-SBJ</text>
+<path class="edge" d="M171.7 250.0L171.7 280.0"/>
+<text class="phrase" x="171.7" y="242.0">S</text>
+<path class="edge" d="M171.7 304.0L171.7 334.0"/>
+<text class="phrase" x="171.7" y="296.0">VP</text>
+<path class="edge" d="M171.7 358.0V373.0"/>
+<text class="pos" x="171.7" y="350.0">VERB</text>
+<text class="word" x="171.7" y="389.0">모순된</text>
+<path class="edge" d="M257.7 358.0V373.0"/>
+<text class="pos" x="257.7" y="350.0">NOUN</text>
+<text class="word" x="257.7" y="389.0">일면이</text>
+<path class="edge" d="M341.5 304.0L341.5 334.0"/>
+<text class="phrase" x="341.5" y="296.0">ADJP</text>
+<path class="edge" d="M341.5 358.0V373.0"/>
+<text class="pos" x="341.5" y="350.0">ADJ</text>
+<text class="word" x="341.5" y="389.0">있다</text>
+<path class="edge" d="M427.3 358.0V373.0"/>
+<text class="pos" x="427.3" y="350.0">PUNCT</text>
+<text class="word" x="427.3" y="389.0">.</text>
+</svg>

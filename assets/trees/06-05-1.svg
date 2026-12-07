@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 455 468" width="455" height="468" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">미국 경제의 과열을 막기 위해</title>
+<desc id="tree-description">미국 경제의 과열을 막기 위해. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M227.6 34.0L227.6 64.0"/>
+<text class="phrase" x="227.6" y="26.0">ADVP</text>
+<path class="edge" d="M227.6 88.0L227.6 118.0"/>
+<text class="phrase" x="227.6" y="80.0">S</text>
+<path class="edge" d="M227.6 142.0L187.8 172.0"/>
+<path class="edge" d="M227.6 142.0L398.4 388.0"/>
+<text class="phrase" x="227.6" y="134.0">VP</text>
+<path class="edge" d="M187.8 196.0L187.8 226.0"/>
+<text class="phrase" x="187.8" y="188.0">S-OBJ</text>
+<path class="edge" d="M187.8 250.0L148.0 280.0"/>
+<path class="edge" d="M187.8 250.0L318.8 388.0"/>
+<text class="phrase" x="187.8" y="242.0">VP</text>
+<path class="edge" d="M148.0 304.0L105.0 334.0"/>
+<path class="edge" d="M148.0 304.0L236.0 334.0"/>
+<text class="phrase" x="148.0" y="296.0">NP-OBJ</text>
+<path class="edge" d="M105.0 358.0L62.0 388.0"/>
+<path class="edge" d="M105.0 358.0L150.0 388.0"/>
+<text class="phrase" x="105.0" y="350.0">NP</text>
+<path class="edge" d="M62.0 412.0V427.0"/>
+<text class="pos" x="62.0" y="404.0">PROPN</text>
+<text class="word" x="62.0" y="443.0">미국</text>
+<path class="edge" d="M150.0 412.0V427.0"/>
+<text class="pos" x="150.0" y="404.0">NOUN</text>
+<text class="word" x="150.0" y="443.0">경제의</text>
+<path class="edge" d="M236.0 358.0L236.0 388.0"/>
+<text class="phrase" x="236.0" y="350.0">NP</text>
+<path class="edge" d="M236.0 412.0V427.0"/>
+<text class="pos" x="236.0" y="404.0">NOUN</text>
+<text class="word" x="236.0" y="443.0">과열을</text>
+<path class="edge" d="M318.8 412.0V427.0"/>
+<text class="pos" x="318.8" y="404.0">NOUN</text>
+<text class="word" x="318.8" y="443.0">막기</text>
+<path class="edge" d="M398.4 412.0V427.0"/>
+<text class="pos" x="398.4" y="404.0">VERB</text>
+<text class="word" x="398.4" y="443.0">위해</text>
+</svg>

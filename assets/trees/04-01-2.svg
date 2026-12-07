@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 294 252" width="294" height="252" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">내가 쓴 책을</title>
+<desc id="tree-description">내가 쓴 책을. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M147.2 34.0L107.4 64.0"/>
+<path class="edge" d="M147.2 34.0L237.7 172.0"/>
+<text class="phrase" x="147.2" y="26.0">NP</text>
+<path class="edge" d="M107.4 88.0L67.6 118.0"/>
+<path class="edge" d="M107.4 88.0L158.1 118.0"/>
+<text class="phrase" x="107.4" y="80.0">S</text>
+<path class="edge" d="M67.6 142.0L67.6 172.0"/>
+<text class="phrase" x="67.6" y="134.0">NP-SBJ</text>
+<path class="edge" d="M67.6 196.0V211.0"/>
+<text class="pos" x="67.6" y="188.0">PRON</text>
+<text class="word" x="67.6" y="227.0">내가</text>
+<path class="edge" d="M158.1 142.0L158.1 172.0"/>
+<text class="phrase" x="158.1" y="134.0">VP</text>
+<path class="edge" d="M158.1 196.0V211.0"/>
+<text class="pos" x="158.1" y="188.0">VERB</text>
+<text class="word" x="158.1" y="227.0">쓴</text>
+<path class="edge" d="M237.7 196.0V211.0"/>
+<text class="pos" x="237.7" y="188.0">NOUN</text>
+<text class="word" x="237.7" y="227.0">책을</text>
+</svg>

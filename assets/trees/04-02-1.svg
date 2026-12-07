@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 369 306" width="369" height="306" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">안네의 가족이 살던 집</title>
+<desc id="tree-description">안네의 가족이 살던 집. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M184.6 34.0L144.8 64.0"/>
+<path class="edge" d="M184.6 34.0L312.4 226.0"/>
+<text class="phrase" x="184.6" y="26.0">NP</text>
+<path class="edge" d="M144.8 88.0L105.0 118.0"/>
+<path class="edge" d="M144.8 88.0L232.8 172.0"/>
+<text class="phrase" x="144.8" y="80.0">S</text>
+<path class="edge" d="M105.0 142.0L62.0 172.0"/>
+<path class="edge" d="M105.0 142.0L150.0 226.0"/>
+<text class="phrase" x="105.0" y="134.0">NP-SBJ</text>
+<path class="edge" d="M62.0 196.0L62.0 226.0"/>
+<text class="phrase" x="62.0" y="188.0">NP</text>
+<path class="edge" d="M62.0 250.0V265.0"/>
+<text class="pos" x="62.0" y="242.0">PROPN</text>
+<text class="word" x="62.0" y="281.0">안네의</text>
+<path class="edge" d="M150.0 250.0V265.0"/>
+<text class="pos" x="150.0" y="242.0">NOUN</text>
+<text class="word" x="150.0" y="281.0">가족이</text>
+<path class="edge" d="M232.8 196.0L232.8 226.0"/>
+<text class="phrase" x="232.8" y="188.0">VP</text>
+<path class="edge" d="M232.8 250.0V265.0"/>
+<text class="pos" x="232.8" y="242.0">VERB</text>
+<text class="word" x="232.8" y="281.0">살던</text>
+<path class="edge" d="M312.4 250.0V265.0"/>
+<text class="pos" x="312.4" y="242.0">NOUN</text>
+<text class="word" x="312.4" y="281.0">집</text>
+</svg>

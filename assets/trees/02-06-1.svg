@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 497 306" width="497" height="306" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">긴자의 밤은 내가 다스린다 .</title>
+<desc id="tree-description">긴자의 밤은 내가 다스린다 .. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M248.4 34.0L248.4 64.0"/>
+<text class="phrase" x="248.4" y="26.0">TOP</text>
+<path class="edge" d="M248.4 88.0L101.8 118.0"/>
+<path class="edge" d="M248.4 88.0L237.2 172.0"/>
+<path class="edge" d="M248.4 88.0L338.9 172.0"/>
+<path class="edge" d="M248.4 88.0L434.9 226.0"/>
+<text class="phrase" x="248.4" y="80.0">S</text>
+<path class="edge" d="M101.8 142.0L62.0 172.0"/>
+<path class="edge" d="M101.8 142.0L146.8 226.0"/>
+<text class="phrase" x="101.8" y="134.0">NP-OBJ</text>
+<path class="edge" d="M62.0 196.0L62.0 226.0"/>
+<text class="phrase" x="62.0" y="188.0">NP</text>
+<path class="edge" d="M62.0 250.0V265.0"/>
+<text class="pos" x="62.0" y="242.0">PROPN</text>
+<text class="word" x="62.0" y="281.0">긴자의</text>
+<path class="edge" d="M146.8 250.0V265.0"/>
+<text class="pos" x="146.8" y="242.0">NOUN</text>
+<text class="word" x="146.8" y="281.0">밤은</text>
+<path class="edge" d="M237.2 196.0L237.2 226.0"/>
+<text class="phrase" x="237.2" y="188.0">NP-SBJ</text>
+<path class="edge" d="M237.2 250.0V265.0"/>
+<text class="pos" x="237.2" y="242.0">PRON</text>
+<text class="word" x="237.2" y="281.0">내가</text>
+<path class="edge" d="M338.9 196.0L338.9 226.0"/>
+<text class="phrase" x="338.9" y="188.0">VP</text>
+<path class="edge" d="M338.9 250.0V265.0"/>
+<text class="pos" x="338.9" y="242.0">VERB</text>
+<text class="word" x="338.9" y="281.0">다스린다</text>
+<path class="edge" d="M434.9 250.0V265.0"/>
+<text class="pos" x="434.9" y="242.0">PUNCT</text>
+<text class="word" x="434.9" y="281.0">.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 306" width="460" height="306" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">그 쪽이 마음이 편했다 .</title>
+<desc id="tree-description">그 쪽이 마음이 편했다 .. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M230.0 34.0L230.0 64.0"/>
+<text class="phrase" x="230.0" y="26.0">TOP</text>
+<path class="edge" d="M230.0 88.0L91.4 172.0"/>
+<path class="edge" d="M230.0 88.0L259.4 118.0"/>
+<path class="edge" d="M230.0 88.0L398.1 226.0"/>
+<text class="phrase" x="230.0" y="80.0">S</text>
+<path class="edge" d="M91.4 196.0L51.6 226.0"/>
+<path class="edge" d="M91.4 196.0L126.0 226.0"/>
+<text class="phrase" x="91.4" y="188.0">NP-SBJ</text>
+<path class="edge" d="M51.6 250.0V265.0"/>
+<text class="pos" x="51.6" y="242.0">DET</text>
+<text class="word" x="51.6" y="281.0">그</text>
+<path class="edge" d="M126.0 250.0V265.0"/>
+<text class="pos" x="126.0" y="242.0">NOUN</text>
+<text class="word" x="126.0" y="281.0">쪽이</text>
+<path class="edge" d="M259.4 142.0L216.4 172.0"/>
+<path class="edge" d="M259.4 142.0L310.1 172.0"/>
+<text class="phrase" x="259.4" y="134.0">S</text>
+<path class="edge" d="M216.4 196.0L216.4 226.0"/>
+<text class="phrase" x="216.4" y="188.0">NP-SBJ</text>
+<path class="edge" d="M216.4 250.0V265.0"/>
+<text class="pos" x="216.4" y="242.0">NOUN</text>
+<text class="word" x="216.4" y="281.0">마음이</text>
+<path class="edge" d="M310.1 196.0L310.1 226.0"/>
+<text class="phrase" x="310.1" y="188.0">ADJP</text>
+<path class="edge" d="M310.1 250.0V265.0"/>
+<text class="pos" x="310.1" y="242.0">ADJ</text>
+<text class="word" x="310.1" y="281.0">편했다</text>
+<path class="edge" d="M398.1 250.0V265.0"/>
+<text class="pos" x="398.1" y="242.0">PUNCT</text>
+<text class="word" x="398.1" y="281.0">.</text>
+</svg>

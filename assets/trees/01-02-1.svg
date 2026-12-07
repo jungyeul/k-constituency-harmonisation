@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 413 306" width="413" height="306" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">그는 눈을 감았다 .</title>
+<desc id="tree-description">그는 눈을 감았다 .. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M206.3 34.0L206.3 64.0"/>
+<text class="phrase" x="206.3" y="26.0">TOP</text>
+<path class="edge" d="M206.3 88.0L67.6 172.0"/>
+<path class="edge" d="M206.3 88.0L211.9 118.0"/>
+<path class="edge" d="M206.3 88.0L350.6 226.0"/>
+<text class="phrase" x="206.3" y="80.0">S</text>
+<path class="edge" d="M67.6 196.0L67.6 226.0"/>
+<text class="phrase" x="67.6" y="188.0">NP-SBJ</text>
+<path class="edge" d="M67.6 250.0V265.0"/>
+<text class="pos" x="67.6" y="242.0">PRON</text>
+<text class="word" x="67.6" y="281.0">그는</text>
+<path class="edge" d="M211.9 142.0L168.9 172.0"/>
+<path class="edge" d="M211.9 142.0L262.6 226.0"/>
+<text class="phrase" x="211.9" y="134.0">VP</text>
+<path class="edge" d="M168.9 196.0L168.9 226.0"/>
+<text class="phrase" x="168.9" y="188.0">NP-OBJ</text>
+<path class="edge" d="M168.9 250.0V265.0"/>
+<text class="pos" x="168.9" y="242.0">NOUN</text>
+<text class="word" x="168.9" y="281.0">눈을</text>
+<path class="edge" d="M262.6 250.0V265.0"/>
+<text class="pos" x="262.6" y="242.0">VERB</text>
+<text class="word" x="262.6" y="281.0">감았다</text>
+<path class="edge" d="M350.6 250.0V265.0"/>
+<text class="pos" x="350.6" y="242.0">PUNCT</text>
+<text class="word" x="350.6" y="281.0">.</text>
+</svg>

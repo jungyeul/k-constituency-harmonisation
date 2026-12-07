@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 463 198" width="463" height="198" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">&quot; 오늘 밤 ? &quot;</title>
+<desc id="tree-description">&quot; 오늘 밤 ? &quot;. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M231.6 34.0L231.6 64.0"/>
+<text class="phrase" x="231.6" y="26.0">TOP</text>
+<path class="edge" d="M231.6 88.0L62.0 118.0"/>
+<path class="edge" d="M231.6 88.0L146.8 118.0"/>
+<path class="edge" d="M231.6 88.0L226.4 118.0"/>
+<path class="edge" d="M231.6 88.0L311.2 118.0"/>
+<path class="edge" d="M231.6 88.0L401.2 118.0"/>
+<text class="phrase" x="231.6" y="80.0">NP</text>
+<path class="edge" d="M62.0 142.0V157.0"/>
+<text class="pos" x="62.0" y="134.0">PUNCT</text>
+<text class="word" x="62.0" y="173.0">&quot;</text>
+<path class="edge" d="M146.8 142.0V157.0"/>
+<text class="pos" x="146.8" y="134.0">NOUN</text>
+<text class="word" x="146.8" y="173.0">오늘</text>
+<path class="edge" d="M226.4 142.0V157.0"/>
+<text class="pos" x="226.4" y="134.0">NOUN</text>
+<text class="word" x="226.4" y="173.0">밤</text>
+<path class="edge" d="M311.2 142.0V157.0"/>
+<text class="pos" x="311.2" y="134.0">PUNCT</text>
+<text class="word" x="311.2" y="173.0">?</text>
+<path class="edge" d="M401.2 142.0V157.0"/>
+<text class="pos" x="401.2" y="134.0">PUNCT</text>
+<text class="word" x="401.2" y="173.0">&quot;</text>
+</svg>

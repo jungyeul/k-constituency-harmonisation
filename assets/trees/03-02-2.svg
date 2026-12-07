@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 198" width="390" height="198" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">피렌체의 거의 모든 관광지를</title>
+<desc id="tree-description">피렌체의 거의 모든 관광지를. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M194.8 34.0L68.0 64.0"/>
+<path class="edge" d="M194.8 34.0L159.8 64.0"/>
+<path class="edge" d="M194.8 34.0L235.6 118.0"/>
+<path class="edge" d="M194.8 34.0L321.6 118.0"/>
+<text class="phrase" x="194.8" y="26.0">NP-OBJ</text>
+<path class="edge" d="M68.0 88.0L68.0 118.0"/>
+<text class="phrase" x="68.0" y="80.0">NP</text>
+<path class="edge" d="M68.0 142.0V157.0"/>
+<text class="pos" x="68.0" y="134.0">PROPN</text>
+<text class="word" x="68.0" y="173.0">피렌체의</text>
+<path class="edge" d="M159.8 88.0L159.8 118.0"/>
+<text class="phrase" x="159.8" y="80.0">ADVP</text>
+<path class="edge" d="M159.8 142.0V157.0"/>
+<text class="pos" x="159.8" y="134.0">ADV</text>
+<text class="word" x="159.8" y="173.0">거의</text>
+<path class="edge" d="M235.6 142.0V157.0"/>
+<text class="pos" x="235.6" y="134.0">DET</text>
+<text class="word" x="235.6" y="173.0">모든</text>
+<path class="edge" d="M321.6 142.0V157.0"/>
+<text class="pos" x="321.6" y="134.0">NOUN</text>
+<text class="word" x="321.6" y="173.0">관광지를</text>
+</svg>

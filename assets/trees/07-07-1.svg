@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 552 414" width="552" height="414" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">여분의 쌀을 대여해 달라고 요청을 하는</title>
+<desc id="tree-description">여분의 쌀을 대여해 달라고 요청을 하는. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M276.2 34.0L185.8 64.0"/>
+<path class="edge" d="M276.2 34.0L445.0 226.0"/>
+<text class="phrase" x="276.2" y="26.0">VP</text>
+<path class="edge" d="M185.8 88.0L185.8 118.0"/>
+<text class="phrase" x="185.8" y="80.0">S-COMP</text>
+<path class="edge" d="M185.8 142.0L142.8 172.0"/>
+<path class="edge" d="M185.8 142.0L311.6 334.0"/>
+<text class="phrase" x="185.8" y="134.0">VP</text>
+<path class="edge" d="M142.8 196.0L99.8 226.0"/>
+<path class="edge" d="M142.8 196.0L225.6 334.0"/>
+<text class="phrase" x="142.8" y="188.0">VP</text>
+<path class="edge" d="M99.8 250.0L60.0 280.0"/>
+<path class="edge" d="M99.8 250.0L142.8 280.0"/>
+<text class="phrase" x="99.8" y="242.0">NP-OBJ</text>
+<path class="edge" d="M60.0 304.0L60.0 334.0"/>
+<text class="phrase" x="60.0" y="296.0">NP</text>
+<path class="edge" d="M60.0 358.0V373.0"/>
+<text class="pos" x="60.0" y="350.0">NOUN</text>
+<text class="word" x="60.0" y="389.0">여분의</text>
+<path class="edge" d="M142.8 304.0L142.8 334.0"/>
+<text class="phrase" x="142.8" y="296.0">NP</text>
+<path class="edge" d="M142.8 358.0V373.0"/>
+<text class="pos" x="142.8" y="350.0">NOUN</text>
+<text class="word" x="142.8" y="389.0">쌀을</text>
+<path class="edge" d="M225.6 358.0V373.0"/>
+<text class="pos" x="225.6" y="350.0">VERB</text>
+<text class="word" x="225.6" y="389.0">대여해</text>
+<path class="edge" d="M311.6 358.0V373.0"/>
+<text class="pos" x="311.6" y="350.0">AUX</text>
+<text class="word" x="311.6" y="389.0">달라고</text>
+<path class="edge" d="M445.0 250.0L405.2 280.0"/>
+<path class="edge" d="M445.0 250.0L495.7 334.0"/>
+<text class="phrase" x="445.0" y="242.0">VP</text>
+<path class="edge" d="M405.2 304.0L405.2 334.0"/>
+<text class="phrase" x="405.2" y="296.0">NP-OBJ</text>
+<path class="edge" d="M405.2 358.0V373.0"/>
+<text class="pos" x="405.2" y="350.0">NOUN</text>
+<text class="word" x="405.2" y="389.0">요청을</text>
+<path class="edge" d="M495.7 358.0V373.0"/>
+<text class="pos" x="495.7" y="350.0">VERB</text>
+<text class="word" x="495.7" y="389.0">하는</text>
+</svg>

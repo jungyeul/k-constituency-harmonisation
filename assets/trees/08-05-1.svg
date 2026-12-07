@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 252" width="440" height="252" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">나 혼자 달랑 남게 되었다</title>
+<desc id="tree-description">나 혼자 달랑 남게 되었다. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M220.2 34.0L96.6 64.0"/>
+<path class="edge" d="M220.2 34.0L299.8 64.0"/>
+<text class="phrase" x="220.2" y="26.0">S</text>
+<path class="edge" d="M96.6 88.0L56.8 118.0"/>
+<path class="edge" d="M96.6 88.0L136.4 172.0"/>
+<text class="phrase" x="96.6" y="80.0">NP-SBJ</text>
+<path class="edge" d="M56.8 142.0L56.8 172.0"/>
+<text class="phrase" x="56.8" y="134.0">NP</text>
+<path class="edge" d="M56.8 196.0V211.0"/>
+<text class="pos" x="56.8" y="188.0">PRON</text>
+<text class="word" x="56.8" y="227.0">나</text>
+<path class="edge" d="M136.4 196.0V211.0"/>
+<text class="pos" x="136.4" y="188.0">NOUN</text>
+<text class="word" x="136.4" y="227.0">혼자</text>
+<path class="edge" d="M299.8 88.0L217.0 118.0"/>
+<path class="edge" d="M299.8 88.0L297.6 118.0"/>
+<path class="edge" d="M299.8 88.0L380.4 172.0"/>
+<text class="phrase" x="299.8" y="80.0">VP</text>
+<path class="edge" d="M217.0 142.0L217.0 172.0"/>
+<text class="phrase" x="217.0" y="134.0">ADVP</text>
+<path class="edge" d="M217.0 196.0V211.0"/>
+<text class="pos" x="217.0" y="188.0">ADV</text>
+<text class="word" x="217.0" y="227.0">달랑</text>
+<path class="edge" d="M297.6 142.0L297.6 172.0"/>
+<text class="phrase" x="297.6" y="134.0">VP</text>
+<path class="edge" d="M297.6 196.0V211.0"/>
+<text class="pos" x="297.6" y="188.0">VERB</text>
+<text class="word" x="297.6" y="227.0">남게</text>
+<path class="edge" d="M380.4 196.0V211.0"/>
+<text class="pos" x="380.4" y="188.0">VERB</text>
+<text class="word" x="380.4" y="227.0">되었다</text>
+</svg>

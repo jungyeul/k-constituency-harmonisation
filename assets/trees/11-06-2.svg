@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1015 414" width="1015" height="414" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">1 각지로부터 온 동학접장 및 교도 천여 명 삼례역에 집결 .</title>
+<desc id="tree-description">1 각지로부터 온 동학접장 및 교도 천여 명 삼례역에 집결 .. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M507.4 34.0L507.4 64.0"/>
+<text class="phrase" x="507.4" y="26.0">TOP</text>
+<path class="edge" d="M507.4 88.0L52.6 280.0"/>
+<path class="edge" d="M507.4 88.0L402.4 118.0"/>
+<path class="edge" d="M507.4 88.0L812.2 226.0"/>
+<path class="edge" d="M507.4 88.0L952.9 334.0"/>
+<text class="phrase" x="507.4" y="80.0">S</text>
+<path class="edge" d="M52.6 304.0L52.6 334.0"/>
+<text class="phrase" x="52.6" y="296.0">LST</text>
+<path class="edge" d="M52.6 358.0V373.0"/>
+<text class="pos" x="52.6" y="350.0">NUM</text>
+<text class="word" x="52.6" y="389.0">1</text>
+<path class="edge" d="M402.4 142.0L147.2 334.0"/>
+<path class="edge" d="M402.4 142.0L246.0 334.0"/>
+<path class="edge" d="M402.4 142.0L501.2 172.0"/>
+<text class="phrase" x="402.4" y="134.0">NP-SBJ</text>
+<path class="edge" d="M147.2 358.0V373.0"/>
+<text class="pos" x="147.2" y="350.0">NOUN</text>
+<text class="word" x="147.2" y="389.0">각지로부터</text>
+<path class="edge" d="M246.0 358.0V373.0"/>
+<text class="pos" x="246.0" y="350.0">VERB</text>
+<text class="word" x="246.0" y="389.0">온</text>
+<path class="edge" d="M501.2 196.0L421.6 280.0"/>
+<path class="edge" d="M501.2 196.0L637.0 226.0"/>
+<text class="phrase" x="501.2" y="188.0">NP</text>
+<path class="edge" d="M421.6 304.0L336.8 334.0"/>
+<path class="edge" d="M421.6 304.0L432.8 334.0"/>
+<path class="edge" d="M421.6 304.0L517.6 334.0"/>
+<text class="phrase" x="421.6" y="296.0">NP</text>
+<path class="edge" d="M336.8 358.0V373.0"/>
+<text class="pos" x="336.8" y="350.0">NOUN</text>
+<text class="word" x="336.8" y="389.0">동학접장</text>
+<path class="edge" d="M432.8 358.0V373.0"/>
+<text class="pos" x="432.8" y="350.0">CCONJ</text>
+<text class="word" x="432.8" y="389.0">및</text>
+<path class="edge" d="M517.6 358.0V373.0"/>
+<text class="pos" x="517.6" y="350.0">NOUN</text>
+<text class="word" x="517.6" y="389.0">교도</text>
+<path class="edge" d="M637.0 250.0L597.2 280.0"/>
+<path class="edge" d="M637.0 250.0L676.8 334.0"/>
+<text class="phrase" x="637.0" y="242.0">NP</text>
+<path class="edge" d="M597.2 304.0L597.2 334.0"/>
+<text class="phrase" x="597.2" y="296.0">NP</text>
+<path class="edge" d="M597.2 358.0V373.0"/>
+<text class="pos" x="597.2" y="350.0">NOUN</text>
+<text class="word" x="597.2" y="389.0">천여</text>
+<path class="edge" d="M676.8 358.0V373.0"/>
+<text class="pos" x="676.8" y="350.0">NOUN</text>
+<text class="word" x="676.8" y="389.0">명</text>
+<path class="edge" d="M812.2 250.0L772.4 280.0"/>
+<path class="edge" d="M812.2 250.0L868.1 334.0"/>
+<text class="phrase" x="812.2" y="242.0">VP</text>
+<path class="edge" d="M772.4 304.0L772.4 334.0"/>
+<text class="phrase" x="772.4" y="296.0">NP-COMP</text>
+<path class="edge" d="M772.4 358.0V373.0"/>
+<text class="pos" x="772.4" y="350.0">PROPN</text>
+<text class="word" x="772.4" y="389.0">삼례역에</text>
+<path class="edge" d="M868.1 358.0V373.0"/>
+<text class="pos" x="868.1" y="350.0">NOUN</text>
+<text class="word" x="868.1" y="389.0">집결</text>
+<path class="edge" d="M952.9 358.0V373.0"/>
+<text class="pos" x="952.9" y="350.0">PUNCT</text>
+<text class="word" x="952.9" y="389.0">.</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 911 414" width="911" height="414" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">나는 여러분에게 한국에 투자하기를 자신 있게 권하고 싶다 .</title>
+<desc id="tree-description">나는 여러분에게 한국에 투자하기를 자신 있게 권하고 싶다 .. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M455.3 34.0L455.3 64.0"/>
+<text class="phrase" x="455.3" y="26.0">TOP</text>
+<path class="edge" d="M455.3 88.0L67.6 280.0"/>
+<path class="edge" d="M455.3 88.0L461.0 118.0"/>
+<path class="edge" d="M455.3 88.0L848.6 334.0"/>
+<text class="phrase" x="455.3" y="80.0">S</text>
+<path class="edge" d="M67.6 304.0L67.6 334.0"/>
+<text class="phrase" x="67.6" y="296.0">NP-SBJ</text>
+<path class="edge" d="M67.6 358.0V373.0"/>
+<text class="pos" x="67.6" y="350.0">PRON</text>
+<text class="word" x="67.6" y="389.0">나는</text>
+<path class="edge" d="M461.0 142.0L177.3 280.0"/>
+<path class="edge" d="M461.0 142.0L351.1 172.0"/>
+<path class="edge" d="M461.0 142.0L556.8 226.0"/>
+<path class="edge" d="M461.0 142.0L690.6 280.0"/>
+<path class="edge" d="M461.0 142.0L768.6 334.0"/>
+<text class="phrase" x="461.0" y="134.0">ADJP</text>
+<path class="edge" d="M177.3 304.0L177.3 334.0"/>
+<text class="phrase" x="177.3" y="296.0">NP-COMP</text>
+<path class="edge" d="M177.3 358.0V373.0"/>
+<text class="pos" x="177.3" y="350.0">PRON</text>
+<text class="word" x="177.3" y="389.0">여러분에게</text>
+<path class="edge" d="M351.1 196.0L351.1 226.0"/>
+<text class="phrase" x="351.1" y="188.0">S-OBJ</text>
+<path class="edge" d="M351.1 250.0L292.1 280.0"/>
+<path class="edge" d="M351.1 250.0L407.0 334.0"/>
+<text class="phrase" x="351.1" y="242.0">VP</text>
+<path class="edge" d="M292.1 304.0L292.1 334.0"/>
+<text class="phrase" x="292.1" y="296.0">NP-COMP</text>
+<path class="edge" d="M292.1 358.0V373.0"/>
+<text class="pos" x="292.1" y="350.0">PROPN</text>
+<text class="word" x="292.1" y="389.0">한국에</text>
+<path class="edge" d="M407.0 358.0V373.0"/>
+<text class="pos" x="407.0" y="350.0">NOUN</text>
+<text class="word" x="407.0" y="389.0">투자하기를</text>
+<path class="edge" d="M556.8 250.0L521.8 280.0"/>
+<path class="edge" d="M556.8 250.0L612.6 334.0"/>
+<text class="phrase" x="556.8" y="242.0">ADVP</text>
+<path class="edge" d="M521.8 304.0L521.8 334.0"/>
+<text class="phrase" x="521.8" y="296.0">NP-COMP</text>
+<path class="edge" d="M521.8 358.0V373.0"/>
+<text class="pos" x="521.8" y="350.0">NOUN</text>
+<text class="word" x="521.8" y="389.0">자신</text>
+<path class="edge" d="M612.6 358.0V373.0"/>
+<text class="pos" x="612.6" y="350.0">ADJ</text>
+<text class="word" x="612.6" y="389.0">있게</text>
+<path class="edge" d="M690.6 304.0L690.6 334.0"/>
+<text class="phrase" x="690.6" y="296.0">VP</text>
+<path class="edge" d="M690.6 358.0V373.0"/>
+<text class="pos" x="690.6" y="350.0">VERB</text>
+<text class="word" x="690.6" y="389.0">권하고</text>
+<path class="edge" d="M768.6 358.0V373.0"/>
+<text class="pos" x="768.6" y="350.0">AUX</text>
+<text class="word" x="768.6" y="389.0">싶다</text>
+<path class="edge" d="M848.6 358.0V373.0"/>
+<text class="pos" x="848.6" y="350.0">PUNCT</text>
+<text class="word" x="848.6" y="389.0">.</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 306" width="770" height="306" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">어린이 채널의 경우는 광고와 영화제작사의 참여가 주목할 만하다</title>
+<desc id="tree-description">어린이 채널의 경우는 광고와 영화제작사의 참여가 주목할 만하다. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M385.0 34.0L146.0 64.0"/>
+<path class="edge" d="M385.0 34.0L428.0 64.0"/>
+<path class="edge" d="M385.0 34.0L667.0 118.0"/>
+<text class="phrase" x="385.0" y="26.0">S</text>
+<path class="edge" d="M146.0 88.0L103.0 118.0"/>
+<path class="edge" d="M146.0 88.0L232.0 226.0"/>
+<text class="phrase" x="146.0" y="80.0">NP-ADV</text>
+<path class="edge" d="M103.0 142.0L60.0 172.0"/>
+<path class="edge" d="M103.0 142.0L146.0 226.0"/>
+<text class="phrase" x="103.0" y="134.0">NP</text>
+<path class="edge" d="M60.0 196.0L60.0 226.0"/>
+<text class="phrase" x="60.0" y="188.0">NP</text>
+<path class="edge" d="M60.0 250.0V265.0"/>
+<text class="pos" x="60.0" y="242.0">NOUN</text>
+<text class="word" x="60.0" y="281.0">어린이</text>
+<path class="edge" d="M146.0 250.0V265.0"/>
+<text class="pos" x="146.0" y="242.0">NOUN</text>
+<text class="word" x="146.0" y="281.0">채널의</text>
+<path class="edge" d="M232.0 250.0V265.0"/>
+<text class="pos" x="232.0" y="242.0">NOUN</text>
+<text class="word" x="232.0" y="281.0">경우는</text>
+<path class="edge" d="M428.0 88.0L385.0 118.0"/>
+<path class="edge" d="M428.0 88.0L538.0 226.0"/>
+<text class="phrase" x="428.0" y="80.0">NP-SBJ</text>
+<path class="edge" d="M385.0 142.0L318.0 172.0"/>
+<path class="edge" d="M385.0 142.0L428.0 226.0"/>
+<text class="phrase" x="385.0" y="134.0">NP</text>
+<path class="edge" d="M318.0 196.0L318.0 226.0"/>
+<text class="phrase" x="318.0" y="188.0">NP</text>
+<path class="edge" d="M318.0 250.0V265.0"/>
+<text class="pos" x="318.0" y="242.0">NOUN</text>
+<text class="word" x="318.0" y="281.0">광고와</text>
+<path class="edge" d="M428.0 250.0V265.0"/>
+<text class="pos" x="428.0" y="242.0">NOUN</text>
+<text class="word" x="428.0" y="281.0">영화제작사의</text>
+<path class="edge" d="M538.0 250.0V265.0"/>
+<text class="pos" x="538.0" y="242.0">NOUN</text>
+<text class="word" x="538.0" y="281.0">참여가</text>
+<path class="edge" d="M667.0 142.0L624.0 172.0"/>
+<path class="edge" d="M667.0 142.0L710.0 226.0"/>
+<text class="phrase" x="667.0" y="134.0">ADJP</text>
+<path class="edge" d="M624.0 196.0L624.0 226.0"/>
+<text class="phrase" x="624.0" y="188.0">VP</text>
+<path class="edge" d="M624.0 250.0V265.0"/>
+<text class="pos" x="624.0" y="242.0">VERB</text>
+<text class="word" x="624.0" y="281.0">주목할</text>
+<path class="edge" d="M710.0 250.0V265.0"/>
+<text class="pos" x="710.0" y="242.0">ADJ</text>
+<text class="word" x="710.0" y="281.0">만하다</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 458 306" width="458" height="306" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">아직 잠이 덜 깬 것이</title>
+<desc id="tree-description">아직 잠이 덜 깬 것이. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M228.8 34.0L189.0 64.0"/>
+<path class="edge" d="M228.8 34.0L400.9 226.0"/>
+<text class="phrase" x="228.8" y="26.0">NP-COMP</text>
+<path class="edge" d="M189.0 88.0L57.8 172.0"/>
+<path class="edge" d="M189.0 88.0L149.2 172.0"/>
+<path class="edge" d="M189.0 88.0L280.5 118.0"/>
+<text class="phrase" x="189.0" y="80.0">S</text>
+<path class="edge" d="M57.8 196.0L57.8 226.0"/>
+<text class="phrase" x="57.8" y="188.0">ADVP</text>
+<path class="edge" d="M57.8 250.0V265.0"/>
+<text class="pos" x="57.8" y="242.0">ADV</text>
+<text class="word" x="57.8" y="281.0">아직</text>
+<path class="edge" d="M149.2 196.0L149.2 226.0"/>
+<text class="phrase" x="149.2" y="188.0">NP-SBJ</text>
+<path class="edge" d="M149.2 250.0V265.0"/>
+<text class="pos" x="149.2" y="242.0">NOUN</text>
+<text class="word" x="149.2" y="281.0">잠이</text>
+<path class="edge" d="M280.5 142.0L240.7 172.0"/>
+<path class="edge" d="M280.5 142.0L321.3 226.0"/>
+<text class="phrase" x="280.5" y="134.0">VP</text>
+<path class="edge" d="M240.7 196.0L240.7 226.0"/>
+<text class="phrase" x="240.7" y="188.0">ADVP</text>
+<path class="edge" d="M240.7 250.0V265.0"/>
+<text class="pos" x="240.7" y="242.0">ADV</text>
+<text class="word" x="240.7" y="281.0">덜</text>
+<path class="edge" d="M321.3 250.0V265.0"/>
+<text class="pos" x="321.3" y="242.0">VERB</text>
+<text class="word" x="321.3" y="281.0">깬</text>
+<path class="edge" d="M400.9 250.0V265.0"/>
+<text class="pos" x="400.9" y="242.0">NOUN</text>
+<text class="word" x="400.9" y="281.0">것이</text>
+</svg>

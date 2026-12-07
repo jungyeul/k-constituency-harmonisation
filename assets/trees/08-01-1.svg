@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 386 252" width="386" height="252" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">2500 명이 포로로 잡혔다</title>
+<desc id="tree-description">2500 명이 포로로 잡혔다. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M193.2 34.0L94.4 64.0"/>
+<path class="edge" d="M193.2 34.0L270.6 64.0"/>
+<text class="phrase" x="193.2" y="26.0">S</text>
+<path class="edge" d="M94.4 88.0L54.6 118.0"/>
+<path class="edge" d="M94.4 88.0L131.9 172.0"/>
+<text class="phrase" x="94.4" y="80.0">NP-SBJ</text>
+<path class="edge" d="M54.6 142.0L54.6 172.0"/>
+<text class="phrase" x="54.6" y="134.0">NP</text>
+<path class="edge" d="M54.6 196.0V211.0"/>
+<text class="pos" x="54.6" y="188.0">NUM</text>
+<text class="word" x="54.6" y="227.0">2500</text>
+<path class="edge" d="M131.9 196.0V211.0"/>
+<text class="pos" x="131.9" y="188.0">NOUN</text>
+<text class="word" x="131.9" y="227.0">명이</text>
+<path class="edge" d="M270.6 88.0L227.6 118.0"/>
+<path class="edge" d="M270.6 88.0L326.4 172.0"/>
+<text class="phrase" x="270.6" y="80.0">VP</text>
+<path class="edge" d="M227.6 142.0L227.6 172.0"/>
+<text class="phrase" x="227.6" y="134.0">NP-COMP</text>
+<path class="edge" d="M227.6 196.0V211.0"/>
+<text class="pos" x="227.6" y="188.0">NOUN</text>
+<text class="word" x="227.6" y="227.0">포로로</text>
+<path class="edge" d="M326.4 196.0V211.0"/>
+<text class="pos" x="326.4" y="188.0">VERB</text>
+<text class="word" x="326.4" y="227.0">잡혔다</text>
+</svg>

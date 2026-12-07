@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 519 252" width="519" height="252" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">IMF의 비상 금융지원을 불가능하게 만들</title>
+<desc id="tree-description">IMF의 비상 금융지원을 불가능하게 만들. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M259.6 34.0L160.8 64.0"/>
+<path class="edge" d="M259.6 34.0L363.6 64.0"/>
+<path class="edge" d="M259.6 34.0L462.4 172.0"/>
+<text class="phrase" x="259.6" y="26.0">VP</text>
+<path class="edge" d="M160.8 88.0L62.0 118.0"/>
+<path class="edge" d="M160.8 88.0L205.8 118.0"/>
+<text class="phrase" x="160.8" y="80.0">NP-OBJ</text>
+<path class="edge" d="M62.0 142.0L62.0 172.0"/>
+<text class="phrase" x="62.0" y="134.0">NP</text>
+<path class="edge" d="M62.0 196.0V211.0"/>
+<text class="pos" x="62.0" y="188.0">PROPN</text>
+<text class="word" x="62.0" y="227.0">IMF의</text>
+<path class="edge" d="M205.8 142.0L146.8 172.0"/>
+<path class="edge" d="M205.8 142.0L245.6 172.0"/>
+<text class="phrase" x="205.8" y="134.0">NP</text>
+<path class="edge" d="M146.8 196.0V211.0"/>
+<text class="pos" x="146.8" y="188.0">NOUN</text>
+<text class="word" x="146.8" y="227.0">비상</text>
+<path class="edge" d="M245.6 196.0V211.0"/>
+<text class="pos" x="245.6" y="188.0">NOUN</text>
+<text class="word" x="245.6" y="227.0">금융지원을</text>
+<path class="edge" d="M363.6 88.0L363.6 118.0"/>
+<text class="phrase" x="363.6" y="80.0">S-COMP</text>
+<path class="edge" d="M363.6 142.0L363.6 172.0"/>
+<text class="phrase" x="363.6" y="134.0">ADJP</text>
+<path class="edge" d="M363.6 196.0V211.0"/>
+<text class="pos" x="363.6" y="188.0">ADJ</text>
+<text class="word" x="363.6" y="227.0">불가능하게</text>
+<path class="edge" d="M462.4 196.0V211.0"/>
+<text class="pos" x="462.4" y="188.0">VERB</text>
+<text class="word" x="462.4" y="227.0">만들</text>
+</svg>

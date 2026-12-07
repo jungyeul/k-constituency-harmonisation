@@ -1,0 +1,836 @@
+1.1 자동사 문형
+그가 큰 소리로 웃었다 .
+세종 · train · BGEO0292.xml-s00549 · 토큰 1–5
+(TOP (S (NP-SBJ (PRON 그가)) (VP (NP-ADV (ADJP (ADJ 큰)) (NOUN 소리로)) (VERB 웃었다)) (PUNCT .)))
+그/NP+가/JKS
+크/VA+ㄴ/ETM
+소리/NNG+로/JKB
+웃/VV+었/EP+다/EF
+./SF
+
+1.2 타동사 문형
+그는 눈을 감았다 .
+세종 · train · BGHO0437.xml-s01719 · 토큰 1–4
+(TOP (S (NP-SBJ (PRON 그는)) (VP (NP-OBJ (NOUN 눈을)) (VERB 감았다)) (PUNCT .)))
+그/NP+는/JX
+눈/NNG+을/JKO
+감/VV+았/EP+다/EF
+./SF
+
+1.3 선택된 부사격 보충어를 취하는 동사 문형
+미국에 갔다
+Penn Korean · train · 306002.fid.utf8-s00075 · 토큰 18–19
+(VP (NP-COMP (PROPN 미국에)) (VERB 갔다))
+미국/NPR+에/PAD
+가/VV+었/EPF+다/ECS
+
+1.4 목적어와 보충어를 함께 취하는 동사 문형
+유럽 대륙에 지대한 영향을 주었다
+KAIST · train · MH2_0024.TREE-s00221 · 토큰 4–8
+(VP (NP-COMP (NP (PROPN 유럽)) (NOUN 대륙에)) (NP-OBJ (ADJP (ADJ 지대한)) (NOUN 영향을)) (VERB 주었다))
+유럽/nq
+대륙/ncn+에/jca
+지대/ncps+하/xsm+ㄴ/etm
+영향/ncn+을/jco
+주/pvg+었/ep+다/ef
+
+1.4 목적어와 보충어를 함께 취하는 동사 문형
+1%의 이익을 남성 그룹에 주었다
+세종 · train · BGAE0200.xml-s02032 · 토큰 7–11
+(VP (NP-OBJ (NP (NUM 1%의)) (NOUN 이익을)) (NP-COMP (NP (NOUN 남성)) (NOUN 그룹에)) (VERB 주었다))
+1/SN+%25/SW+의/JKG
+이익/NNG+을/JKO
+남성/NNG
+그룹/NNG+에/JKB
+주/VV+었/EP+다/EF
+
+1.5 복수의 선택된 명사구 보충어
+직원을 A에서 B 지점으로 움직일
+Penn Korean · train · 306002.fid.utf8-s00057 · 토큰 26–30
+(VP (NP-OBJ (NOUN 직원을)) (NP-COMP (X A에서)) (NP-COMP (X B) (NOUN 지점으로)) (VERB 움직일))
+직원/NNC+을/PCA
+A/NFW+에서/PAD
+B/NFW
+지점/NNC+으로/PAD
+움직이/VV+을/EAN
+
+1.6 형용사 문형
+세상 참 넓다 !
+세종 · train · BGHO0411.xml-s00209 · 토큰 1–4
+(TOP (S (NP-SBJ (NOUN 세상)) (ADJP (ADVP (ADV 참)) (ADJ 넓다)) (PUNCT !)))
+세상/NNG
+참/MAG
+넓/VA+다/EF
+!/SF
+
+1.7 보충어를 취하는 형용사 문형
+내 생각과 비슷했고
+세종 · train · BGHO0431.xml-s01652 · 토큰 2–4
+(ADJP (NP-COMP (NP (PRON 내)) (NOUN 생각과)) (ADJ 비슷했고))
+나/NP+의/JKG
+생각/NNG+과/JKB
+비슷/XR+하/XSA+았/EP+고/EC
+
+1.8 계사문과 부정 계사문
+내 고향은 서울입니다 .
+KAIST · dev · M2TA_069.TREE-s00001 · 토큰 1–4
+(TOP (S (NP-SBJ (DET 내) (NOUN 고향은)) (VP (VERB 서울입니다)) (PUNCT .)))
+내/mma
+고향/ncn+은/jxt
+서울/nq+이/jp+ㅂ니다/ef
+./sf
+
+1.8 계사문과 부정 계사문
+넌 내 자식이 아니다 .
+세종 · train · BGGO0098.xml-s00950 · 토큰 1–5
+(TOP (S (NP-SBJ (PRON 넌)) (ADJP (NP-COMP (NP (PRON 내)) (NOUN 자식이)) (ADJ 아니다)) (PUNCT .)))
+너/NP+ㄴ/JX
+나/NP+의/JKG
+자식/NNG+이/JKC
+아니/VCN+다/EF
+./SF
+
+1.9 명사 술어의 명사구·절 논항
+귀 아픈 소리를 내기 일쑤였다
+세종 · train · BGHO0431.xml-s01266 · 토큰 13–17
+(S (S-SBJ (VP (NP-OBJ (S (NP-SBJ (NOUN 귀)) (ADJP (ADJ 아픈))) (NOUN 소리를)) (NOUN 내기))) (VP (VERB 일쑤였다)))
+귀/NNG
+아프/VA+ㄴ/ETM
+소리/NNG+를/JKO
+내/VV+기/ETN
+일쑤/NNG+이/VCP+었/EP+다/EF
+
+2.1 주격형 보충어
+온 줄마당이 피바다가 되었다 .
+세종 · train · BGGO0358.xml-s01339 · 토큰 1–5
+(TOP (S (NP-SBJ (DET 온) (NOUN 줄마당이)) (VP (NP-COMP (NOUN 피바다가)) (VERB 되었다)) (PUNCT .)))
+온/MM
+줄마당/NNG+이/JKS
+피바다/NNG+가/JKC
+되/VV+었/EP+다/EF
+./SF
+
+2.2 중첩 주어
+그 쪽이 마음이 편했다 .
+KAIST · train · M2TA_087.TREE-s00049 · 토큰 1–5
+(TOP (S (NP-SBJ (DET 그) (NOUN 쪽이)) (S (NP-SBJ (NOUN 마음이)) (ADJP (ADJ 편했다))) (PUNCT .)))
+그/mmd
+쪽/ncn+이/jcs
+마음/ncn+이/jcs
+편하/paa+었/ep+다/ef
+./sf
+
+2.3 사격 경험자·기준과 기관 주어
+그에게는 모순된 일면이 있다 .
+KAIST · train · MH2_0045.TREE-s00296 · 토큰 1–5
+(TOP (S (NP-COMP (PRON 그에게는)) (S (NP-SBJ (S (VP (VERB 모순된))) (NOUN 일면이)) (ADJP (ADJ 있다))) (PUNCT .)))
+그/npp+에게/jca+는/jxt
+모순/ncn+되/xsv+ㄴ/etm
+일면/ncn+이/jcs
+있/paa+다/ef
+./sf
+
+2.4 다중 목적격
+이 제안을 주주들의 승인을 받았으나
+Penn Korean · train · 310003.fid.utf8-s00058 · 토큰 10–14
+(VP (NP-OBJ (DET 이) (NOUN 제안을)) (VP (NP-OBJ (NP (NOUN 주주들의)) (NP (NOUN 승인을))) (VERB 받았으나)))
+이/DAN
+제안/NNC+을/PCA
+주주/NNC+들/XSF+의/PAN
+승인/NNC+을/PCA
+받/VV+었/EPF+으나/ECS
+
+2.5 유동 수량사
+체첸군도 6 백여명이 숨졌다고
+Penn Korean · train · 306006.fid.utf8-s00018 · 토큰 3–6
+(S (NP-SBJ (NOUN 체첸군도)) (VP (NP-ADV (NUM 6) (NOUN 백여명이)) (VP (VERB 숨졌다고))))
+체첸/NPR+군/NNC+도/PAU
+6/NNU
+백/NNU+여/XSF+명/NNX+이/PCA
+숨지/VV+었/EPF+다/EFN+고/PAD
+
+2.6 주어·목적어의 화제화와 전위
+긴자의 밤은 내가 다스린다 .
+KAIST · train · MH2_0072.TREE-s00310 · 토큰 1–5
+(TOP (S (NP-OBJ (NP (PROPN 긴자의)) (NOUN 밤은)) (NP-SBJ (PRON 내가)) (VP (VERB 다스린다)) (PUNCT .)))
+긴자/nq+의/jcm
+밤/ncn+은/jxt
+내/npp+가/jcs
+다스리/pvg+ㄴ다/ef
+./sf
+
+2.7 부가어의 화제화와 전위
+홍대 안에는 우물이 있었다 .
+세종 · train · BGHO0431.xml-s01918 · 토큰 1–5
+(TOP (S (NP-ADV (NP (PROPN 홍대)) (NOUN 안에는)) (NP-SBJ (NOUN 우물이)) (VP (VERB 있었다)) (PUNCT .)))
+홍대/NNP
+안/NNG+에/JKB+는/JX
+우물/NNG+이/JKS
+있/VV+었/EP+다/EF
+./SF
+
+2.8 선택된 명사구 보충어·보문의 전위
+어느 이웃에 불이 났군 .
+세종 · test · BGHO0437.xml-s04084 · 토큰 1–5
+(TOP (S (NP-COMP (DET 어느) (NOUN 이웃에)) (S (NP-SBJ (NOUN 불이)) (VP (VERB 났군))) (PUNCT .)))
+어느/MM
+이웃/NNG+에/JKB
+불/NNG+이/JKS
+나/VV+았/EP+군/EF
+./SF
+
+2.9 격 표지의 중첩과 범위 명사구
+30대 후반에서 40대 중반까지가 높게
+KAIST · test · MH2_0070.TREE-s00101 · 토큰 12–16
+(S (NP-SBJ (NP (NP (NUM 30대)) (NOUN 후반에서)) (NP (NP (NUM 40대)) (NOUN 중반까지가))) (ADJP (ADJ 높게)))
+30/nnc+대/xsn
+후반/ncn+에서/jca
+40/nnc+대/xsn
+중반/ncn+까지/jxc+가/jcs
+높/paa+게/ecs
+
+3.1 명사 복합체
+물 속 체조
+세종 · train · BGAA0001.xml-s00296 · 토큰 1–3
+(NP (NOUN 물) (NOUN 속) (NOUN 체조))
+물/NNG
+속/NNG
+체조/NNG
+
+3.2 관형사·소유 표현·수량 표현
+한 편의 시
+세종 · dev · BGBZ0073.xml-s03842 · 토큰 1–3
+(NP (NP (DET 한) (NOUN 편의)) (NOUN 시))
+한/MM
+편/NNB+의/JKG
+시/NNG
+
+3.2 관형사·소유 표현·수량 표현
+피렌체의 거의 모든 관광지를
+KLUE · test · klue-dp-v1_dev_01598_airbnb · 토큰 1–4
+(NP-OBJ (NP (PROPN 피렌체의)) (ADVP (ADV 거의)) (DET 모든) (NOUN 관광지를))
+피렌체/NNP+의/JKG
+거의/MAG
+모든/MM
+관광지/NNG+를/JKO
+
+3.3 부사격 표현에 의한 명사구 수식
+진공 중에서의 물질 입자의 운동을
+세종 · test · BGHO0127.xml-s01503 · 토큰 2–6
+(NP-OBJ (NP (NP (NOUN 진공)) (NOUN 중에서의)) (NP (NP (NOUN 물질)) (NOUN 입자의)) (NOUN 운동을))
+진공/NNG
+중/NNG+에서/JKB+의/JKG
+물질/NNG
+입자/NNG+의/JKG
+운동/NNG+을/JKO
+
+3.4 동격과 동일 지시 표현
+유럽연합 ( EU ) 은
+Penn Korean · train · 303003.fid.utf8-s00041 · 토큰 1–5
+(NP-SBJ (NOUN 유럽연합) (PRN (PUNCT -LRB-) (PROPN EU) (PUNCT -RRB-)) (ADP 은))
+유럽/NPR+연합/NNC
+(/SLQ
+EU/NFW
+)/SRQ
+은/PAU
+
+4.1 주어·목적어 관계절
+글을 읽는 사람의
+세종 · test · BGAE0200.xml-s04545 · 토큰 4–6
+(NP (S (VP (NP-OBJ (NOUN 글을)) (VERB 읽는))) (NOUN 사람의))
+글/NNG+을/JKO
+읽/VV+는/ETM
+사람/NNG+의/JKG
+
+4.1 주어·목적어 관계절
+내가 쓴 책을
+KAIST · train · MH2_0148.TREE-s00030 · 토큰 8–10
+(NP (S (NP-SBJ (PRON 내가)) (VP (VERB 쓴))) (NOUN 책을))
+내/npp+가/jcs
+쓰/pvg+ㄴ/etm
+책/ncn+을/jco
+
+4.2 보충어 관계절
+안네의 가족이 살던 집
+세종 · dev · BGHO0411.xml-s01739 · 토큰 1–4
+(NP (S (NP-SBJ (NP (PROPN 안네의)) (NOUN 가족이)) (VP (VERB 살던))) (NOUN 집))
+안네/NNP+의/JKG
+가족/NNG+이/JKS
+살/VV+던/ETM
+집/NNG
+
+4.3 부가어 관계절
+뇌우나 눈이 내릴 때
+KAIST · train · MH2_0185.TREE-s00370 · 토큰 13–16
+(NP-ADV (S (NP-SBJ (NOUN 뇌우나) (NOUN 눈이)) (VP (VERB 내릴))) (NOUN 때))
+뇌우/ncn+나/jcj
+눈/ncn+이/jcs
+내리/pvg+ㄹ/etm
+때/ncn
+
+4.4 내핵 관계절
+사과가 떨어지는 것을 보고서
+세종 · train · BGHO0127.xml-s00363 · 토큰 6–9
+(VP (NP-OBJ (S (NP-SBJ (NOUN 사과가)) (VP (VERB 떨어지는))) (NOUN 것을)) (VERB 보고서))
+사과/NNG+가/JKS
+떨어지/VV+는/ETM
+것/NNB+을/JKO
+보/VV+고서/EC
+
+4.5 복합 명사구 내부에서의 관계화
+물체가 낙하하는 사실에만 관계된 것이
+세종 · train · BGHO0127.xml-s00367 · 토큰 4–8
+(NP-COMP (S (VP (NP-COMP (S (NP-SBJ (NOUN 물체가)) (VP (VERB 낙하하는))) (NOUN 사실에만)) (VERB 관계된))) (NOUN 것이))
+물체/NNG+가/JKS
+낙하/NNG+하/XSV+는/ETM
+사실/NNG+에/JKB+만/JX
+관계/NNG+되/XSV+ㄴ/ETM
+것/NNB+이/JKC
+
+4.6 관계절의 병렬과 관형사 결합
+책을 선택하고 읽는 사람에게도
+KAIST · train · MH2_0014.TREE-s00423 · 토큰 13–16
+(NP-COMP (S (S (VP (NP-OBJ (NOUN 책을)) (VERB 선택하고))) (S (VP (VERB 읽는)))) (NOUN 사람에게도))
+책/ncn+을/jco
+선택/ncpa+하/xsv+고/ecc
+읽/pvg+는/etm
+사람/ncn+에게/jca+도/jxc
+
+4.6 관계절의 병렬과 관형사 결합
+그 말 안 듣는 딴따라부대를
+세종 · train · BGEO0077.xml-s03588 · 토큰 4–8
+(NP-OBJ (DET 그) (S (VP (NP-OBJ (NOUN 말)) (ADVP (ADV 안)) (VERB 듣는))) (NOUN 딴따라부대를))
+그/MM
+말/NNG
+안/MAG
+듣/VV+는/ETM
+딴따라/NNG+부대/NNG+를/JKO
+
+5.1 절 주어
+그 개념을 바로 이해하기가 쉽지
+KAIST · train · MH2_0285.TREE-s00291 · 토큰 13–17
+(S (S-SBJ (VP (NP-OBJ (DET 그) (NOUN 개념을)) (ADVP (ADV 바로)) (NOUN 이해하기가))) (ADJP (ADJ 쉽지)))
+그/mmd
+개념/ncn+을/jco
+바로/mag
+이해/ncpa+하/xsv+기/etn+가/jcs
+쉽/paa+지/ecx
+
+5.2 절 목적어
+풀칠을 하기 시작했다
+세종 · train · BGGO0358.xml-s00059 · 토큰 8–10
+(VP (S-OBJ (VP (NP-OBJ (NOUN 풀칠을)) (NOUN 하기))) (VERB 시작했다))
+풀칠/NNG+을/JKO
+하/VV+기/ETN
+시작/NNG+하/XSV+았/EP+다/EF
+
+5.3 선택된 보문
+그 분의 말이 옳다고 생각해
+세종 · train · BGGO0098.xml-s02149 · 토큰 9–13
+(VP (S-COMP (NP-SBJ (NP (DET 그) (NOUN 분의)) (NOUN 말이)) (ADJP (ADJ 옳다고))) (VERB 생각해))
+그/MM
+분/NNB+의/JKG
+말/NNG+이/JKS
+옳/VA+다고/EC
+생각/NNG+하/XSV+아/EF
+
+5.4 일반명사·의존명사 핵을 가진 절 포함 명사구
+꽤 많은 돈을 모았다는 소문도
+세종 · dev · BGHO0437.xml-s03443 · 토큰 1–5
+(NP-SBJ (S (VP (NP-OBJ (ADJP (ADVP (ADV 꽤)) (ADJ 많은)) (NOUN 돈을)) (VERB 모았다는))) (NOUN 소문도))
+꽤/MAG
+많/VA+은/ETM
+돈/NNG+을/JKO
+모으/VV+았/EP+다는/ETM
+소문/NNG+도/JX
+
+5.4 일반명사·의존명사 핵을 가진 절 포함 명사구
+아직 잠이 덜 깬 것이
+세종 · train · BGEO0292.xml-s02855 · 토큰 1–5
+(NP-COMP (S (ADVP (ADV 아직)) (NP-SBJ (NOUN 잠이)) (VP (ADVP (ADV 덜)) (VERB 깬))) (NOUN 것이))
+아직/MAG
+잠/NNG+이/JKS
+덜/MAG
+깨/VV+ㄴ/ETM
+것/NNB+이/JKC
+
+5.5 절 포함 명사구의 기능과 논항 결합
+그는 모으는 것을 좋아한다 .
+세종 · train · BGBZ0073.xml-s01550 · 토큰 1–5
+(TOP (S (NP-SBJ (PRON 그는)) (VP (NP-OBJ (S (VP (VERB 모으는))) (NOUN 것을)) (VERB 좋아한다)) (PUNCT .)))
+그/NP+는/JX
+모으/VV+는/ETM
+것/NNB+을/JKO
+좋아하/VV+ㄴ다/EF
+./SF
+
+5.6 간접 의문절
+그 인물이 누구인지
+세종 · train · BGEO0077.xml-s02310 · 토큰 2–4
+(S-OBJ (NP-SBJ (DET 그) (NOUN 인물이)) (VP (VERB 누구인지)))
+그/MM
+인물/NNG+이/JKS
+누구/NP+이/VCP+ㄴ지/EC
+
+5.7 직접 인용과 간접 인용
+" 두고 보자 " 고 말했다
+Penn Korean · test · 303000.fid.utf8-s00016 · 토큰 20–25
+(VP (S-COMP (PUNCT ") (VP (VP (VERB 두고)) (AUX 보자)) (PUNCT ") (ADP 고)) (VERB 말했다))
+"/SLQ
+두/VV+고/ECS
+보/VX+자/EFN
+"/SRQ
+고/PAD
+말하/VV+었/EPF+다/EFN
+
+5.7 직접 인용과 간접 인용
+긍정적으로 검토하겠다고 말했다
+Penn Korean · train · 320004.fid.utf8-s00010 · 토큰 31–33
+(VP (S-COMP (VP (NP-ADV (NOUN 긍정적으로)) (VP (VERB 검토하겠다고)))) (VERB 말했다))
+긍정/NNC+적/XSF+으로/PAD
+검토/NNC+하/XSV+겠/EPF+다/EFN+고/PAD
+말하/VV+었/EPF+다/EFN
+
+5.8 명명 결과와 명사구 인용
+이를 ' 주체의 문제 ' 라 하자
+KAIST · train · MH2_0127.TREE-s00185 · 토큰 1–7
+(VP (NP-OBJ (PRON 이를)) (NP-COMP (PUNCT ') (NP (NOUN 주체의)) (NOUN 문제) (PUNCT ') (ADP 라)) (VERB 하자))
+이/npd+를/jco
+'/sl
+주체/ncn+의/jcm
+문제/ncn
+'/sr
+라/jcr
+하/pvg+자/ef
+
+5.9 통제와 논항 공유
+나는 여러분에게 한국에 투자하기를 자신 있게 권하고 싶다 .
+Penn Korean · train · 307008.fid.utf8-s00028 · 토큰 1–9
+(TOP (S (NP-SBJ (PRON 나는)) (ADJP (NP-COMP (PRON 여러분에게)) (S-OBJ (VP (NP-COMP (PROPN 한국에)) (NOUN 투자하기를))) (ADVP (NP-COMP (NOUN 자신)) (ADJ 있게)) (VP (VERB 권하고)) (AUX 싶다)) (PUNCT .)))
+나/NPN+은/PAU
+여러분/NPN+에게/PAD
+한국/NPR+에/PAD
+투자/NNC+하/XSV+기/ENM+을/PCA
+자신/NNC
+있/VJ+게/ECS
+권하/VV+고/ECS
+싶/VX+다/EFN
+./SFN
+
+5.10 절 논항과 명사구 논항의 결합
+식구들에게 서울에 올라가겠다고 말했다
+세종 · train · BGEO0320.xml-s00220 · 토큰 2–5
+(VP (NP-COMP (NOUN 식구들에게)) (S-COMP (VP (NP-COMP (PROPN 서울에)) (VERB 올라가겠다고))) (VERB 말했다))
+식구/NNG+들/XSN+에게/JKB
+서울/NNP+에/JKB
+올라가/VV+겠/EP+다고/EC
+말/NNG+하/XSV+았/EP+다/EF
+
+5.11 복수 절 논항과 반복 구성
+창밖에서 왔다 갔다 하는
+KAIST · train · M2TA_087.TREE-s00023 · 토큰 9–12
+(VP (NP-COMP (NOUN 창밖에서)) (VP (VP (VERB 왔다)) (VP (VERB 갔다))) (VERB 하는))
+창밖/ncn+에서/jca
+오/pvg+았/ep+다/ecc
+가/pvg+았/ep+다/ecs
+하/pvg+는/etm
+
+6.1 시간 관계
+노래가 다 끝나자 녹음기를 끄고
+세종 · train · BGEO0320.xml-s00364 · 토큰 1–5
+(S (S (NP-SBJ (NOUN 노래가)) (VP (ADVP (ADV 다)) (VERB 끝나자))) (VP (NP-OBJ (NOUN 녹음기를)) (VERB 끄고)))
+노래/NNG+가/JKS
+다/MAG
+끝나/VV+자/EC
+녹음기/NNG+를/JKO
+끄/VV+고/EC
+
+6.2 조건 관계
+비가 오면 여름에도 기온이 내려갑니다 .
+KAIST · train · MH2_0094.TREE-s01602 · 토큰 1–6
+(TOP (S (S (NP-SBJ (NOUN 비가)) (VP (VERB 오면))) (NP-COMP (NOUN 여름에도)) (S (NP-SBJ (NOUN 기온이)) (VP (VERB 내려갑니다))) (PUNCT .)))
+비/ncn+가/jcs
+오/pvg+면/ecs
+여름/ncn+에/jca+도/jxc
+기온/ncn+이/jcs
+내리/pvg+어/ecx+가/px+ㅂ니다/ef
+./sf
+
+6.3 이유·원인 관계
+배가 아파서 그걸 먹었는데
+세종 · train · BGAE0200.xml-s02409 · 토큰 12–15
+(S (S (NP-SBJ (NOUN 배가)) (ADJP (ADJ 아파서))) (VP (NP-OBJ (PRON 그걸)) (VERB 먹었는데)))
+배/NNG+가/JKS
+아프/VA+아서/EC
+그것/NP+ㄹ/JKO
+먹/VV+었/EP+는데/EC
+
+6.4 양보 관계
+에어컨병은 있어도 부채병은 없다 .
+KAIST · train · M2TA_084.TREE-s00153 · 토큰 1–5
+(TOP (S (S (NP-SBJ (NOUN 에어컨병은)) (ADJP (ADJ 있어도))) (NP-SBJ (NOUN 부채병은)) (ADJP (ADJ 없다)) (PUNCT .)))
+에어컨병/ncn+은/jxt
+있/paa+어도/ecs
+부채병/ncn+은/jxt
+없/paa+다/ef
+./sf
+
+6.5 목적 관계
+미국 경제의 과열을 막기 위해
+Penn Korean · train · 307003.fid.utf8-s00049 · 토큰 3–7
+(ADVP (S (VP (S-OBJ (VP (NP-OBJ (NP (PROPN 미국) (NOUN 경제의)) (NP (NOUN 과열을))) (NOUN 막기))) (VERB 위해))))
+미국/NPR
+경제/NNC+의/PAN
+과열/NNC+을/PCA
+막/VV+기/ENM
+위하/VV+어/ECS
+
+7.1 보조동사
+다시 읽어 보았소
+KAIST · train · MH2_0091.TREE-s00333 · 토큰 8–10
+(VP (VP (ADVP (ADV 다시)) (VERB 읽어)) (AUX 보았소))
+다시/mag
+읽/pvg+어/ecx
+보/px+았/ep+소/ef
+
+7.2 보조형용사와 내포 술어 범주
+유빙군을 직접 보고 싶어
+KAIST · test · MH2_0010.TREE-s00252 · 토큰 1–4
+(ADJP (VP (NP-OBJ (NOUN 유빙군을)) (VP (ADVP (ADV 직접)) (VERB 보고))) (AUX 싶어))
+유빙군/ncn+을/jco
+직접/mag
+보/pvg+고/ecx
+싶/px+어/ecs
+
+7.3 복수 보조 술어
+해 보고 있는
+세종 · dev · BGHO0431.xml-s01955 · 토큰 4–6
+(VP (VP (VERB 해) (AUX 보고)) (AUX 있는))
+하/VV+아/EC
+보/VX+고/EC
+있/VX+는/ETM
+
+7.4 명사적·복합 보조 술어
+할 수 있다
+KAIST · train · MH2_0043.TREE-s00314 · 토큰 18–20
+(VP (VP (VERB 할)) (VP (NOUN 수) (AUX 있다)))
+하/pvg+ㄹ/etm
+수/nbn
+있/paa+다/ef
+
+7.5 경동사 구문
+박수 칠
+세종 · train · BGHO0411.xml-s00659 · 토큰 11–12
+(VP (NP-OBJ (NOUN 박수)) (VERB 칠))
+박수/NNG
+치/VV+ㄹ/ETM
+
+7.6 주격형 술어명사와 경동사
+그의 말로 결정이 되었다
+세종 · train · BGEO0320.xml-s01794 · 토큰 5–8
+(VP (NP-COMP (NP (PRON 그의)) (NOUN 말로)) (NP-COMP (NOUN 결정이)) (VERB 되었다))
+그/NP+의/JKG
+말/NNG+로/JKB
+결정/NNG+이/JKC
+되/VV+었/EP+다/EF
+
+7.7 술어명사의 명사구·절 논항
+여분의 쌀을 대여해 달라고 요청을 하는
+Penn Korean · dev · 309009.fid.utf8-s00050 · 토큰 16–21
+(VP (S-COMP (VP (VP (NP-OBJ (NP (NOUN 여분의)) (NP (NOUN 쌀을))) (VERB 대여해)) (AUX 달라고))) (VP (NP-OBJ (NOUN 요청을)) (VERB 하는)))
+여분/NNC+의/PAN
+쌀/NNC+을/PCA
+대여/NNC+하/XSV+어/ECS
+달/VX+라/EFN+고/PAD
+요청/NNC+을/PCA
+하/VV+는/EAN
+
+7.8 복합동사
+울려 퍼진
+Penn Korean · train · 309002.fid.utf8-s00019 · 토큰 10–11
+(VP (VERB 울려) (VERB 퍼진))
+울리/VV+어/ECS
+퍼지/VV+은/EAN
+
+7.9 파생동사와 파생형용사
+이른바 12.12 증시부양대책을 발표했다
+KAIST · train · MH2_0094.TREE-s00171 · 토큰 1–4
+(VP (NP-OBJ (ADVP (ADV 이른바)) (NP (NP (NUM 12.12)) (NOUN 증시부양대책을))) (VERB 발표했다))
+이른바/mag
+12.12/nnc
+증시부양대책/ncn+을/jco
+발표/ncpa+하/xsv+었/ep+다/ef
+
+7.9 파생동사와 파생형용사
+참 이상한
+KAIST · train · M2TA_086.TREE-s00048 · 토큰 1–2
+(ADJP (ADVP (ADV 참)) (ADJ 이상한))
+참/mag
+이상/ncps+하/xsm+ㄴ/etm
+
+7.10 결과 상태와 이차 술어
+나라 잃은 것을 분하게 생각한
+세종 · train · BGGO0358.xml-s01513 · 토큰 1–5
+(VP (NP-OBJ (S (VP (NP-OBJ (NOUN 나라)) (VERB 잃은))) (NOUN 것을)) (ADJP (ADJ 분하게)) (VERB 생각한))
+나라/NNG
+잃/VV+은/ETM
+것/NNB+을/JKO
+분/NNG+하/XSA+게/EC
+생각/NNG+하/XSV+ㄴ/ETM
+
+8.1 피동과 논항 교체
+2500 명이 포로로 잡혔다
+KAIST · train · MH2_0145.TREE-s00064 · 토큰 20–23
+(S (NP-SBJ (NP (NUM 2500)) (NOUN 명이)) (VP (NP-COMP (NOUN 포로로)) (VERB 잡혔다)))
+2500/nnc
+명/nbu+이/jcs
+포로/ncn+로/jca
+잡히/pvg+었/ep+다/ef
+
+8.2 피사동주가 내포절 주어인 사동
+외국인과 부유층만 돈을 벌게 하는
+Penn Korean · train · 310005.fid.utf8-s00029 · 토큰 25–29
+(VP (S-COMP (NP-SBJ (NP (NOUN 외국인과)) (NP (NOUN 부유층만))) (VP (NP-OBJ (NOUN 돈을)) (VERB 벌게))) (VERB 하는))
+외국인/NNC+과/PCJ
+부유층/NNC+만/PAU
+돈/NNC+을/PCA
+벌/VV+게/ECS
+하/VV+는/EAN
+
+8.3 피사동주가 주절 목적어·보충어인 사동
+IMF의 비상 금융지원을 불가능하게 만들
+Penn Korean · train · 309004.fid.utf8-s00047 · 토큰 28–32
+(VP (NP-OBJ (NP (PROPN IMF의)) (NP (NOUN 비상) (NOUN 금융지원을))) (S-COMP (ADJP (ADJ 불가능하게))) (VERB 만들))
+IMF/NFW+의/PAN
+비상/NNC
+금융/NNC+지원/NNC+을/PCA
+불가능/NNC+하/XSJ+게/ECS
+만들/VV+을/EAN
+
+8.4 만하다 구문의 목적어·보충어 상승
+어린이 채널의 경우는 광고와 영화제작사의 참여가 주목할 만하다
+세종 · train · BGBZ0073.xml-s01249 · 토큰 31–38
+(S (NP-ADV (NP (NP (NOUN 어린이)) (NOUN 채널의)) (NOUN 경우는)) (NP-SBJ (NP (NP (NOUN 광고와)) (NOUN 영화제작사의)) (NOUN 참여가)) (ADJP (VP (VERB 주목할)) (ADJ 만하다)))
+어린이/NNG
+채널/NNG+의/JKG
+경우/NNG+는/JX
+광고/NNG+와/JC
+영화/NNG+제작사/NNG+의/JKG
+참여/NNG+가/JKS
+주목/NNG+하/XSV+ㄹ/ETM
+만/NNB+하/XSA+다/EF
+
+8.5 되다 구문의 목적어·보충어 상승
+나 혼자 달랑 남게 되었다
+세종 · train · BGHO0437.xml-s02244 · 토큰 8–12
+(S (NP-SBJ (NP (PRON 나)) (NOUN 혼자)) (VP (ADVP (ADV 달랑)) (VP (VERB 남게)) (VERB 되었다)))
+나/NP
+혼자/NNG
+달랑/MAG
+남/VV+게/EC
+되/VV+었/EP+다/EF
+
+9.1 절 수식과 동사구 수식
+분명히 값이 상당히 뛴
+KAIST · train · MH2_0042.TREE-s00327 · 토큰 8–11
+(S (ADVP (ADV 분명히)) (NP-SBJ (NOUN 값이)) (VP (ADVP (ADV 상당히)) (VERB 뛴)))
+분명/ncps+히/xsa
+값/ncn+이/jcs
+상당히/mag
+뛰/pvg+ㄴ/etm
+
+9.2 형용사구·부사구 수식
+아주 큰
+KAIST · train · MH2_0285.TREE-s00253 · 토큰 8–9
+(ADJP (ADVP (ADV 아주)) (ADJ 큰))
+아주/mag
+크/paa+ㄴ/etm
+
+9.3 상호 표현과 부사 수식 범위
+서로 사랑해야
+KAIST · train · MH2_0148.TREE-s00470 · 토큰 4–5
+(VP (ADVP (ADV 서로)) (VERB 사랑해야))
+서로/mag
+사랑/ncpa+하/xsv+어야/ecx
+
+9.4 파생된 부사적 표현
+매우 민감하게
+Penn Korean · train · 307005.fid.utf8-s00048 · 토큰 24–25
+(ADVP (ADVP (ADV 매우)) (ADVP (ADJ 민감하게)))
+매우/ADV
+민감하/VJ+게/ECS
+
+9.5 명사구 보충어를 취하는 부사
+가족 6 명과 함께
+Penn Korean · train · 302003.fid.utf8-s00049 · 토큰 6–9
+(ADVP (NP-COMP (NOUN 가족) (NUM 6) (NOUN 명과)) (ADV 함께))
+가족/NNC
+6/NNU
+명/NNX+과/PAD
+함께/ADV
+
+9.6 부사적 기능의 명사구
+그전에는 이런 일도 있었다 .
+세종 · dev · BGEO0320.xml-s02892 · 토큰 1–5
+(TOP (S (NP-ADV (NOUN 그전에는)) (NP-SBJ (DET 이런) (NOUN 일도)) (VP (VERB 있었다)) (PUNCT .)))
+그전/NNG+에/JKB+는/JX
+이런/MM
+일/NNG+도/JX
+있/VV+었/EP+다/EF
+./SF
+
+10.1 명사구 병렬
+귀빈 및 외계인
+세종 · dev · BGEO0077.xml-s03763 · 토큰 21–23
+(NP (NOUN 귀빈) (CCONJ 및) (NOUN 외계인))
+귀빈/NNG
+및/MAJ
+외계인/NNG
+
+10.1 명사구 병렬
+2 개월 내지 3 개월
+KAIST · train · MH2_0116.TREE-s00012 · 토큰 15–19
+(NP (NP (NP (NUM 2)) (NOUN 개월)) (CCONJ 내지) (NP (NP (NUM 3)) (NOUN 개월)))
+2/nnc
+개월/nbu
+내지/maj
+3/nnc
+개월/nbu
+
+10.2 동사구·절 병렬
+탕이 되고 , 국이 된다
+KAIST · train · MH2_0068.TREE-s00032 · 토큰 7–11
+(VP (VP (NP-COMP (NOUN 탕이)) (VERB 되고) (PUNCT ,)) (VP (NP-COMP (NOUN 국이)) (VERB 된다)))
+탕/ncn+이/jcc
+되/pvg+고/ecc
+,/sp
+국/ncn+이/jcc
+되/pvg+ㄴ다/ef
+
+10.2 동사구·절 병렬
+견장이 있고 벨트가 있다 .
+KAIST · test · MH2_0110.TREE-s00443 · 토큰 1–5
+(TOP (S (S (NP-SBJ (NOUN 견장이)) (ADJP (ADJ 있고))) (S (NP-SBJ (NOUN 벨트가)) (ADJP (ADJ 있다))) (PUNCT .)))
+견장/ncn+이/jcs
+있/paa+고/ecc
+벨트/ncn+가/jcs
+있/paa+다/ef
+./sf
+
+10.3 상이한 술어 범주의 병렬
+낙관주의적이고 , 자기 신뢰감이 높으며
+세종 · dev · BGHO0409.xml-s01455 · 토큰 4–8
+(S (S (VP (VERB 낙관주의적이고))) (PUNCT ,) (NP-SBJ (NP (NOUN 자기)) (NOUN 신뢰감이)) (ADJP (ADJ 높으며)))
+낙관주의/NNG+적/XSN+이/VCP+고/EC
+,/SP
+자기/NNG
+신뢰감/NNG+이/JKS
+높/VA+으며/EC
+
+10.4 선행 부정
+안 가
+세종 · train · BGEO0292.xml-s01932 · 토큰 2–3
+(VP (ADVP (ADV 안)) (VERB 가))
+안/MAG
+가/VV+아/EF
+
+10.5 후행 부정과 한정 표현
+11 % 에 지나지 않았다
+KAIST · dev · MH2_0169.TREE-s00136 · 토큰 13–17
+(VP (VP (NP-COMP (NUM 11) (SYM %) (ADP 에)) (VERB 지나지)) (AUX 않았다))
+11/nnc
+%25/su
+에/jca
+지나/pvg+지/ecx
+않/px+았/ep+다/ef
+
+11.1 주어·목적어 생략
+이 손 놔요 .
+세종 · train · BGEO0292.xml-s03856 · 토큰 1–4
+(TOP (S (VP (NP-OBJ (DET 이) (NOUN 손)) (VERB 놔요)) (PUNCT .)))
+이/MM
+손/NNG
+놓/VV+아요/EF
+./SF
+
+11.2 술어 생략과 병렬 잔여 성분
+99 년 미국의 온라인 소매는 360 억달러 , 유럽은 35 억달러였다 .
+Penn Korean · train · 303005.fid.utf8-s00016 · 토큰 1–12
+(TOP (S (NP-ADV (NUM 99) (NOUN 년)) (S (NP-SBJ (NP (PROPN 미국의)) (NP (NOUN 온라인) (NOUN 소매는))) (VP (NP (NUM 360) (NOUN 억달러)))) (PUNCT ,) (S (NP-SBJ (PROPN 유럽은)) (VP (NP (NUM 35) (VERB 억달러였다)))) (PUNCT .)))
+99/NNU
+년/NNX
+미국/NPR+의/PAN
+온라인/NNC
+소매/NNC+은/PAU
+360/NNU
+억/NNU+달러/NNX
+,/SCM
+유럽/NPR+은/PAU
+35/NNU
+억/NNU+달러/NNX+이/CO+었/EPF+다/EFN
+./SFN
+
+11.3 단편문과 명사구 응답
+" 오늘 밤 ? "
+세종 · train · BGGO0358.xml-s00589 · 토큰 1–5
+(TOP (NP (PUNCT ") (NOUN 오늘) (NOUN 밤) (PUNCT ?) (PUNCT ")))
+"/SS
+오늘/NNG
+밤/NNG
+?/SF
+"/SS
+
+11.4 연결어미의 종결 용법
+내가 뭘 잘못했는데요 ?
+세종 · train · BGEO0292.xml-s02230 · 토큰 1–4
+(TOP (S (NP-SBJ (PRON 내가)) (VP (NP-OBJ (PRON 뭘)) (VERB 잘못했는데요)) (PUNCT ?)))
+내/NP+가/JKS
+무엇/NP+ㄹ/JKO
+잘못/NNG+하/XSV+았/EP+는데요/EF
+?/SF
+
+11.5 접속부사와 문장 연결
+그래서 그런 말이 있었다 .
+KAIST · train · MH2_0072.TREE-s00501 · 토큰 1–5
+(TOP (S (ADVP (CCONJ 그래서)) (NP-SBJ (DET 그런) (NOUN 말이)) (ADJP (ADJ 있었다)) (PUNCT .)))
+그래서/maj
+그런/mmd
+말/ncpa+이/jcs
+있/paa+었/ep+다/ef
+./sf
+
+11.6 삽입구와 목록 표지
+( 약 6 억원 )
+Penn Korean · train · 303001.fid.utf8-s00011 · 토큰 21–25
+(PRN (PUNCT -LRB-) (NP (DET 약) (NUM 6) (NOUN 억원)) (PUNCT -RRB-))
+(/SLQ
+약/DAN
+6/NNU
+억/NNU+원/NNX
+)/SRQ
+
+11.6 삽입구와 목록 표지
+1 각지로부터 온 동학접장 및 교도 천여 명 삼례역에 집결 .
+KAIST · train · MH2_0173.TREE-s00278 · 토큰 1–11
+(TOP (S (LST (NUM 1)) (NP-SBJ (NOUN 각지로부터) (VERB 온) (NP (NP (NOUN 동학접장) (CCONJ 및) (NOUN 교도)) (NP (NP (NOUN 천여)) (NOUN 명)))) (VP (NP-COMP (PROPN 삼례역에)) (NOUN 집결)) (PUNCT .)))
+1/nnc
+각지/ncn+로부터/jca
+오/pvg+ㄴ/etm
+동학/ncn+접장/ncn
+및/maj
+교도/ncn
+천/nnc+여/xsn
+명/nbu
+삼례역/nq+에/jca
+집결/ncpa
+./sf
+
+11.7 호격과 감탄 표현
+민수야 , 잘 가 .
+세종 · train · BGGO0098.xml-s00766 · 토큰 1–5
+(TOP (S (NP-VOC (NP (PROPN 민수야)) (PUNCT ,)) (VP (ADVP (ADV 잘)) (VERB 가)) (PUNCT .)))
+민수/NNP+야/JKV
+,/SP
+잘/MAG
+가/VV+아/EF
+./SF

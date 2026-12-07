@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 367 306" width="367" height="306" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">유빙군을 직접 보고 싶어</title>
+<desc id="tree-description">유빙군을 직접 보고 싶어. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M183.6 34.0L148.6 64.0"/>
+<path class="edge" d="M183.6 34.0L315.2 226.0"/>
+<text class="phrase" x="183.6" y="26.0">ADJP</text>
+<path class="edge" d="M148.6 88.0L68.0 172.0"/>
+<path class="edge" d="M148.6 88.0L199.6 118.0"/>
+<text class="phrase" x="148.6" y="80.0">VP</text>
+<path class="edge" d="M68.0 196.0L68.0 226.0"/>
+<text class="phrase" x="68.0" y="188.0">NP-OBJ</text>
+<path class="edge" d="M68.0 250.0V265.0"/>
+<text class="pos" x="68.0" y="242.0">NOUN</text>
+<text class="word" x="68.0" y="281.0">유빙군을</text>
+<path class="edge" d="M199.6 142.0L159.8 172.0"/>
+<path class="edge" d="M199.6 142.0L240.4 226.0"/>
+<text class="phrase" x="199.6" y="134.0">VP</text>
+<path class="edge" d="M159.8 196.0L159.8 226.0"/>
+<text class="phrase" x="159.8" y="188.0">ADVP</text>
+<path class="edge" d="M159.8 250.0V265.0"/>
+<text class="pos" x="159.8" y="242.0">ADV</text>
+<text class="word" x="159.8" y="281.0">직접</text>
+<path class="edge" d="M240.4 250.0V265.0"/>
+<text class="pos" x="240.4" y="242.0">VERB</text>
+<text class="word" x="240.4" y="281.0">보고</text>
+<path class="edge" d="M315.2 250.0V265.0"/>
+<text class="pos" x="315.2" y="242.0">AUX</text>
+<text class="word" x="315.2" y="281.0">싶어</text>
+</svg>

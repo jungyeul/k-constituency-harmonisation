@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 466 360" width="466" height="360" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">나라 잃은 것을 분하게 생각한</title>
+<desc id="tree-description">나라 잃은 것을 분하게 생각한. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M233.2 34.0L147.2 64.0"/>
+<path class="edge" d="M233.2 34.0L320.5 226.0"/>
+<path class="edge" d="M233.2 34.0L406.5 280.0"/>
+<text class="phrase" x="233.2" y="26.0">VP</text>
+<path class="edge" d="M147.2 88.0L107.4 118.0"/>
+<path class="edge" d="M147.2 88.0L237.7 280.0"/>
+<text class="phrase" x="147.2" y="80.0">NP-OBJ</text>
+<path class="edge" d="M107.4 142.0L107.4 172.0"/>
+<text class="phrase" x="107.4" y="134.0">S</text>
+<path class="edge" d="M107.4 196.0L67.6 226.0"/>
+<path class="edge" d="M107.4 196.0L158.1 280.0"/>
+<text class="phrase" x="107.4" y="188.0">VP</text>
+<path class="edge" d="M67.6 250.0L67.6 280.0"/>
+<text class="phrase" x="67.6" y="242.0">NP-OBJ</text>
+<path class="edge" d="M67.6 304.0V319.0"/>
+<text class="pos" x="67.6" y="296.0">NOUN</text>
+<text class="word" x="67.6" y="335.0">나라</text>
+<path class="edge" d="M158.1 304.0V319.0"/>
+<text class="pos" x="158.1" y="296.0">VERB</text>
+<text class="word" x="158.1" y="335.0">잃은</text>
+<path class="edge" d="M237.7 304.0V319.0"/>
+<text class="pos" x="237.7" y="296.0">NOUN</text>
+<text class="word" x="237.7" y="335.0">것을</text>
+<path class="edge" d="M320.5 250.0L320.5 280.0"/>
+<text class="phrase" x="320.5" y="242.0">ADJP</text>
+<path class="edge" d="M320.5 304.0V319.0"/>
+<text class="pos" x="320.5" y="296.0">ADJ</text>
+<text class="word" x="320.5" y="335.0">분하게</text>
+<path class="edge" d="M406.5 304.0V319.0"/>
+<text class="pos" x="406.5" y="296.0">VERB</text>
+<text class="word" x="406.5" y="335.0">생각한</text>
+</svg>

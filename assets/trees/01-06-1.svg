@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 377 306" width="377" height="306" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">세상 참 넓다 !</title>
+<desc id="tree-description">세상 참 넓다 !. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M188.4 34.0L188.4 64.0"/>
+<text class="phrase" x="188.4" y="26.0">TOP</text>
+<path class="edge" d="M188.4 88.0L67.6 172.0"/>
+<path class="edge" d="M188.4 88.0L194.1 118.0"/>
+<path class="edge" d="M188.4 88.0L314.9 226.0"/>
+<text class="phrase" x="188.4" y="80.0">S</text>
+<path class="edge" d="M67.6 196.0L67.6 226.0"/>
+<text class="phrase" x="67.6" y="188.0">NP-SBJ</text>
+<path class="edge" d="M67.6 250.0V265.0"/>
+<text class="pos" x="67.6" y="242.0">NOUN</text>
+<text class="word" x="67.6" y="281.0">세상</text>
+<path class="edge" d="M194.1 142.0L159.1 172.0"/>
+<path class="edge" d="M194.1 142.0L234.9 226.0"/>
+<text class="phrase" x="194.1" y="134.0">ADJP</text>
+<path class="edge" d="M159.1 196.0L159.1 226.0"/>
+<text class="phrase" x="159.1" y="188.0">ADVP</text>
+<path class="edge" d="M159.1 250.0V265.0"/>
+<text class="pos" x="159.1" y="242.0">ADV</text>
+<text class="word" x="159.1" y="281.0">참</text>
+<path class="edge" d="M234.9 250.0V265.0"/>
+<text class="pos" x="234.9" y="242.0">ADJ</text>
+<text class="word" x="234.9" y="281.0">넓다</text>
+<path class="edge" d="M314.9 250.0V265.0"/>
+<text class="pos" x="314.9" y="242.0">PUNCT</text>
+<text class="word" x="314.9" y="281.0">!</text>
+</svg>

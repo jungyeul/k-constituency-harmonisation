@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1068 360" width="1068" height="360" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">99 년 미국의 온라인 소매는 360 억달러 , 유럽은 35 억달러였다 .</title>
+<desc id="tree-description">99 년 미국의 온라인 소매는 360 억달러 , 유럽은 35 억달러였다 .. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M534.2 34.0L534.2 64.0"/>
+<text class="phrase" x="534.2" y="26.0">TOP</text>
+<path class="edge" d="M534.2 88.0L91.4 226.0"/>
+<path class="edge" d="M534.2 88.0L374.4 118.0"/>
+<path class="edge" d="M534.2 88.0L628.0 280.0"/>
+<path class="edge" d="M534.2 88.0L817.2 118.0"/>
+<path class="edge" d="M534.2 88.0L1006.5 280.0"/>
+<text class="phrase" x="534.2" y="80.0">S</text>
+<path class="edge" d="M91.4 250.0L51.6 280.0"/>
+<path class="edge" d="M91.4 250.0L126.0 280.0"/>
+<text class="phrase" x="91.4" y="242.0">NP-ADV</text>
+<path class="edge" d="M51.6 304.0V319.0"/>
+<text class="pos" x="51.6" y="296.0">NUM</text>
+<text class="word" x="51.6" y="335.0">99</text>
+<path class="edge" d="M126.0 304.0V319.0"/>
+<text class="pos" x="126.0" y="296.0">NOUN</text>
+<text class="word" x="126.0" y="335.0">년</text>
+<path class="edge" d="M374.4 142.0L296.8 172.0"/>
+<path class="edge" d="M374.4 142.0L505.4 172.0"/>
+<text class="phrase" x="374.4" y="134.0">S</text>
+<path class="edge" d="M296.8 196.0L210.8 226.0"/>
+<path class="edge" d="M296.8 196.0L341.8 226.0"/>
+<text class="phrase" x="296.8" y="188.0">NP-SBJ</text>
+<path class="edge" d="M210.8 250.0L210.8 280.0"/>
+<text class="phrase" x="210.8" y="242.0">NP</text>
+<path class="edge" d="M210.8 304.0V319.0"/>
+<text class="pos" x="210.8" y="296.0">PROPN</text>
+<text class="word" x="210.8" y="335.0">미국의</text>
+<path class="edge" d="M341.8 250.0L298.8 280.0"/>
+<path class="edge" d="M341.8 250.0L384.8 280.0"/>
+<text class="phrase" x="341.8" y="242.0">NP</text>
+<path class="edge" d="M298.8 304.0V319.0"/>
+<text class="pos" x="298.8" y="296.0">NOUN</text>
+<text class="word" x="298.8" y="335.0">온라인</text>
+<path class="edge" d="M384.8 304.0V319.0"/>
+<text class="pos" x="384.8" y="296.0">NOUN</text>
+<text class="word" x="384.8" y="335.0">소매는</text>
+<path class="edge" d="M505.4 196.0L505.4 226.0"/>
+<text class="phrase" x="505.4" y="188.0">VP</text>
+<path class="edge" d="M505.4 250.0L462.4 280.0"/>
+<path class="edge" d="M505.4 250.0L540.0 280.0"/>
+<text class="phrase" x="505.4" y="242.0">NP</text>
+<path class="edge" d="M462.4 304.0V319.0"/>
+<text class="pos" x="462.4" y="296.0">NUM</text>
+<text class="word" x="462.4" y="335.0">360</text>
+<path class="edge" d="M540.0 304.0V319.0"/>
+<text class="pos" x="540.0" y="296.0">NOUN</text>
+<text class="word" x="540.0" y="335.0">억달러</text>
+<path class="edge" d="M628.0 304.0V319.0"/>
+<text class="pos" x="628.0" y="296.0">PUNCT</text>
+<text class="word" x="628.0" y="335.0">,</text>
+<path class="edge" d="M817.2 142.0L723.6 226.0"/>
+<path class="edge" d="M817.2 142.0L867.9 172.0"/>
+<text class="phrase" x="817.2" y="134.0">S</text>
+<path class="edge" d="M723.6 250.0L723.6 280.0"/>
+<text class="phrase" x="723.6" y="242.0">NP-SBJ</text>
+<path class="edge" d="M723.6 304.0V319.0"/>
+<text class="pos" x="723.6" y="296.0">PROPN</text>
+<text class="word" x="723.6" y="335.0">유럽은</text>
+<path class="edge" d="M867.9 196.0L867.9 226.0"/>
+<text class="phrase" x="867.9" y="188.0">VP</text>
+<path class="edge" d="M867.9 250.0L808.9 280.0"/>
+<path class="edge" d="M867.9 250.0L902.5 280.0"/>
+<text class="phrase" x="867.9" y="242.0">NP</text>
+<path class="edge" d="M808.9 304.0V319.0"/>
+<text class="pos" x="808.9" y="296.0">NUM</text>
+<text class="word" x="808.9" y="335.0">35</text>
+<path class="edge" d="M902.5 304.0V319.0"/>
+<text class="pos" x="902.5" y="296.0">VERB</text>
+<text class="word" x="902.5" y="335.0">억달러였다</text>
+<path class="edge" d="M1006.5 304.0V319.0"/>
+<text class="pos" x="1006.5" y="296.0">PUNCT</text>
+<text class="word" x="1006.5" y="335.0">.</text>
+</svg>

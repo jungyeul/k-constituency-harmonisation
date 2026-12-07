@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 252" width="468" height="252" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">유럽 대륙에 지대한 영향을 주었다</title>
+<desc id="tree-description">유럽 대륙에 지대한 영향을 주었다. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M234.0 34.0L105.0 64.0"/>
+<path class="edge" d="M234.0 34.0L279.0 64.0"/>
+<path class="edge" d="M234.0 34.0L408.0 172.0"/>
+<text class="phrase" x="234.0" y="26.0">VP</text>
+<path class="edge" d="M105.0 88.0L62.0 118.0"/>
+<path class="edge" d="M105.0 88.0L150.0 172.0"/>
+<text class="phrase" x="105.0" y="80.0">NP-COMP</text>
+<path class="edge" d="M62.0 142.0L62.0 172.0"/>
+<text class="phrase" x="62.0" y="134.0">NP</text>
+<path class="edge" d="M62.0 196.0V211.0"/>
+<text class="pos" x="62.0" y="188.0">PROPN</text>
+<text class="word" x="62.0" y="227.0">유럽</text>
+<path class="edge" d="M150.0 196.0V211.0"/>
+<text class="pos" x="150.0" y="188.0">NOUN</text>
+<text class="word" x="150.0" y="227.0">대륙에</text>
+<path class="edge" d="M279.0 88.0L236.0 118.0"/>
+<path class="edge" d="M279.0 88.0L322.0 172.0"/>
+<text class="phrase" x="279.0" y="80.0">NP-OBJ</text>
+<path class="edge" d="M236.0 142.0L236.0 172.0"/>
+<text class="phrase" x="236.0" y="134.0">ADJP</text>
+<path class="edge" d="M236.0 196.0V211.0"/>
+<text class="pos" x="236.0" y="188.0">ADJ</text>
+<text class="word" x="236.0" y="227.0">지대한</text>
+<path class="edge" d="M322.0 196.0V211.0"/>
+<text class="pos" x="322.0" y="188.0">NOUN</text>
+<text class="word" x="322.0" y="227.0">영향을</text>
+<path class="edge" d="M408.0 196.0V211.0"/>
+<text class="pos" x="408.0" y="188.0">VERB</text>
+<text class="word" x="408.0" y="227.0">주었다</text>
+</svg>

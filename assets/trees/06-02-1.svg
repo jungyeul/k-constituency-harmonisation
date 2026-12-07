@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 636 306" width="636" height="306" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">비가 오면 여름에도 기온이 내려갑니다 .</title>
+<desc id="tree-description">비가 오면 여름에도 기온이 내려갑니다 .. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M317.9 34.0L317.9 64.0"/>
+<text class="phrase" x="317.9" y="26.0">TOP</text>
+<path class="edge" d="M317.9 88.0L107.4 118.0"/>
+<path class="edge" d="M317.9 88.0L253.7 172.0"/>
+<path class="edge" d="M317.9 88.0L419.2 118.0"/>
+<path class="edge" d="M317.9 88.0L573.8 226.0"/>
+<text class="phrase" x="317.9" y="80.0">S</text>
+<path class="edge" d="M107.4 142.0L67.6 172.0"/>
+<path class="edge" d="M107.4 142.0L158.1 172.0"/>
+<text class="phrase" x="107.4" y="134.0">S</text>
+<path class="edge" d="M67.6 196.0L67.6 226.0"/>
+<text class="phrase" x="67.6" y="188.0">NP-SBJ</text>
+<path class="edge" d="M67.6 250.0V265.0"/>
+<text class="pos" x="67.6" y="242.0">NOUN</text>
+<text class="word" x="67.6" y="281.0">비가</text>
+<path class="edge" d="M158.1 196.0L158.1 226.0"/>
+<text class="phrase" x="158.1" y="188.0">VP</text>
+<path class="edge" d="M158.1 250.0V265.0"/>
+<text class="pos" x="158.1" y="242.0">VERB</text>
+<text class="word" x="158.1" y="281.0">오면</text>
+<path class="edge" d="M253.7 196.0L253.7 226.0"/>
+<text class="phrase" x="253.7" y="188.0">NP-COMP</text>
+<path class="edge" d="M253.7 250.0V265.0"/>
+<text class="pos" x="253.7" y="242.0">NOUN</text>
+<text class="word" x="253.7" y="281.0">여름에도</text>
+<path class="edge" d="M419.2 142.0L360.2 172.0"/>
+<path class="edge" d="M419.2 142.0L469.8 172.0"/>
+<text class="phrase" x="419.2" y="134.0">S</text>
+<path class="edge" d="M360.2 196.0L360.2 226.0"/>
+<text class="phrase" x="360.2" y="188.0">NP-SBJ</text>
+<path class="edge" d="M360.2 250.0V265.0"/>
+<text class="pos" x="360.2" y="242.0">NOUN</text>
+<text class="word" x="360.2" y="281.0">기온이</text>
+<path class="edge" d="M469.8 196.0L469.8 226.0"/>
+<text class="phrase" x="469.8" y="188.0">VP</text>
+<path class="edge" d="M469.8 250.0V265.0"/>
+<text class="pos" x="469.8" y="242.0">VERB</text>
+<text class="word" x="469.8" y="281.0">내려갑니다</text>
+<path class="edge" d="M573.8 250.0V265.0"/>
+<text class="pos" x="573.8" y="242.0">PUNCT</text>
+<text class="word" x="573.8" y="281.0">.</text>
+</svg>

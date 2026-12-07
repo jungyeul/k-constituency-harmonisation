@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 306" width="456" height="306" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">이른바 12.12 증시부양대책을 발표했다</title>
+<desc id="tree-description">이른바 12.12 증시부양대책을 발표했다. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M228.2 34.0L177.2 64.0"/>
+<path class="edge" d="M228.2 34.0L388.4 226.0"/>
+<text class="phrase" x="228.2" y="26.0">VP</text>
+<path class="edge" d="M177.2 88.0L60.0 172.0"/>
+<path class="edge" d="M177.2 88.0L220.2 118.0"/>
+<text class="phrase" x="177.2" y="80.0">NP-OBJ</text>
+<path class="edge" d="M60.0 196.0L60.0 226.0"/>
+<text class="phrase" x="60.0" y="188.0">ADVP</text>
+<path class="edge" d="M60.0 250.0V265.0"/>
+<text class="pos" x="60.0" y="242.0">ADV</text>
+<text class="word" x="60.0" y="281.0">이른바</text>
+<path class="edge" d="M220.2 142.0L145.2 172.0"/>
+<path class="edge" d="M220.2 142.0L262.4 226.0"/>
+<text class="phrase" x="220.2" y="134.0">NP</text>
+<path class="edge" d="M145.2 196.0L145.2 226.0"/>
+<text class="phrase" x="145.2" y="188.0">NP</text>
+<path class="edge" d="M145.2 250.0V265.0"/>
+<text class="pos" x="145.2" y="242.0">NUM</text>
+<text class="word" x="145.2" y="281.0">12.12</text>
+<path class="edge" d="M262.4 250.0V265.0"/>
+<text class="pos" x="262.4" y="242.0">NOUN</text>
+<text class="word" x="262.4" y="281.0">증시부양대책을</text>
+<path class="edge" d="M388.4 250.0V265.0"/>
+<text class="pos" x="388.4" y="242.0">VERB</text>
+<text class="word" x="388.4" y="281.0">발표했다</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 301 306" width="301" height="306" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">글을 읽는 사람의</title>
+<desc id="tree-description">글을 읽는 사람의. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M150.4 34.0L107.4 64.0"/>
+<path class="edge" d="M150.4 34.0L240.9 226.0"/>
+<text class="phrase" x="150.4" y="26.0">NP</text>
+<path class="edge" d="M107.4 88.0L107.4 118.0"/>
+<text class="phrase" x="107.4" y="80.0">S</text>
+<path class="edge" d="M107.4 142.0L67.6 172.0"/>
+<path class="edge" d="M107.4 142.0L158.1 226.0"/>
+<text class="phrase" x="107.4" y="134.0">VP</text>
+<path class="edge" d="M67.6 196.0L67.6 226.0"/>
+<text class="phrase" x="67.6" y="188.0">NP-OBJ</text>
+<path class="edge" d="M67.6 250.0V265.0"/>
+<text class="pos" x="67.6" y="242.0">NOUN</text>
+<text class="word" x="67.6" y="281.0">글을</text>
+<path class="edge" d="M158.1 250.0V265.0"/>
+<text class="pos" x="158.1" y="242.0">VERB</text>
+<text class="word" x="158.1" y="281.0">읽는</text>
+<path class="edge" d="M240.9 250.0V265.0"/>
+<text class="pos" x="240.9" y="242.0">NOUN</text>
+<text class="word" x="240.9" y="281.0">사람의</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 306" width="352" height="306" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">이 손 놔요 .</title>
+<desc id="tree-description">이 손 놔요 .. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M176.2 34.0L176.2 64.0"/>
+<text class="phrase" x="176.2" y="26.0">TOP</text>
+<path class="edge" d="M176.2 88.0L131.2 118.0"/>
+<path class="edge" d="M176.2 88.0L290.4 226.0"/>
+<text class="phrase" x="176.2" y="80.0">S</text>
+<path class="edge" d="M131.2 142.0L91.4 172.0"/>
+<path class="edge" d="M131.2 142.0L205.6 226.0"/>
+<text class="phrase" x="131.2" y="134.0">VP</text>
+<path class="edge" d="M91.4 196.0L51.6 226.0"/>
+<path class="edge" d="M91.4 196.0L126.0 226.0"/>
+<text class="phrase" x="91.4" y="188.0">NP-OBJ</text>
+<path class="edge" d="M51.6 250.0V265.0"/>
+<text class="pos" x="51.6" y="242.0">DET</text>
+<text class="word" x="51.6" y="281.0">이</text>
+<path class="edge" d="M126.0 250.0V265.0"/>
+<text class="pos" x="126.0" y="242.0">NOUN</text>
+<text class="word" x="126.0" y="281.0">손</text>
+<path class="edge" d="M205.6 250.0V265.0"/>
+<text class="pos" x="205.6" y="242.0">VERB</text>
+<text class="word" x="205.6" y="281.0">놔요</text>
+<path class="edge" d="M290.4 250.0V265.0"/>
+<text class="pos" x="290.4" y="242.0">PUNCT</text>
+<text class="word" x="290.4" y="281.0">.</text>
+</svg>

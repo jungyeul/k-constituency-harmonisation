@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 262 198" width="262" height="198" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">한 편의 시</title>
+<desc id="tree-description">한 편의 시. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M131.2 34.0L91.4 64.0"/>
+<path class="edge" d="M131.2 34.0L205.6 118.0"/>
+<text class="phrase" x="131.2" y="26.0">NP</text>
+<path class="edge" d="M91.4 88.0L51.6 118.0"/>
+<path class="edge" d="M91.4 88.0L126.0 118.0"/>
+<text class="phrase" x="91.4" y="80.0">NP</text>
+<path class="edge" d="M51.6 142.0V157.0"/>
+<text class="pos" x="51.6" y="134.0">DET</text>
+<text class="word" x="51.6" y="173.0">한</text>
+<path class="edge" d="M126.0 142.0V157.0"/>
+<text class="pos" x="126.0" y="134.0">NOUN</text>
+<text class="word" x="126.0" y="173.0">편의</text>
+<path class="edge" d="M205.6 142.0V157.0"/>
+<text class="pos" x="205.6" y="134.0">NOUN</text>
+<text class="word" x="205.6" y="173.0">시</text>
+</svg>

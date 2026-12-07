@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 387 252" width="387" height="252" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">분명히 값이 상당히 뛴</title>
+<desc id="tree-description">분명히 값이 상당히 뛴. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M193.4 34.0L60.0 118.0"/>
+<path class="edge" d="M193.4 34.0L153.6 118.0"/>
+<path class="edge" d="M193.4 34.0L287.1 64.0"/>
+<text class="phrase" x="193.4" y="26.0">S</text>
+<path class="edge" d="M60.0 142.0L60.0 172.0"/>
+<text class="phrase" x="60.0" y="134.0">ADVP</text>
+<path class="edge" d="M60.0 196.0V211.0"/>
+<text class="pos" x="60.0" y="188.0">ADV</text>
+<text class="word" x="60.0" y="227.0">분명히</text>
+<path class="edge" d="M153.6 142.0L153.6 172.0"/>
+<text class="phrase" x="153.6" y="134.0">NP-SBJ</text>
+<path class="edge" d="M153.6 196.0V211.0"/>
+<text class="pos" x="153.6" y="188.0">NOUN</text>
+<text class="word" x="153.6" y="227.0">값이</text>
+<path class="edge" d="M287.1 88.0L247.3 118.0"/>
+<path class="edge" d="M287.1 88.0L330.1 172.0"/>
+<text class="phrase" x="287.1" y="80.0">VP</text>
+<path class="edge" d="M247.3 142.0L247.3 172.0"/>
+<text class="phrase" x="247.3" y="134.0">ADVP</text>
+<path class="edge" d="M247.3 196.0V211.0"/>
+<text class="pos" x="247.3" y="188.0">ADV</text>
+<text class="word" x="247.3" y="227.0">상당히</text>
+<path class="edge" d="M330.1 196.0V211.0"/>
+<text class="pos" x="330.1" y="188.0">VERB</text>
+<text class="word" x="330.1" y="227.0">뛴</text>
+</svg>

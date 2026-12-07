@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 498 306" width="498" height="306" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">외국인과 부유층만 돈을 벌게 하는</title>
+<desc id="tree-description">외국인과 부유층만 돈을 벌게 하는. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M249.2 34.0L209.4 64.0"/>
+<path class="edge" d="M249.2 34.0L441.7 226.0"/>
+<text class="phrase" x="249.2" y="26.0">VP</text>
+<path class="edge" d="M209.4 88.0L119.0 118.0"/>
+<path class="edge" d="M209.4 88.0L311.4 118.0"/>
+<text class="phrase" x="209.4" y="80.0">S-COMP</text>
+<path class="edge" d="M119.0 142.0L68.0 172.0"/>
+<path class="edge" d="M119.0 142.0L170.0 172.0"/>
+<text class="phrase" x="119.0" y="134.0">NP-SBJ</text>
+<path class="edge" d="M68.0 196.0L68.0 226.0"/>
+<text class="phrase" x="68.0" y="188.0">NP</text>
+<path class="edge" d="M68.0 250.0V265.0"/>
+<text class="pos" x="68.0" y="242.0">NOUN</text>
+<text class="word" x="68.0" y="281.0">외국인과</text>
+<path class="edge" d="M170.0 196.0L170.0 226.0"/>
+<text class="phrase" x="170.0" y="188.0">NP</text>
+<path class="edge" d="M170.0 250.0V265.0"/>
+<text class="pos" x="170.0" y="242.0">NOUN</text>
+<text class="word" x="170.0" y="281.0">부유층만</text>
+<path class="edge" d="M311.4 142.0L271.6 172.0"/>
+<path class="edge" d="M311.4 142.0L362.1 226.0"/>
+<text class="phrase" x="311.4" y="134.0">VP</text>
+<path class="edge" d="M271.6 196.0L271.6 226.0"/>
+<text class="phrase" x="271.6" y="188.0">NP-OBJ</text>
+<path class="edge" d="M271.6 250.0V265.0"/>
+<text class="pos" x="271.6" y="242.0">NOUN</text>
+<text class="word" x="271.6" y="281.0">돈을</text>
+<path class="edge" d="M362.1 250.0V265.0"/>
+<text class="pos" x="362.1" y="242.0">VERB</text>
+<text class="word" x="362.1" y="281.0">벌게</text>
+<path class="edge" d="M441.7 250.0V265.0"/>
+<text class="pos" x="441.7" y="242.0">VERB</text>
+<text class="word" x="441.7" y="281.0">하는</text>
+</svg>

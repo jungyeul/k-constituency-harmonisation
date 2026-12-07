@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 306" width="372" height="306" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">긍정적으로 검토하겠다고 말했다</title>
+<desc id="tree-description">긍정적으로 검토하겠다고 말했다. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M186.0 34.0L143.0 64.0"/>
+<path class="edge" d="M186.0 34.0L312.0 226.0"/>
+<text class="phrase" x="186.0" y="26.0">VP</text>
+<path class="edge" d="M143.0 88.0L143.0 118.0"/>
+<text class="phrase" x="143.0" y="80.0">S-COMP</text>
+<path class="edge" d="M143.0 142.0L76.0 172.0"/>
+<path class="edge" d="M143.0 142.0L202.0 172.0"/>
+<text class="phrase" x="143.0" y="134.0">VP</text>
+<path class="edge" d="M76.0 196.0L76.0 226.0"/>
+<text class="phrase" x="76.0" y="188.0">NP-ADV</text>
+<path class="edge" d="M76.0 250.0V265.0"/>
+<text class="pos" x="76.0" y="242.0">NOUN</text>
+<text class="word" x="76.0" y="281.0">긍정적으로</text>
+<path class="edge" d="M202.0 196.0L202.0 226.0"/>
+<text class="phrase" x="202.0" y="188.0">VP</text>
+<path class="edge" d="M202.0 250.0V265.0"/>
+<text class="pos" x="202.0" y="242.0">VERB</text>
+<text class="word" x="202.0" y="281.0">검토하겠다고</text>
+<path class="edge" d="M312.0 250.0V265.0"/>
+<text class="pos" x="312.0" y="242.0">VERB</text>
+<text class="word" x="312.0" y="281.0">말했다</text>
+</svg>

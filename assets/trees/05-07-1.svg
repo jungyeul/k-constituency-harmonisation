@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 519 306" width="519" height="306" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">&quot; 두고 보자 &quot; 고 말했다</title>
+<desc id="tree-description">&quot; 두고 보자 &quot; 고 말했다. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M259.4 34.0L216.4 64.0"/>
+<path class="edge" d="M259.4 34.0L458.8 226.0"/>
+<text class="phrase" x="259.4" y="26.0">VP</text>
+<path class="edge" d="M216.4 88.0L62.0 226.0"/>
+<path class="edge" d="M216.4 88.0L181.8 118.0"/>
+<path class="edge" d="M216.4 88.0L301.6 226.0"/>
+<path class="edge" d="M216.4 88.0L381.2 226.0"/>
+<text class="phrase" x="216.4" y="80.0">S-COMP</text>
+<path class="edge" d="M62.0 250.0V265.0"/>
+<text class="pos" x="62.0" y="242.0">PUNCT</text>
+<text class="word" x="62.0" y="281.0">&quot;</text>
+<path class="edge" d="M181.8 142.0L146.8 172.0"/>
+<path class="edge" d="M181.8 142.0L221.6 226.0"/>
+<text class="phrase" x="181.8" y="134.0">VP</text>
+<path class="edge" d="M146.8 196.0L146.8 226.0"/>
+<text class="phrase" x="146.8" y="188.0">VP</text>
+<path class="edge" d="M146.8 250.0V265.0"/>
+<text class="pos" x="146.8" y="242.0">VERB</text>
+<text class="word" x="146.8" y="281.0">두고</text>
+<path class="edge" d="M221.6 250.0V265.0"/>
+<text class="pos" x="221.6" y="242.0">AUX</text>
+<text class="word" x="221.6" y="281.0">보자</text>
+<path class="edge" d="M301.6 250.0V265.0"/>
+<text class="pos" x="301.6" y="242.0">PUNCT</text>
+<text class="word" x="301.6" y="281.0">&quot;</text>
+<path class="edge" d="M381.2 250.0V265.0"/>
+<text class="pos" x="381.2" y="242.0">ADP</text>
+<text class="word" x="381.2" y="281.0">고</text>
+<path class="edge" d="M458.8 250.0V265.0"/>
+<text class="pos" x="458.8" y="242.0">VERB</text>
+<text class="word" x="458.8" y="281.0">말했다</text>
+</svg>

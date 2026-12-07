@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 225 198" width="225" height="198" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">미국에 갔다</title>
+<desc id="tree-description">미국에 갔다. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M112.6 34.0L72.8 64.0"/>
+<path class="edge" d="M112.6 34.0L168.5 118.0"/>
+<text class="phrase" x="112.6" y="26.0">VP</text>
+<path class="edge" d="M72.8 88.0L72.8 118.0"/>
+<text class="phrase" x="72.8" y="80.0">NP-COMP</text>
+<path class="edge" d="M72.8 142.0V157.0"/>
+<text class="pos" x="72.8" y="134.0">PROPN</text>
+<text class="word" x="72.8" y="173.0">미국에</text>
+<path class="edge" d="M168.5 142.0V157.0"/>
+<text class="pos" x="168.5" y="134.0">VERB</text>
+<text class="word" x="168.5" y="173.0">갔다</text>
+</svg>

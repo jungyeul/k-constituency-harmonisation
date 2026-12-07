@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 359 252" width="359" height="252" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">뇌우나 눈이 내릴 때</title>
+<desc id="tree-description">뇌우나 눈이 내릴 때. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M179.4 34.0L139.6 64.0"/>
+<path class="edge" d="M179.4 34.0L302.0 172.0"/>
+<text class="phrase" x="179.4" y="26.0">NP-ADV</text>
+<path class="edge" d="M139.6 88.0L99.8 118.0"/>
+<path class="edge" d="M139.6 88.0L222.4 118.0"/>
+<text class="phrase" x="139.6" y="80.0">S</text>
+<path class="edge" d="M99.8 142.0L60.0 172.0"/>
+<path class="edge" d="M99.8 142.0L142.8 172.0"/>
+<text class="phrase" x="99.8" y="134.0">NP-SBJ</text>
+<path class="edge" d="M60.0 196.0V211.0"/>
+<text class="pos" x="60.0" y="188.0">NOUN</text>
+<text class="word" x="60.0" y="227.0">뇌우나</text>
+<path class="edge" d="M142.8 196.0V211.0"/>
+<text class="pos" x="142.8" y="188.0">NOUN</text>
+<text class="word" x="142.8" y="227.0">눈이</text>
+<path class="edge" d="M222.4 142.0L222.4 172.0"/>
+<text class="phrase" x="222.4" y="134.0">VP</text>
+<path class="edge" d="M222.4 196.0V211.0"/>
+<text class="pos" x="222.4" y="188.0">VERB</text>
+<text class="word" x="222.4" y="227.0">내릴</text>
+<path class="edge" d="M302.0 196.0V211.0"/>
+<text class="pos" x="302.0" y="188.0">NOUN</text>
+<text class="word" x="302.0" y="227.0">때</text>
+</svg>

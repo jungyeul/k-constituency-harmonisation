@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 409 252" width="409" height="252" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">체첸군도 6 백여명이 숨졌다고</title>
+<desc id="tree-description">체첸군도 6 백여명이 숨졌다고. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M204.6 34.0L68.0 118.0"/>
+<path class="edge" d="M204.6 34.0L255.6 64.0"/>
+<text class="phrase" x="204.6" y="26.0">S</text>
+<path class="edge" d="M68.0 142.0L68.0 172.0"/>
+<text class="phrase" x="68.0" y="134.0">NP-SBJ</text>
+<path class="edge" d="M68.0 196.0V211.0"/>
+<text class="pos" x="68.0" y="188.0">NOUN</text>
+<text class="word" x="68.0" y="227.0">체첸군도</text>
+<path class="edge" d="M255.6 88.0L204.6 118.0"/>
+<path class="edge" d="M255.6 88.0L341.2 118.0"/>
+<text class="phrase" x="255.6" y="80.0">VP</text>
+<path class="edge" d="M204.6 142.0L153.6 172.0"/>
+<path class="edge" d="M204.6 142.0L239.2 172.0"/>
+<text class="phrase" x="204.6" y="134.0">NP-ADV</text>
+<path class="edge" d="M153.6 196.0V211.0"/>
+<text class="pos" x="153.6" y="188.0">NUM</text>
+<text class="word" x="153.6" y="227.0">6</text>
+<path class="edge" d="M239.2 196.0V211.0"/>
+<text class="pos" x="239.2" y="188.0">NOUN</text>
+<text class="word" x="239.2" y="227.0">백여명이</text>
+<path class="edge" d="M341.2 142.0L341.2 172.0"/>
+<text class="phrase" x="341.2" y="134.0">VP</text>
+<path class="edge" d="M341.2 196.0V211.0"/>
+<text class="pos" x="341.2" y="188.0">VERB</text>
+<text class="word" x="341.2" y="227.0">숨졌다고</text>
+</svg>

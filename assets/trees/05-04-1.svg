@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 453 414" width="453" height="414" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">꽤 많은 돈을 모았다는 소문도</title>
+<desc id="tree-description">꽤 많은 돈을 모았다는 소문도. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M226.6 34.0L183.6 64.0"/>
+<path class="edge" d="M226.6 34.0L393.2 334.0"/>
+<text class="phrase" x="226.6" y="26.0">NP-SBJ</text>
+<path class="edge" d="M183.6 88.0L183.6 118.0"/>
+<text class="phrase" x="183.6" y="80.0">S</text>
+<path class="edge" d="M183.6 142.0L132.6 172.0"/>
+<path class="edge" d="M183.6 142.0L299.2 334.0"/>
+<text class="phrase" x="183.6" y="134.0">VP</text>
+<path class="edge" d="M132.6 196.0L92.8 226.0"/>
+<path class="edge" d="M132.6 196.0L208.4 334.0"/>
+<text class="phrase" x="132.6" y="188.0">NP-OBJ</text>
+<path class="edge" d="M92.8 250.0L57.8 280.0"/>
+<path class="edge" d="M92.8 250.0L133.6 334.0"/>
+<text class="phrase" x="92.8" y="242.0">ADJP</text>
+<path class="edge" d="M57.8 304.0L57.8 334.0"/>
+<text class="phrase" x="57.8" y="296.0">ADVP</text>
+<path class="edge" d="M57.8 358.0V373.0"/>
+<text class="pos" x="57.8" y="350.0">ADV</text>
+<text class="word" x="57.8" y="389.0">꽤</text>
+<path class="edge" d="M133.6 358.0V373.0"/>
+<text class="pos" x="133.6" y="350.0">ADJ</text>
+<text class="word" x="133.6" y="389.0">많은</text>
+<path class="edge" d="M208.4 358.0V373.0"/>
+<text class="pos" x="208.4" y="350.0">NOUN</text>
+<text class="word" x="208.4" y="389.0">돈을</text>
+<path class="edge" d="M299.2 358.0V373.0"/>
+<text class="pos" x="299.2" y="350.0">VERB</text>
+<text class="word" x="299.2" y="389.0">모았다는</text>
+<path class="edge" d="M393.2 358.0V373.0"/>
+<text class="pos" x="393.2" y="350.0">NOUN</text>
+<text class="word" x="393.2" y="389.0">소문도</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 505 414" width="505" height="414" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">물체가 낙하하는 사실에만 관계된 것이</title>
+<desc id="tree-description">물체가 낙하하는 사실에만 관계된 것이. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M252.4 34.0L212.6 64.0"/>
+<path class="edge" d="M252.4 34.0L448.1 334.0"/>
+<text class="phrase" x="252.4" y="26.0">NP-COMP</text>
+<path class="edge" d="M212.6 88.0L212.6 118.0"/>
+<text class="phrase" x="212.6" y="80.0">S</text>
+<path class="edge" d="M212.6 142.0L169.6 172.0"/>
+<path class="edge" d="M212.6 142.0L365.3 334.0"/>
+<text class="phrase" x="212.6" y="134.0">VP</text>
+<path class="edge" d="M169.6 196.0L118.6 226.0"/>
+<path class="edge" d="M169.6 196.0L271.3 334.0"/>
+<text class="phrase" x="169.6" y="188.0">NP-COMP</text>
+<path class="edge" d="M118.6 250.0L67.6 280.0"/>
+<path class="edge" d="M118.6 250.0L169.3 280.0"/>
+<text class="phrase" x="118.6" y="242.0">S</text>
+<path class="edge" d="M67.6 304.0L67.6 334.0"/>
+<text class="phrase" x="67.6" y="296.0">NP-SBJ</text>
+<path class="edge" d="M67.6 358.0V373.0"/>
+<text class="pos" x="67.6" y="350.0">NOUN</text>
+<text class="word" x="67.6" y="389.0">물체가</text>
+<path class="edge" d="M169.3 304.0L169.3 334.0"/>
+<text class="phrase" x="169.3" y="296.0">VP</text>
+<path class="edge" d="M169.3 358.0V373.0"/>
+<text class="pos" x="169.3" y="350.0">VERB</text>
+<text class="word" x="169.3" y="389.0">낙하하는</text>
+<path class="edge" d="M271.3 358.0V373.0"/>
+<text class="pos" x="271.3" y="350.0">NOUN</text>
+<text class="word" x="271.3" y="389.0">사실에만</text>
+<path class="edge" d="M365.3 358.0V373.0"/>
+<text class="pos" x="365.3" y="350.0">VERB</text>
+<text class="word" x="365.3" y="389.0">관계된</text>
+<path class="edge" d="M448.1 358.0V373.0"/>
+<text class="pos" x="448.1" y="350.0">NOUN</text>
+<text class="word" x="448.1" y="389.0">것이</text>
+</svg>

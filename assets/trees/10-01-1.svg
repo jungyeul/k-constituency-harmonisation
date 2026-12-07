@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 144" width="290" height="144" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">귀빈 및 외계인</title>
+<desc id="tree-description">귀빈 및 외계인. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M144.8 34.0L56.8 64.0"/>
+<path class="edge" d="M144.8 34.0L141.6 64.0"/>
+<path class="edge" d="M144.8 34.0L229.6 64.0"/>
+<text class="phrase" x="144.8" y="26.0">NP</text>
+<path class="edge" d="M56.8 88.0V103.0"/>
+<text class="pos" x="56.8" y="80.0">NOUN</text>
+<text class="word" x="56.8" y="119.0">귀빈</text>
+<path class="edge" d="M141.6 88.0V103.0"/>
+<text class="pos" x="141.6" y="80.0">CCONJ</text>
+<text class="word" x="141.6" y="119.0">및</text>
+<path class="edge" d="M229.6 88.0V103.0"/>
+<text class="pos" x="229.6" y="80.0">NOUN</text>
+<text class="word" x="229.6" y="119.0">외계인</text>
+</svg>

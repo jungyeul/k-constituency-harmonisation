@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 252" width="450" height="252" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">그래서 그런 말이 있었다 .</title>
+<desc id="tree-description">그래서 그런 말이 있었다 .. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M224.8 34.0L224.8 64.0"/>
+<text class="phrase" x="224.8" y="26.0">TOP</text>
+<path class="edge" d="M224.8 88.0L62.0 118.0"/>
+<path class="edge" d="M224.8 88.0L181.8 118.0"/>
+<path class="edge" d="M224.8 88.0L299.6 118.0"/>
+<path class="edge" d="M224.8 88.0L387.6 172.0"/>
+<text class="phrase" x="224.8" y="80.0">S</text>
+<path class="edge" d="M62.0 142.0L62.0 172.0"/>
+<text class="phrase" x="62.0" y="134.0">ADVP</text>
+<path class="edge" d="M62.0 196.0V211.0"/>
+<text class="pos" x="62.0" y="188.0">CCONJ</text>
+<text class="word" x="62.0" y="227.0">그래서</text>
+<path class="edge" d="M181.8 142.0L142.0 172.0"/>
+<path class="edge" d="M181.8 142.0L216.8 172.0"/>
+<text class="phrase" x="181.8" y="134.0">NP-SBJ</text>
+<path class="edge" d="M142.0 196.0V211.0"/>
+<text class="pos" x="142.0" y="188.0">DET</text>
+<text class="word" x="142.0" y="227.0">그런</text>
+<path class="edge" d="M216.8 196.0V211.0"/>
+<text class="pos" x="216.8" y="188.0">NOUN</text>
+<text class="word" x="216.8" y="227.0">말이</text>
+<path class="edge" d="M299.6 142.0L299.6 172.0"/>
+<text class="phrase" x="299.6" y="134.0">ADJP</text>
+<path class="edge" d="M299.6 196.0V211.0"/>
+<text class="pos" x="299.6" y="188.0">ADJ</text>
+<text class="word" x="299.6" y="227.0">있었다</text>
+<path class="edge" d="M387.6 196.0V211.0"/>
+<text class="pos" x="387.6" y="188.0">PUNCT</text>
+<text class="word" x="387.6" y="227.0">.</text>
+</svg>

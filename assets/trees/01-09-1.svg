@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 484 414" width="484" height="414" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">귀 아픈 소리를 내기 일쑤였다</title>
+<desc id="tree-description">귀 아픈 소리를 내기 일쑤였다. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M242.2 34.0L191.2 64.0"/>
+<path class="edge" d="M242.2 34.0L416.5 280.0"/>
+<text class="phrase" x="242.2" y="26.0">S</text>
+<path class="edge" d="M191.2 88.0L191.2 118.0"/>
+<text class="phrase" x="191.2" y="80.0">S-SBJ</text>
+<path class="edge" d="M191.2 142.0L151.4 172.0"/>
+<path class="edge" d="M191.2 142.0L325.7 334.0"/>
+<text class="phrase" x="191.2" y="134.0">VP</text>
+<path class="edge" d="M151.4 196.0L108.4 226.0"/>
+<path class="edge" d="M151.4 196.0L242.9 334.0"/>
+<text class="phrase" x="151.4" y="188.0">NP-OBJ</text>
+<path class="edge" d="M108.4 250.0L67.6 280.0"/>
+<path class="edge" d="M108.4 250.0L159.1 280.0"/>
+<text class="phrase" x="108.4" y="242.0">S</text>
+<path class="edge" d="M67.6 304.0L67.6 334.0"/>
+<text class="phrase" x="67.6" y="296.0">NP-SBJ</text>
+<path class="edge" d="M67.6 358.0V373.0"/>
+<text class="pos" x="67.6" y="350.0">NOUN</text>
+<text class="word" x="67.6" y="389.0">귀</text>
+<path class="edge" d="M159.1 304.0L159.1 334.0"/>
+<text class="phrase" x="159.1" y="296.0">ADJP</text>
+<path class="edge" d="M159.1 358.0V373.0"/>
+<text class="pos" x="159.1" y="350.0">ADJ</text>
+<text class="word" x="159.1" y="389.0">아픈</text>
+<path class="edge" d="M242.9 358.0V373.0"/>
+<text class="pos" x="242.9" y="350.0">NOUN</text>
+<text class="word" x="242.9" y="389.0">소리를</text>
+<path class="edge" d="M325.7 358.0V373.0"/>
+<text class="pos" x="325.7" y="350.0">NOUN</text>
+<text class="word" x="325.7" y="389.0">내기</text>
+<path class="edge" d="M416.5 304.0L416.5 334.0"/>
+<text class="phrase" x="416.5" y="296.0">VP</text>
+<path class="edge" d="M416.5 358.0V373.0"/>
+<text class="pos" x="416.5" y="350.0">VERB</text>
+<text class="word" x="416.5" y="389.0">일쑤였다</text>
+</svg>

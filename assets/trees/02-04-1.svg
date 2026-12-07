@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 479 306" width="479" height="306" role="img" aria-labelledby="tree-title tree-description">
+<title id="tree-title">이 제안을 주주들의 승인을 받았으나</title>
+<desc id="tree-description">이 제안을 주주들의 승인을 받았으나. 구범주 아래에 어절과 UPOS를 표시한 구구조 트리.</desc>
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;text-anchor:middle;fill:#242a3a}.phrase{fill:#353779;font-family:Georgia,"Times New Roman",serif}.pos{fill:#46615c;font-size:14px}.edge{stroke:#979da8;stroke-width:1.1;fill:none}.word{font-family:"AppleMyungjo","Noto Serif KR",Batang,serif}</style>
+<path class="edge" d="M239.6 34.0L94.6 172.0"/>
+<path class="edge" d="M239.6 34.0L317.2 64.0"/>
+<text class="phrase" x="239.6" y="26.0">VP</text>
+<path class="edge" d="M94.6 196.0L51.6 226.0"/>
+<path class="edge" d="M94.6 196.0L129.2 226.0"/>
+<text class="phrase" x="94.6" y="188.0">NP-OBJ</text>
+<path class="edge" d="M51.6 250.0V265.0"/>
+<text class="pos" x="51.6" y="242.0">DET</text>
+<text class="word" x="51.6" y="281.0">이</text>
+<path class="edge" d="M129.2 250.0V265.0"/>
+<text class="pos" x="129.2" y="242.0">NOUN</text>
+<text class="word" x="129.2" y="281.0">제안을</text>
+<path class="edge" d="M317.2 88.0L266.2 118.0"/>
+<path class="edge" d="M317.2 88.0L411.2 226.0"/>
+<text class="phrase" x="317.2" y="80.0">VP</text>
+<path class="edge" d="M266.2 142.0L223.2 172.0"/>
+<path class="edge" d="M266.2 142.0L317.2 172.0"/>
+<text class="phrase" x="266.2" y="134.0">NP-OBJ</text>
+<path class="edge" d="M223.2 196.0L223.2 226.0"/>
+<text class="phrase" x="223.2" y="188.0">NP</text>
+<path class="edge" d="M223.2 250.0V265.0"/>
+<text class="pos" x="223.2" y="242.0">NOUN</text>
+<text class="word" x="223.2" y="281.0">주주들의</text>
+<path class="edge" d="M317.2 196.0L317.2 226.0"/>
+<text class="phrase" x="317.2" y="188.0">NP</text>
+<path class="edge" d="M317.2 250.0V265.0"/>
+<text class="pos" x="317.2" y="242.0">NOUN</text>
+<text class="word" x="317.2" y="281.0">승인을</text>
+<path class="edge" d="M411.2 250.0V265.0"/>
+<text class="pos" x="411.2" y="242.0">VERB</text>
+<text class="word" x="411.2" y="281.0">받았으나</text>
+</svg>
