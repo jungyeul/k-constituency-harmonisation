@@ -1,0 +1,3461 @@
+{
+  "01-01": [
+    {
+      "id": "01-01-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGEO0292.xml-s00549",
+      "span": [
+        1,
+        5
+      ],
+      "text": "그가 큰 소리로 웃었다 .",
+      "tree": "(TOP (S (NP-SBJ (PRON 그가)) (VP (NP-ADV (ADJP (ADJ 큰)) (NOUN 소리로)) (VERB 웃었다)) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "그가",
+          "upos": "PRON",
+          "analysis": "그/NP+가/JKS"
+        },
+        {
+          "form": "큰",
+          "upos": "ADJ",
+          "analysis": "크/VA+ㄴ/ETM"
+        },
+        {
+          "form": "소리로",
+          "upos": "NOUN",
+          "analysis": "소리/NNG+로/JKB"
+        },
+        {
+          "form": "웃었다",
+          "upos": "VERB",
+          "analysis": "웃/VV+었/EP+다/EF"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./SF"
+        }
+      ]
+    }
+  ],
+  "01-02": [
+    {
+      "id": "01-02-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGHO0437.xml-s01719",
+      "span": [
+        1,
+        4
+      ],
+      "text": "그는 눈을 감았다 .",
+      "tree": "(TOP (S (NP-SBJ (PRON 그는)) (VP (NP-OBJ (NOUN 눈을)) (VERB 감았다)) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "그는",
+          "upos": "PRON",
+          "analysis": "그/NP+는/JX"
+        },
+        {
+          "form": "눈을",
+          "upos": "NOUN",
+          "analysis": "눈/NNG+을/JKO"
+        },
+        {
+          "form": "감았다",
+          "upos": "VERB",
+          "analysis": "감/VV+았/EP+다/EF"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./SF"
+        }
+      ]
+    }
+  ],
+  "01-03": [
+    {
+      "id": "01-03-1",
+      "corpus": "penn",
+      "split": "train",
+      "sentence_id": "306002.fid.utf8-s00075",
+      "span": [
+        18,
+        19
+      ],
+      "text": "미국에 갔다",
+      "tree": "(VP (NP-COMP (PROPN 미국에)) (VERB 갔다))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "미국에",
+          "upos": "PROPN",
+          "analysis": "미국/NPR+에/PAD"
+        },
+        {
+          "form": "갔다",
+          "upos": "VERB",
+          "analysis": "가/VV+었/EPF+다/ECS"
+        }
+      ]
+    }
+  ],
+  "01-04": [
+    {
+      "id": "01-04-1",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "MH2_0024.TREE-s00221",
+      "span": [
+        4,
+        8
+      ],
+      "text": "유럽 대륙에 지대한 영향을 주었다",
+      "tree": "(VP (NP-COMP (NP (PROPN 유럽)) (NOUN 대륙에)) (NP-OBJ (ADJP (ADJ 지대한)) (NOUN 영향을)) (VERB 주었다))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "유럽",
+          "upos": "PROPN",
+          "analysis": "유럽/nq"
+        },
+        {
+          "form": "대륙에",
+          "upos": "NOUN",
+          "analysis": "대륙/ncn+에/jca"
+        },
+        {
+          "form": "지대한",
+          "upos": "ADJ",
+          "analysis": "지대/ncps+하/xsm+ㄴ/etm"
+        },
+        {
+          "form": "영향을",
+          "upos": "NOUN",
+          "analysis": "영향/ncn+을/jco"
+        },
+        {
+          "form": "주었다",
+          "upos": "VERB",
+          "analysis": "주/pvg+었/ep+다/ef"
+        }
+      ]
+    },
+    {
+      "id": "01-04-2",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGAE0200.xml-s02032",
+      "span": [
+        7,
+        11
+      ],
+      "text": "1%의 이익을 남성 그룹에 주었다",
+      "tree": "(VP (NP-OBJ (NP (NUM 1%의)) (NOUN 이익을)) (NP-COMP (NP (NOUN 남성)) (NOUN 그룹에)) (VERB 주었다))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "1%의",
+          "upos": "NUM",
+          "analysis": "1/SN+%25/SW+의/JKG"
+        },
+        {
+          "form": "이익을",
+          "upos": "NOUN",
+          "analysis": "이익/NNG+을/JKO"
+        },
+        {
+          "form": "남성",
+          "upos": "NOUN",
+          "analysis": "남성/NNG"
+        },
+        {
+          "form": "그룹에",
+          "upos": "NOUN",
+          "analysis": "그룹/NNG+에/JKB"
+        },
+        {
+          "form": "주었다",
+          "upos": "VERB",
+          "analysis": "주/VV+었/EP+다/EF"
+        }
+      ]
+    }
+  ],
+  "01-05": [
+    {
+      "id": "01-05-1",
+      "corpus": "penn",
+      "split": "train",
+      "sentence_id": "306002.fid.utf8-s00057",
+      "span": [
+        26,
+        30
+      ],
+      "text": "직원을 A에서 B 지점으로 움직일",
+      "tree": "(VP (NP-OBJ (NOUN 직원을)) (NP-COMP (X A에서)) (NP-COMP (X B) (NOUN 지점으로)) (VERB 움직일))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "직원을",
+          "upos": "NOUN",
+          "analysis": "직원/NNC+을/PCA"
+        },
+        {
+          "form": "A에서",
+          "upos": "X",
+          "analysis": "A/NFW+에서/PAD"
+        },
+        {
+          "form": "B",
+          "upos": "X",
+          "analysis": "B/NFW"
+        },
+        {
+          "form": "지점으로",
+          "upos": "NOUN",
+          "analysis": "지점/NNC+으로/PAD"
+        },
+        {
+          "form": "움직일",
+          "upos": "VERB",
+          "analysis": "움직이/VV+을/EAN"
+        }
+      ]
+    }
+  ],
+  "01-06": [
+    {
+      "id": "01-06-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGHO0411.xml-s00209",
+      "span": [
+        1,
+        4
+      ],
+      "text": "세상 참 넓다 !",
+      "tree": "(TOP (S (NP-SBJ (NOUN 세상)) (ADJP (ADVP (ADV 참)) (ADJ 넓다)) (PUNCT !)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "세상",
+          "upos": "NOUN",
+          "analysis": "세상/NNG"
+        },
+        {
+          "form": "참",
+          "upos": "ADV",
+          "analysis": "참/MAG"
+        },
+        {
+          "form": "넓다",
+          "upos": "ADJ",
+          "analysis": "넓/VA+다/EF"
+        },
+        {
+          "form": "!",
+          "upos": "PUNCT",
+          "analysis": "!/SF"
+        }
+      ]
+    }
+  ],
+  "01-07": [
+    {
+      "id": "01-07-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGHO0431.xml-s01652",
+      "span": [
+        2,
+        4
+      ],
+      "text": "내 생각과 비슷했고",
+      "tree": "(ADJP (NP-COMP (NP (PRON 내)) (NOUN 생각과)) (ADJ 비슷했고))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "내",
+          "upos": "PRON",
+          "analysis": "나/NP+의/JKG"
+        },
+        {
+          "form": "생각과",
+          "upos": "NOUN",
+          "analysis": "생각/NNG+과/JKB"
+        },
+        {
+          "form": "비슷했고",
+          "upos": "ADJ",
+          "analysis": "비슷/XR+하/XSA+았/EP+고/EC"
+        }
+      ]
+    }
+  ],
+  "01-08": [
+    {
+      "id": "01-08-1",
+      "corpus": "kaist",
+      "split": "dev",
+      "sentence_id": "M2TA_069.TREE-s00001",
+      "span": [
+        1,
+        4
+      ],
+      "text": "내 고향은 서울입니다 .",
+      "tree": "(TOP (S (NP-SBJ (DET 내) (NOUN 고향은)) (VP (VERB 서울입니다)) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "내",
+          "upos": "DET",
+          "analysis": "내/mma"
+        },
+        {
+          "form": "고향은",
+          "upos": "NOUN",
+          "analysis": "고향/ncn+은/jxt"
+        },
+        {
+          "form": "서울입니다",
+          "upos": "VERB",
+          "analysis": "서울/nq+이/jp+ㅂ니다/ef"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./sf"
+        }
+      ]
+    },
+    {
+      "id": "01-08-2",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGGO0098.xml-s00950",
+      "span": [
+        1,
+        5
+      ],
+      "text": "넌 내 자식이 아니다 .",
+      "tree": "(TOP (S (NP-SBJ (PRON 넌)) (ADJP (NP-COMP (NP (PRON 내)) (NOUN 자식이)) (ADJ 아니다)) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "넌",
+          "upos": "PRON",
+          "analysis": "너/NP+ㄴ/JX"
+        },
+        {
+          "form": "내",
+          "upos": "PRON",
+          "analysis": "나/NP+의/JKG"
+        },
+        {
+          "form": "자식이",
+          "upos": "NOUN",
+          "analysis": "자식/NNG+이/JKC"
+        },
+        {
+          "form": "아니다",
+          "upos": "ADJ",
+          "analysis": "아니/VCN+다/EF"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./SF"
+        }
+      ]
+    }
+  ],
+  "01-09": [
+    {
+      "id": "01-09-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGHO0431.xml-s01266",
+      "span": [
+        13,
+        17
+      ],
+      "text": "귀 아픈 소리를 내기 일쑤였다",
+      "tree": "(S (S-SBJ (VP (NP-OBJ (S (NP-SBJ (NOUN 귀)) (ADJP (ADJ 아픈))) (NOUN 소리를)) (NOUN 내기))) (VP (VERB 일쑤였다)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "귀",
+          "upos": "NOUN",
+          "analysis": "귀/NNG"
+        },
+        {
+          "form": "아픈",
+          "upos": "ADJ",
+          "analysis": "아프/VA+ㄴ/ETM"
+        },
+        {
+          "form": "소리를",
+          "upos": "NOUN",
+          "analysis": "소리/NNG+를/JKO"
+        },
+        {
+          "form": "내기",
+          "upos": "NOUN",
+          "analysis": "내/VV+기/ETN"
+        },
+        {
+          "form": "일쑤였다",
+          "upos": "VERB",
+          "analysis": "일쑤/NNG+이/VCP+었/EP+다/EF"
+        }
+      ]
+    }
+  ],
+  "02-01": [
+    {
+      "id": "02-01-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGGO0358.xml-s01339",
+      "span": [
+        1,
+        5
+      ],
+      "text": "온 줄마당이 피바다가 되었다 .",
+      "tree": "(TOP (S (NP-SBJ (DET 온) (NOUN 줄마당이)) (VP (NP-COMP (NOUN 피바다가)) (VERB 되었다)) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "온",
+          "upos": "DET",
+          "analysis": "온/MM"
+        },
+        {
+          "form": "줄마당이",
+          "upos": "NOUN",
+          "analysis": "줄마당/NNG+이/JKS"
+        },
+        {
+          "form": "피바다가",
+          "upos": "NOUN",
+          "analysis": "피바다/NNG+가/JKC"
+        },
+        {
+          "form": "되었다",
+          "upos": "VERB",
+          "analysis": "되/VV+었/EP+다/EF"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./SF"
+        }
+      ]
+    }
+  ],
+  "02-02": [
+    {
+      "id": "02-02-1",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "M2TA_087.TREE-s00049",
+      "span": [
+        1,
+        5
+      ],
+      "text": "그 쪽이 마음이 편했다 .",
+      "tree": "(TOP (S (NP-SBJ (DET 그) (NOUN 쪽이)) (S (NP-SBJ (NOUN 마음이)) (ADJP (ADJ 편했다))) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "그",
+          "upos": "DET",
+          "analysis": "그/mmd"
+        },
+        {
+          "form": "쪽이",
+          "upos": "NOUN",
+          "analysis": "쪽/ncn+이/jcs"
+        },
+        {
+          "form": "마음이",
+          "upos": "NOUN",
+          "analysis": "마음/ncn+이/jcs"
+        },
+        {
+          "form": "편했다",
+          "upos": "ADJ",
+          "analysis": "편하/paa+었/ep+다/ef"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./sf"
+        }
+      ]
+    }
+  ],
+  "02-03": [
+    {
+      "id": "02-03-1",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "MH2_0045.TREE-s00296",
+      "span": [
+        1,
+        5
+      ],
+      "text": "그에게는 모순된 일면이 있다 .",
+      "tree": "(TOP (S (NP-COMP (PRON 그에게는)) (S (NP-SBJ (S (VP (VERB 모순된))) (NOUN 일면이)) (ADJP (ADJ 있다))) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "그에게는",
+          "upos": "PRON",
+          "analysis": "그/npp+에게/jca+는/jxt"
+        },
+        {
+          "form": "모순된",
+          "upos": "VERB",
+          "analysis": "모순/ncn+되/xsv+ㄴ/etm"
+        },
+        {
+          "form": "일면이",
+          "upos": "NOUN",
+          "analysis": "일면/ncn+이/jcs"
+        },
+        {
+          "form": "있다",
+          "upos": "ADJ",
+          "analysis": "있/paa+다/ef"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./sf"
+        }
+      ]
+    }
+  ],
+  "02-04": [
+    {
+      "id": "02-04-1",
+      "corpus": "penn",
+      "split": "train",
+      "sentence_id": "310003.fid.utf8-s00058",
+      "span": [
+        10,
+        14
+      ],
+      "text": "이 제안을 주주들의 승인을 받았으나",
+      "tree": "(VP (NP-OBJ (DET 이) (NOUN 제안을)) (VP (NP-OBJ (NP (NOUN 주주들의)) (NP (NOUN 승인을))) (VERB 받았으나)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "이",
+          "upos": "DET",
+          "analysis": "이/DAN"
+        },
+        {
+          "form": "제안을",
+          "upos": "NOUN",
+          "analysis": "제안/NNC+을/PCA"
+        },
+        {
+          "form": "주주들의",
+          "upos": "NOUN",
+          "analysis": "주주/NNC+들/XSF+의/PAN"
+        },
+        {
+          "form": "승인을",
+          "upos": "NOUN",
+          "analysis": "승인/NNC+을/PCA"
+        },
+        {
+          "form": "받았으나",
+          "upos": "VERB",
+          "analysis": "받/VV+었/EPF+으나/ECS"
+        }
+      ]
+    }
+  ],
+  "02-05": [
+    {
+      "id": "02-05-1",
+      "corpus": "penn",
+      "split": "train",
+      "sentence_id": "306006.fid.utf8-s00018",
+      "span": [
+        3,
+        6
+      ],
+      "text": "체첸군도 6 백여명이 숨졌다고",
+      "tree": "(S (NP-SBJ (NOUN 체첸군도)) (VP (NP-ADV (NUM 6) (NOUN 백여명이)) (VP (VERB 숨졌다고))))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "체첸군도",
+          "upos": "NOUN",
+          "analysis": "체첸/NPR+군/NNC+도/PAU"
+        },
+        {
+          "form": "6",
+          "upos": "NUM",
+          "analysis": "6/NNU"
+        },
+        {
+          "form": "백여명이",
+          "upos": "NOUN",
+          "analysis": "백/NNU+여/XSF+명/NNX+이/PCA"
+        },
+        {
+          "form": "숨졌다고",
+          "upos": "VERB",
+          "analysis": "숨지/VV+었/EPF+다/EFN+고/PAD"
+        }
+      ]
+    }
+  ],
+  "02-06": [
+    {
+      "id": "02-06-1",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "MH2_0072.TREE-s00310",
+      "span": [
+        1,
+        5
+      ],
+      "text": "긴자의 밤은 내가 다스린다 .",
+      "tree": "(TOP (S (NP-OBJ (NP (PROPN 긴자의)) (NOUN 밤은)) (NP-SBJ (PRON 내가)) (VP (VERB 다스린다)) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "긴자의",
+          "upos": "PROPN",
+          "analysis": "긴자/nq+의/jcm"
+        },
+        {
+          "form": "밤은",
+          "upos": "NOUN",
+          "analysis": "밤/ncn+은/jxt"
+        },
+        {
+          "form": "내가",
+          "upos": "PRON",
+          "analysis": "내/npp+가/jcs"
+        },
+        {
+          "form": "다스린다",
+          "upos": "VERB",
+          "analysis": "다스리/pvg+ㄴ다/ef"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./sf"
+        }
+      ]
+    }
+  ],
+  "02-07": [
+    {
+      "id": "02-07-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGHO0431.xml-s01918",
+      "span": [
+        1,
+        5
+      ],
+      "text": "홍대 안에는 우물이 있었다 .",
+      "tree": "(TOP (S (NP-ADV (NP (PROPN 홍대)) (NOUN 안에는)) (NP-SBJ (NOUN 우물이)) (VP (VERB 있었다)) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "홍대",
+          "upos": "PROPN",
+          "analysis": "홍대/NNP"
+        },
+        {
+          "form": "안에는",
+          "upos": "NOUN",
+          "analysis": "안/NNG+에/JKB+는/JX"
+        },
+        {
+          "form": "우물이",
+          "upos": "NOUN",
+          "analysis": "우물/NNG+이/JKS"
+        },
+        {
+          "form": "있었다",
+          "upos": "VERB",
+          "analysis": "있/VV+었/EP+다/EF"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./SF"
+        }
+      ]
+    }
+  ],
+  "02-08": [
+    {
+      "id": "02-08-1",
+      "corpus": "sejong",
+      "split": "test",
+      "sentence_id": "BGHO0437.xml-s04084",
+      "span": [
+        1,
+        5
+      ],
+      "text": "어느 이웃에 불이 났군 .",
+      "tree": "(TOP (S (NP-COMP (DET 어느) (NOUN 이웃에)) (S (NP-SBJ (NOUN 불이)) (VP (VERB 났군))) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "어느",
+          "upos": "DET",
+          "analysis": "어느/MM"
+        },
+        {
+          "form": "이웃에",
+          "upos": "NOUN",
+          "analysis": "이웃/NNG+에/JKB"
+        },
+        {
+          "form": "불이",
+          "upos": "NOUN",
+          "analysis": "불/NNG+이/JKS"
+        },
+        {
+          "form": "났군",
+          "upos": "VERB",
+          "analysis": "나/VV+았/EP+군/EF"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./SF"
+        }
+      ]
+    }
+  ],
+  "02-09": [
+    {
+      "id": "02-09-1",
+      "corpus": "kaist",
+      "split": "test",
+      "sentence_id": "MH2_0070.TREE-s00101",
+      "span": [
+        12,
+        16
+      ],
+      "text": "30대 후반에서 40대 중반까지가 높게",
+      "tree": "(S (NP-SBJ (NP (NP (NUM 30대)) (NOUN 후반에서)) (NP (NP (NUM 40대)) (NOUN 중반까지가))) (ADJP (ADJ 높게)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "30대",
+          "upos": "NUM",
+          "analysis": "30/nnc+대/xsn"
+        },
+        {
+          "form": "후반에서",
+          "upos": "NOUN",
+          "analysis": "후반/ncn+에서/jca"
+        },
+        {
+          "form": "40대",
+          "upos": "NUM",
+          "analysis": "40/nnc+대/xsn"
+        },
+        {
+          "form": "중반까지가",
+          "upos": "NOUN",
+          "analysis": "중반/ncn+까지/jxc+가/jcs"
+        },
+        {
+          "form": "높게",
+          "upos": "ADJ",
+          "analysis": "높/paa+게/ecs"
+        }
+      ]
+    }
+  ],
+  "03-01": [
+    {
+      "id": "03-01-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGAA0001.xml-s00296",
+      "span": [
+        1,
+        3
+      ],
+      "text": "물 속 체조",
+      "tree": "(NP (NOUN 물) (NOUN 속) (NOUN 체조))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "물",
+          "upos": "NOUN",
+          "analysis": "물/NNG"
+        },
+        {
+          "form": "속",
+          "upos": "NOUN",
+          "analysis": "속/NNG"
+        },
+        {
+          "form": "체조",
+          "upos": "NOUN",
+          "analysis": "체조/NNG"
+        }
+      ]
+    }
+  ],
+  "03-02": [
+    {
+      "id": "03-02-1",
+      "corpus": "sejong",
+      "split": "dev",
+      "sentence_id": "BGBZ0073.xml-s03842",
+      "span": [
+        1,
+        3
+      ],
+      "text": "한 편의 시",
+      "tree": "(NP (NP (DET 한) (NOUN 편의)) (NOUN 시))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "한",
+          "upos": "DET",
+          "analysis": "한/MM"
+        },
+        {
+          "form": "편의",
+          "upos": "NOUN",
+          "analysis": "편/NNB+의/JKG"
+        },
+        {
+          "form": "시",
+          "upos": "NOUN",
+          "analysis": "시/NNG"
+        }
+      ]
+    },
+    {
+      "id": "03-02-2",
+      "corpus": "klue",
+      "split": "test",
+      "sentence_id": "klue-dp-v1_dev_01598_airbnb",
+      "span": [
+        1,
+        4
+      ],
+      "text": "피렌체의 거의 모든 관광지를",
+      "tree": "(NP-OBJ (NP (PROPN 피렌체의)) (ADVP (ADV 거의)) (DET 모든) (NOUN 관광지를))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "피렌체의",
+          "upos": "PROPN",
+          "analysis": "피렌체/NNP+의/JKG"
+        },
+        {
+          "form": "거의",
+          "upos": "ADV",
+          "analysis": "거의/MAG"
+        },
+        {
+          "form": "모든",
+          "upos": "DET",
+          "analysis": "모든/MM"
+        },
+        {
+          "form": "관광지를",
+          "upos": "NOUN",
+          "analysis": "관광지/NNG+를/JKO"
+        }
+      ]
+    }
+  ],
+  "03-03": [
+    {
+      "id": "03-03-1",
+      "corpus": "sejong",
+      "split": "test",
+      "sentence_id": "BGHO0127.xml-s01503",
+      "span": [
+        2,
+        6
+      ],
+      "text": "진공 중에서의 물질 입자의 운동을",
+      "tree": "(NP-OBJ (NP (NP (NOUN 진공)) (NOUN 중에서의)) (NP (NP (NOUN 물질)) (NOUN 입자의)) (NOUN 운동을))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "진공",
+          "upos": "NOUN",
+          "analysis": "진공/NNG"
+        },
+        {
+          "form": "중에서의",
+          "upos": "NOUN",
+          "analysis": "중/NNG+에서/JKB+의/JKG"
+        },
+        {
+          "form": "물질",
+          "upos": "NOUN",
+          "analysis": "물질/NNG"
+        },
+        {
+          "form": "입자의",
+          "upos": "NOUN",
+          "analysis": "입자/NNG+의/JKG"
+        },
+        {
+          "form": "운동을",
+          "upos": "NOUN",
+          "analysis": "운동/NNG+을/JKO"
+        }
+      ]
+    }
+  ],
+  "03-04": [
+    {
+      "id": "03-04-1",
+      "corpus": "penn",
+      "split": "train",
+      "sentence_id": "303003.fid.utf8-s00041",
+      "span": [
+        1,
+        5
+      ],
+      "text": "유럽연합 ( EU ) 은",
+      "tree": "(NP-SBJ (NOUN 유럽연합) (PRN (PUNCT -LRB-) (PROPN EU) (PUNCT -RRB-)) (ADP 은))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "유럽연합",
+          "upos": "NOUN",
+          "analysis": "유럽/NPR+연합/NNC"
+        },
+        {
+          "form": "(",
+          "upos": "PUNCT",
+          "analysis": "(/SLQ"
+        },
+        {
+          "form": "EU",
+          "upos": "PROPN",
+          "analysis": "EU/NFW"
+        },
+        {
+          "form": ")",
+          "upos": "PUNCT",
+          "analysis": ")/SRQ"
+        },
+        {
+          "form": "은",
+          "upos": "ADP",
+          "analysis": "은/PAU"
+        }
+      ]
+    }
+  ],
+  "04-01": [
+    {
+      "id": "04-01-1",
+      "corpus": "sejong",
+      "split": "test",
+      "sentence_id": "BGAE0200.xml-s04545",
+      "span": [
+        4,
+        6
+      ],
+      "text": "글을 읽는 사람의",
+      "tree": "(NP (S (VP (NP-OBJ (NOUN 글을)) (VERB 읽는))) (NOUN 사람의))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "글을",
+          "upos": "NOUN",
+          "analysis": "글/NNG+을/JKO"
+        },
+        {
+          "form": "읽는",
+          "upos": "VERB",
+          "analysis": "읽/VV+는/ETM"
+        },
+        {
+          "form": "사람의",
+          "upos": "NOUN",
+          "analysis": "사람/NNG+의/JKG"
+        }
+      ]
+    },
+    {
+      "id": "04-01-2",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "MH2_0148.TREE-s00030",
+      "span": [
+        8,
+        10
+      ],
+      "text": "내가 쓴 책을",
+      "tree": "(NP (S (NP-SBJ (PRON 내가)) (VP (VERB 쓴))) (NOUN 책을))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "내가",
+          "upos": "PRON",
+          "analysis": "내/npp+가/jcs"
+        },
+        {
+          "form": "쓴",
+          "upos": "VERB",
+          "analysis": "쓰/pvg+ㄴ/etm"
+        },
+        {
+          "form": "책을",
+          "upos": "NOUN",
+          "analysis": "책/ncn+을/jco"
+        }
+      ]
+    }
+  ],
+  "04-02": [
+    {
+      "id": "04-02-1",
+      "corpus": "sejong",
+      "split": "dev",
+      "sentence_id": "BGHO0411.xml-s01739",
+      "span": [
+        1,
+        4
+      ],
+      "text": "안네의 가족이 살던 집",
+      "tree": "(NP (S (NP-SBJ (NP (PROPN 안네의)) (NOUN 가족이)) (VP (VERB 살던))) (NOUN 집))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "안네의",
+          "upos": "PROPN",
+          "analysis": "안네/NNP+의/JKG"
+        },
+        {
+          "form": "가족이",
+          "upos": "NOUN",
+          "analysis": "가족/NNG+이/JKS"
+        },
+        {
+          "form": "살던",
+          "upos": "VERB",
+          "analysis": "살/VV+던/ETM"
+        },
+        {
+          "form": "집",
+          "upos": "NOUN",
+          "analysis": "집/NNG"
+        }
+      ]
+    }
+  ],
+  "04-03": [
+    {
+      "id": "04-03-1",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "MH2_0185.TREE-s00370",
+      "span": [
+        13,
+        16
+      ],
+      "text": "뇌우나 눈이 내릴 때",
+      "tree": "(NP-ADV (S (NP-SBJ (NOUN 뇌우나) (NOUN 눈이)) (VP (VERB 내릴))) (NOUN 때))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "뇌우나",
+          "upos": "NOUN",
+          "analysis": "뇌우/ncn+나/jcj"
+        },
+        {
+          "form": "눈이",
+          "upos": "NOUN",
+          "analysis": "눈/ncn+이/jcs"
+        },
+        {
+          "form": "내릴",
+          "upos": "VERB",
+          "analysis": "내리/pvg+ㄹ/etm"
+        },
+        {
+          "form": "때",
+          "upos": "NOUN",
+          "analysis": "때/ncn"
+        }
+      ]
+    }
+  ],
+  "04-04": [
+    {
+      "id": "04-04-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGHO0127.xml-s00363",
+      "span": [
+        6,
+        9
+      ],
+      "text": "사과가 떨어지는 것을 보고서",
+      "tree": "(VP (NP-OBJ (S (NP-SBJ (NOUN 사과가)) (VP (VERB 떨어지는))) (NOUN 것을)) (VERB 보고서))",
+      "coverage": "contrast",
+      "tokens": [
+        {
+          "form": "사과가",
+          "upos": "NOUN",
+          "analysis": "사과/NNG+가/JKS"
+        },
+        {
+          "form": "떨어지는",
+          "upos": "VERB",
+          "analysis": "떨어지/VV+는/ETM"
+        },
+        {
+          "form": "것을",
+          "upos": "NOUN",
+          "analysis": "것/NNB+을/JKO"
+        },
+        {
+          "form": "보고서",
+          "upos": "VERB",
+          "analysis": "보/VV+고서/EC"
+        }
+      ]
+    }
+  ],
+  "04-05": [
+    {
+      "id": "04-05-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGHO0127.xml-s00367",
+      "span": [
+        4,
+        8
+      ],
+      "text": "물체가 낙하하는 사실에만 관계된 것이",
+      "tree": "(NP-COMP (S (VP (NP-COMP (S (NP-SBJ (NOUN 물체가)) (VP (VERB 낙하하는))) (NOUN 사실에만)) (VERB 관계된))) (NOUN 것이))",
+      "coverage": "contrast",
+      "tokens": [
+        {
+          "form": "물체가",
+          "upos": "NOUN",
+          "analysis": "물체/NNG+가/JKS"
+        },
+        {
+          "form": "낙하하는",
+          "upos": "VERB",
+          "analysis": "낙하/NNG+하/XSV+는/ETM"
+        },
+        {
+          "form": "사실에만",
+          "upos": "NOUN",
+          "analysis": "사실/NNG+에/JKB+만/JX"
+        },
+        {
+          "form": "관계된",
+          "upos": "VERB",
+          "analysis": "관계/NNG+되/XSV+ㄴ/ETM"
+        },
+        {
+          "form": "것이",
+          "upos": "NOUN",
+          "analysis": "것/NNB+이/JKC"
+        }
+      ]
+    }
+  ],
+  "04-06": [
+    {
+      "id": "04-06-1",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "MH2_0014.TREE-s00423",
+      "span": [
+        13,
+        16
+      ],
+      "text": "책을 선택하고 읽는 사람에게도",
+      "tree": "(NP-COMP (S (S (VP (NP-OBJ (NOUN 책을)) (VERB 선택하고))) (S (VP (VERB 읽는)))) (NOUN 사람에게도))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "책을",
+          "upos": "NOUN",
+          "analysis": "책/ncn+을/jco"
+        },
+        {
+          "form": "선택하고",
+          "upos": "VERB",
+          "analysis": "선택/ncpa+하/xsv+고/ecc"
+        },
+        {
+          "form": "읽는",
+          "upos": "VERB",
+          "analysis": "읽/pvg+는/etm"
+        },
+        {
+          "form": "사람에게도",
+          "upos": "NOUN",
+          "analysis": "사람/ncn+에게/jca+도/jxc"
+        }
+      ]
+    },
+    {
+      "id": "04-06-2",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGEO0077.xml-s03588",
+      "span": [
+        4,
+        8
+      ],
+      "text": "그 말 안 듣는 딴따라부대를",
+      "tree": "(NP-OBJ (DET 그) (S (VP (NP-OBJ (NOUN 말)) (ADVP (ADV 안)) (VERB 듣는))) (NOUN 딴따라부대를))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "그",
+          "upos": "DET",
+          "analysis": "그/MM"
+        },
+        {
+          "form": "말",
+          "upos": "NOUN",
+          "analysis": "말/NNG"
+        },
+        {
+          "form": "안",
+          "upos": "ADV",
+          "analysis": "안/MAG"
+        },
+        {
+          "form": "듣는",
+          "upos": "VERB",
+          "analysis": "듣/VV+는/ETM"
+        },
+        {
+          "form": "딴따라부대를",
+          "upos": "NOUN",
+          "analysis": "딴따라/NNG+부대/NNG+를/JKO"
+        }
+      ]
+    }
+  ],
+  "05-01": [
+    {
+      "id": "05-01-1",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "MH2_0285.TREE-s00291",
+      "span": [
+        13,
+        17
+      ],
+      "text": "그 개념을 바로 이해하기가 쉽지",
+      "tree": "(S (S-SBJ (VP (NP-OBJ (DET 그) (NOUN 개념을)) (ADVP (ADV 바로)) (NOUN 이해하기가))) (ADJP (ADJ 쉽지)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "그",
+          "upos": "DET",
+          "analysis": "그/mmd"
+        },
+        {
+          "form": "개념을",
+          "upos": "NOUN",
+          "analysis": "개념/ncn+을/jco"
+        },
+        {
+          "form": "바로",
+          "upos": "ADV",
+          "analysis": "바로/mag"
+        },
+        {
+          "form": "이해하기가",
+          "upos": "NOUN",
+          "analysis": "이해/ncpa+하/xsv+기/etn+가/jcs"
+        },
+        {
+          "form": "쉽지",
+          "upos": "ADJ",
+          "analysis": "쉽/paa+지/ecx"
+        }
+      ]
+    }
+  ],
+  "05-02": [
+    {
+      "id": "05-02-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGGO0358.xml-s00059",
+      "span": [
+        8,
+        10
+      ],
+      "text": "풀칠을 하기 시작했다",
+      "tree": "(VP (S-OBJ (VP (NP-OBJ (NOUN 풀칠을)) (NOUN 하기))) (VERB 시작했다))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "풀칠을",
+          "upos": "NOUN",
+          "analysis": "풀칠/NNG+을/JKO"
+        },
+        {
+          "form": "하기",
+          "upos": "NOUN",
+          "analysis": "하/VV+기/ETN"
+        },
+        {
+          "form": "시작했다",
+          "upos": "VERB",
+          "analysis": "시작/NNG+하/XSV+았/EP+다/EF"
+        }
+      ]
+    }
+  ],
+  "05-03": [
+    {
+      "id": "05-03-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGGO0098.xml-s02149",
+      "span": [
+        9,
+        13
+      ],
+      "text": "그 분의 말이 옳다고 생각해",
+      "tree": "(VP (S-COMP (NP-SBJ (NP (DET 그) (NOUN 분의)) (NOUN 말이)) (ADJP (ADJ 옳다고))) (VERB 생각해))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "그",
+          "upos": "DET",
+          "analysis": "그/MM"
+        },
+        {
+          "form": "분의",
+          "upos": "NOUN",
+          "analysis": "분/NNB+의/JKG"
+        },
+        {
+          "form": "말이",
+          "upos": "NOUN",
+          "analysis": "말/NNG+이/JKS"
+        },
+        {
+          "form": "옳다고",
+          "upos": "ADJ",
+          "analysis": "옳/VA+다고/EC"
+        },
+        {
+          "form": "생각해",
+          "upos": "VERB",
+          "analysis": "생각/NNG+하/XSV+아/EF"
+        }
+      ]
+    }
+  ],
+  "05-04": [
+    {
+      "id": "05-04-1",
+      "corpus": "sejong",
+      "split": "dev",
+      "sentence_id": "BGHO0437.xml-s03443",
+      "span": [
+        1,
+        5
+      ],
+      "text": "꽤 많은 돈을 모았다는 소문도",
+      "tree": "(NP-SBJ (S (VP (NP-OBJ (ADJP (ADVP (ADV 꽤)) (ADJ 많은)) (NOUN 돈을)) (VERB 모았다는))) (NOUN 소문도))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "꽤",
+          "upos": "ADV",
+          "analysis": "꽤/MAG"
+        },
+        {
+          "form": "많은",
+          "upos": "ADJ",
+          "analysis": "많/VA+은/ETM"
+        },
+        {
+          "form": "돈을",
+          "upos": "NOUN",
+          "analysis": "돈/NNG+을/JKO"
+        },
+        {
+          "form": "모았다는",
+          "upos": "VERB",
+          "analysis": "모으/VV+았/EP+다는/ETM"
+        },
+        {
+          "form": "소문도",
+          "upos": "NOUN",
+          "analysis": "소문/NNG+도/JX"
+        }
+      ]
+    },
+    {
+      "id": "05-04-2",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGEO0292.xml-s02855",
+      "span": [
+        1,
+        5
+      ],
+      "text": "아직 잠이 덜 깬 것이",
+      "tree": "(NP-COMP (S (ADVP (ADV 아직)) (NP-SBJ (NOUN 잠이)) (VP (ADVP (ADV 덜)) (VERB 깬))) (NOUN 것이))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "아직",
+          "upos": "ADV",
+          "analysis": "아직/MAG"
+        },
+        {
+          "form": "잠이",
+          "upos": "NOUN",
+          "analysis": "잠/NNG+이/JKS"
+        },
+        {
+          "form": "덜",
+          "upos": "ADV",
+          "analysis": "덜/MAG"
+        },
+        {
+          "form": "깬",
+          "upos": "VERB",
+          "analysis": "깨/VV+ㄴ/ETM"
+        },
+        {
+          "form": "것이",
+          "upos": "NOUN",
+          "analysis": "것/NNB+이/JKC"
+        }
+      ]
+    }
+  ],
+  "05-05": [
+    {
+      "id": "05-05-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGBZ0073.xml-s01550",
+      "span": [
+        1,
+        5
+      ],
+      "text": "그는 모으는 것을 좋아한다 .",
+      "tree": "(TOP (S (NP-SBJ (PRON 그는)) (VP (NP-OBJ (S (VP (VERB 모으는))) (NOUN 것을)) (VERB 좋아한다)) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "그는",
+          "upos": "PRON",
+          "analysis": "그/NP+는/JX"
+        },
+        {
+          "form": "모으는",
+          "upos": "VERB",
+          "analysis": "모으/VV+는/ETM"
+        },
+        {
+          "form": "것을",
+          "upos": "NOUN",
+          "analysis": "것/NNB+을/JKO"
+        },
+        {
+          "form": "좋아한다",
+          "upos": "VERB",
+          "analysis": "좋아하/VV+ㄴ다/EF"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./SF"
+        }
+      ]
+    }
+  ],
+  "05-06": [
+    {
+      "id": "05-06-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGEO0077.xml-s02310",
+      "span": [
+        2,
+        4
+      ],
+      "text": "그 인물이 누구인지",
+      "tree": "(S-OBJ (NP-SBJ (DET 그) (NOUN 인물이)) (VP (VERB 누구인지)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "그",
+          "upos": "DET",
+          "analysis": "그/MM"
+        },
+        {
+          "form": "인물이",
+          "upos": "NOUN",
+          "analysis": "인물/NNG+이/JKS"
+        },
+        {
+          "form": "누구인지",
+          "upos": "VERB",
+          "analysis": "누구/NP+이/VCP+ㄴ지/EC"
+        }
+      ]
+    }
+  ],
+  "05-07": [
+    {
+      "id": "05-07-1",
+      "corpus": "penn",
+      "split": "test",
+      "sentence_id": "303000.fid.utf8-s00016",
+      "span": [
+        20,
+        25
+      ],
+      "text": "\" 두고 보자 \" 고 말했다",
+      "tree": "(VP (S-COMP (PUNCT \") (VP (VP (VERB 두고)) (AUX 보자)) (PUNCT \") (ADP 고)) (VERB 말했다))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "\"",
+          "upos": "PUNCT",
+          "analysis": "\"/SLQ"
+        },
+        {
+          "form": "두고",
+          "upos": "VERB",
+          "analysis": "두/VV+고/ECS"
+        },
+        {
+          "form": "보자",
+          "upos": "AUX",
+          "analysis": "보/VX+자/EFN"
+        },
+        {
+          "form": "\"",
+          "upos": "PUNCT",
+          "analysis": "\"/SRQ"
+        },
+        {
+          "form": "고",
+          "upos": "ADP",
+          "analysis": "고/PAD"
+        },
+        {
+          "form": "말했다",
+          "upos": "VERB",
+          "analysis": "말하/VV+었/EPF+다/EFN"
+        }
+      ]
+    },
+    {
+      "id": "05-07-2",
+      "corpus": "penn",
+      "split": "train",
+      "sentence_id": "320004.fid.utf8-s00010",
+      "span": [
+        31,
+        33
+      ],
+      "text": "긍정적으로 검토하겠다고 말했다",
+      "tree": "(VP (S-COMP (VP (NP-ADV (NOUN 긍정적으로)) (VP (VERB 검토하겠다고)))) (VERB 말했다))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "긍정적으로",
+          "upos": "NOUN",
+          "analysis": "긍정/NNC+적/XSF+으로/PAD"
+        },
+        {
+          "form": "검토하겠다고",
+          "upos": "VERB",
+          "analysis": "검토/NNC+하/XSV+겠/EPF+다/EFN+고/PAD"
+        },
+        {
+          "form": "말했다",
+          "upos": "VERB",
+          "analysis": "말하/VV+었/EPF+다/EFN"
+        }
+      ]
+    }
+  ],
+  "05-08": [
+    {
+      "id": "05-08-1",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "MH2_0127.TREE-s00185",
+      "span": [
+        1,
+        7
+      ],
+      "text": "이를 ' 주체의 문제 ' 라 하자",
+      "tree": "(VP (NP-OBJ (PRON 이를)) (NP-COMP (PUNCT ') (NP (NOUN 주체의)) (NOUN 문제) (PUNCT ') (ADP 라)) (VERB 하자))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "이를",
+          "upos": "PRON",
+          "analysis": "이/npd+를/jco"
+        },
+        {
+          "form": "'",
+          "upos": "PUNCT",
+          "analysis": "'/sl"
+        },
+        {
+          "form": "주체의",
+          "upos": "NOUN",
+          "analysis": "주체/ncn+의/jcm"
+        },
+        {
+          "form": "문제",
+          "upos": "NOUN",
+          "analysis": "문제/ncn"
+        },
+        {
+          "form": "'",
+          "upos": "PUNCT",
+          "analysis": "'/sr"
+        },
+        {
+          "form": "라",
+          "upos": "ADP",
+          "analysis": "라/jcr"
+        },
+        {
+          "form": "하자",
+          "upos": "VERB",
+          "analysis": "하/pvg+자/ef"
+        }
+      ]
+    }
+  ],
+  "05-09": [
+    {
+      "id": "05-09-1",
+      "corpus": "penn",
+      "split": "train",
+      "sentence_id": "307008.fid.utf8-s00028",
+      "span": [
+        1,
+        9
+      ],
+      "text": "나는 여러분에게 한국에 투자하기를 자신 있게 권하고 싶다 .",
+      "tree": "(TOP (S (NP-SBJ (PRON 나는)) (ADJP (NP-COMP (PRON 여러분에게)) (S-OBJ (VP (NP-COMP (PROPN 한국에)) (NOUN 투자하기를))) (ADVP (NP-COMP (NOUN 자신)) (ADJ 있게)) (VP (VERB 권하고)) (AUX 싶다)) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "나는",
+          "upos": "PRON",
+          "analysis": "나/NPN+은/PAU"
+        },
+        {
+          "form": "여러분에게",
+          "upos": "PRON",
+          "analysis": "여러분/NPN+에게/PAD"
+        },
+        {
+          "form": "한국에",
+          "upos": "PROPN",
+          "analysis": "한국/NPR+에/PAD"
+        },
+        {
+          "form": "투자하기를",
+          "upos": "NOUN",
+          "analysis": "투자/NNC+하/XSV+기/ENM+을/PCA"
+        },
+        {
+          "form": "자신",
+          "upos": "NOUN",
+          "analysis": "자신/NNC"
+        },
+        {
+          "form": "있게",
+          "upos": "ADJ",
+          "analysis": "있/VJ+게/ECS"
+        },
+        {
+          "form": "권하고",
+          "upos": "VERB",
+          "analysis": "권하/VV+고/ECS"
+        },
+        {
+          "form": "싶다",
+          "upos": "AUX",
+          "analysis": "싶/VX+다/EFN"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./SFN"
+        }
+      ]
+    }
+  ],
+  "05-10": [
+    {
+      "id": "05-10-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGEO0320.xml-s00220",
+      "span": [
+        2,
+        5
+      ],
+      "text": "식구들에게 서울에 올라가겠다고 말했다",
+      "tree": "(VP (NP-COMP (NOUN 식구들에게)) (S-COMP (VP (NP-COMP (PROPN 서울에)) (VERB 올라가겠다고))) (VERB 말했다))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "식구들에게",
+          "upos": "NOUN",
+          "analysis": "식구/NNG+들/XSN+에게/JKB"
+        },
+        {
+          "form": "서울에",
+          "upos": "PROPN",
+          "analysis": "서울/NNP+에/JKB"
+        },
+        {
+          "form": "올라가겠다고",
+          "upos": "VERB",
+          "analysis": "올라가/VV+겠/EP+다고/EC"
+        },
+        {
+          "form": "말했다",
+          "upos": "VERB",
+          "analysis": "말/NNG+하/XSV+았/EP+다/EF"
+        }
+      ]
+    }
+  ],
+  "05-11": [
+    {
+      "id": "05-11-1",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "M2TA_087.TREE-s00023",
+      "span": [
+        9,
+        12
+      ],
+      "text": "창밖에서 왔다 갔다 하는",
+      "tree": "(VP (NP-COMP (NOUN 창밖에서)) (VP (VP (VERB 왔다)) (VP (VERB 갔다))) (VERB 하는))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "창밖에서",
+          "upos": "NOUN",
+          "analysis": "창밖/ncn+에서/jca"
+        },
+        {
+          "form": "왔다",
+          "upos": "VERB",
+          "analysis": "오/pvg+았/ep+다/ecc"
+        },
+        {
+          "form": "갔다",
+          "upos": "VERB",
+          "analysis": "가/pvg+았/ep+다/ecs"
+        },
+        {
+          "form": "하는",
+          "upos": "VERB",
+          "analysis": "하/pvg+는/etm"
+        }
+      ]
+    }
+  ],
+  "06-01": [
+    {
+      "id": "06-01-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGEO0320.xml-s00364",
+      "span": [
+        1,
+        5
+      ],
+      "text": "노래가 다 끝나자 녹음기를 끄고",
+      "tree": "(S (S (NP-SBJ (NOUN 노래가)) (VP (ADVP (ADV 다)) (VERB 끝나자))) (VP (NP-OBJ (NOUN 녹음기를)) (VERB 끄고)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "노래가",
+          "upos": "NOUN",
+          "analysis": "노래/NNG+가/JKS"
+        },
+        {
+          "form": "다",
+          "upos": "ADV",
+          "analysis": "다/MAG"
+        },
+        {
+          "form": "끝나자",
+          "upos": "VERB",
+          "analysis": "끝나/VV+자/EC"
+        },
+        {
+          "form": "녹음기를",
+          "upos": "NOUN",
+          "analysis": "녹음기/NNG+를/JKO"
+        },
+        {
+          "form": "끄고",
+          "upos": "VERB",
+          "analysis": "끄/VV+고/EC"
+        }
+      ]
+    }
+  ],
+  "06-02": [
+    {
+      "id": "06-02-1",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "MH2_0094.TREE-s01602",
+      "span": [
+        1,
+        6
+      ],
+      "text": "비가 오면 여름에도 기온이 내려갑니다 .",
+      "tree": "(TOP (S (S (NP-SBJ (NOUN 비가)) (VP (VERB 오면))) (NP-COMP (NOUN 여름에도)) (S (NP-SBJ (NOUN 기온이)) (VP (VERB 내려갑니다))) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "비가",
+          "upos": "NOUN",
+          "analysis": "비/ncn+가/jcs"
+        },
+        {
+          "form": "오면",
+          "upos": "VERB",
+          "analysis": "오/pvg+면/ecs"
+        },
+        {
+          "form": "여름에도",
+          "upos": "NOUN",
+          "analysis": "여름/ncn+에/jca+도/jxc"
+        },
+        {
+          "form": "기온이",
+          "upos": "NOUN",
+          "analysis": "기온/ncn+이/jcs"
+        },
+        {
+          "form": "내려갑니다",
+          "upos": "VERB",
+          "analysis": "내리/pvg+어/ecx+가/px+ㅂ니다/ef"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./sf"
+        }
+      ]
+    }
+  ],
+  "06-03": [
+    {
+      "id": "06-03-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGAE0200.xml-s02409",
+      "span": [
+        12,
+        15
+      ],
+      "text": "배가 아파서 그걸 먹었는데",
+      "tree": "(S (S (NP-SBJ (NOUN 배가)) (ADJP (ADJ 아파서))) (VP (NP-OBJ (PRON 그걸)) (VERB 먹었는데)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "배가",
+          "upos": "NOUN",
+          "analysis": "배/NNG+가/JKS"
+        },
+        {
+          "form": "아파서",
+          "upos": "ADJ",
+          "analysis": "아프/VA+아서/EC"
+        },
+        {
+          "form": "그걸",
+          "upos": "PRON",
+          "analysis": "그것/NP+ㄹ/JKO"
+        },
+        {
+          "form": "먹었는데",
+          "upos": "VERB",
+          "analysis": "먹/VV+었/EP+는데/EC"
+        }
+      ]
+    }
+  ],
+  "06-04": [
+    {
+      "id": "06-04-1",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "M2TA_084.TREE-s00153",
+      "span": [
+        1,
+        5
+      ],
+      "text": "에어컨병은 있어도 부채병은 없다 .",
+      "tree": "(TOP (S (S (NP-SBJ (NOUN 에어컨병은)) (ADJP (ADJ 있어도))) (NP-SBJ (NOUN 부채병은)) (ADJP (ADJ 없다)) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "에어컨병은",
+          "upos": "NOUN",
+          "analysis": "에어컨병/ncn+은/jxt"
+        },
+        {
+          "form": "있어도",
+          "upos": "ADJ",
+          "analysis": "있/paa+어도/ecs"
+        },
+        {
+          "form": "부채병은",
+          "upos": "NOUN",
+          "analysis": "부채병/ncn+은/jxt"
+        },
+        {
+          "form": "없다",
+          "upos": "ADJ",
+          "analysis": "없/paa+다/ef"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./sf"
+        }
+      ]
+    }
+  ],
+  "06-05": [
+    {
+      "id": "06-05-1",
+      "corpus": "penn",
+      "split": "train",
+      "sentence_id": "307003.fid.utf8-s00049",
+      "span": [
+        3,
+        7
+      ],
+      "text": "미국 경제의 과열을 막기 위해",
+      "tree": "(ADVP (S (VP (S-OBJ (VP (NP-OBJ (NP (PROPN 미국) (NOUN 경제의)) (NP (NOUN 과열을))) (NOUN 막기))) (VERB 위해))))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "미국",
+          "upos": "PROPN",
+          "analysis": "미국/NPR"
+        },
+        {
+          "form": "경제의",
+          "upos": "NOUN",
+          "analysis": "경제/NNC+의/PAN"
+        },
+        {
+          "form": "과열을",
+          "upos": "NOUN",
+          "analysis": "과열/NNC+을/PCA"
+        },
+        {
+          "form": "막기",
+          "upos": "NOUN",
+          "analysis": "막/VV+기/ENM"
+        },
+        {
+          "form": "위해",
+          "upos": "VERB",
+          "analysis": "위하/VV+어/ECS"
+        }
+      ]
+    }
+  ],
+  "07-01": [
+    {
+      "id": "07-01-1",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "MH2_0091.TREE-s00333",
+      "span": [
+        8,
+        10
+      ],
+      "text": "다시 읽어 보았소",
+      "tree": "(VP (VP (ADVP (ADV 다시)) (VERB 읽어)) (AUX 보았소))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "다시",
+          "upos": "ADV",
+          "analysis": "다시/mag"
+        },
+        {
+          "form": "읽어",
+          "upos": "VERB",
+          "analysis": "읽/pvg+어/ecx"
+        },
+        {
+          "form": "보았소",
+          "upos": "AUX",
+          "analysis": "보/px+았/ep+소/ef"
+        }
+      ]
+    }
+  ],
+  "07-02": [
+    {
+      "id": "07-02-1",
+      "corpus": "kaist",
+      "split": "test",
+      "sentence_id": "MH2_0010.TREE-s00252",
+      "span": [
+        1,
+        4
+      ],
+      "text": "유빙군을 직접 보고 싶어",
+      "tree": "(ADJP (VP (NP-OBJ (NOUN 유빙군을)) (VP (ADVP (ADV 직접)) (VERB 보고))) (AUX 싶어))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "유빙군을",
+          "upos": "NOUN",
+          "analysis": "유빙군/ncn+을/jco"
+        },
+        {
+          "form": "직접",
+          "upos": "ADV",
+          "analysis": "직접/mag"
+        },
+        {
+          "form": "보고",
+          "upos": "VERB",
+          "analysis": "보/pvg+고/ecx"
+        },
+        {
+          "form": "싶어",
+          "upos": "AUX",
+          "analysis": "싶/px+어/ecs"
+        }
+      ]
+    }
+  ],
+  "07-03": [
+    {
+      "id": "07-03-1",
+      "corpus": "sejong",
+      "split": "dev",
+      "sentence_id": "BGHO0431.xml-s01955",
+      "span": [
+        4,
+        6
+      ],
+      "text": "해 보고 있는",
+      "tree": "(VP (VP (VERB 해) (AUX 보고)) (AUX 있는))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "해",
+          "upos": "VERB",
+          "analysis": "하/VV+아/EC"
+        },
+        {
+          "form": "보고",
+          "upos": "AUX",
+          "analysis": "보/VX+고/EC"
+        },
+        {
+          "form": "있는",
+          "upos": "AUX",
+          "analysis": "있/VX+는/ETM"
+        }
+      ]
+    }
+  ],
+  "07-04": [
+    {
+      "id": "07-04-1",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "MH2_0043.TREE-s00314",
+      "span": [
+        18,
+        20
+      ],
+      "text": "할 수 있다",
+      "tree": "(VP (VP (VERB 할)) (VP (NOUN 수) (AUX 있다)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "할",
+          "upos": "VERB",
+          "analysis": "하/pvg+ㄹ/etm"
+        },
+        {
+          "form": "수",
+          "upos": "NOUN",
+          "analysis": "수/nbn"
+        },
+        {
+          "form": "있다",
+          "upos": "AUX",
+          "analysis": "있/paa+다/ef"
+        }
+      ]
+    }
+  ],
+  "07-05": [
+    {
+      "id": "07-05-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGHO0411.xml-s00659",
+      "span": [
+        11,
+        12
+      ],
+      "text": "박수 칠",
+      "tree": "(VP (NP-OBJ (NOUN 박수)) (VERB 칠))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "박수",
+          "upos": "NOUN",
+          "analysis": "박수/NNG"
+        },
+        {
+          "form": "칠",
+          "upos": "VERB",
+          "analysis": "치/VV+ㄹ/ETM"
+        }
+      ]
+    }
+  ],
+  "07-06": [
+    {
+      "id": "07-06-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGEO0320.xml-s01794",
+      "span": [
+        5,
+        8
+      ],
+      "text": "그의 말로 결정이 되었다",
+      "tree": "(VP (NP-COMP (NP (PRON 그의)) (NOUN 말로)) (NP-COMP (NOUN 결정이)) (VERB 되었다))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "그의",
+          "upos": "PRON",
+          "analysis": "그/NP+의/JKG"
+        },
+        {
+          "form": "말로",
+          "upos": "NOUN",
+          "analysis": "말/NNG+로/JKB"
+        },
+        {
+          "form": "결정이",
+          "upos": "NOUN",
+          "analysis": "결정/NNG+이/JKC"
+        },
+        {
+          "form": "되었다",
+          "upos": "VERB",
+          "analysis": "되/VV+었/EP+다/EF"
+        }
+      ]
+    }
+  ],
+  "07-07": [
+    {
+      "id": "07-07-1",
+      "corpus": "penn",
+      "split": "dev",
+      "sentence_id": "309009.fid.utf8-s00050",
+      "span": [
+        16,
+        21
+      ],
+      "text": "여분의 쌀을 대여해 달라고 요청을 하는",
+      "tree": "(VP (S-COMP (VP (VP (NP-OBJ (NP (NOUN 여분의)) (NP (NOUN 쌀을))) (VERB 대여해)) (AUX 달라고))) (VP (NP-OBJ (NOUN 요청을)) (VERB 하는)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "여분의",
+          "upos": "NOUN",
+          "analysis": "여분/NNC+의/PAN"
+        },
+        {
+          "form": "쌀을",
+          "upos": "NOUN",
+          "analysis": "쌀/NNC+을/PCA"
+        },
+        {
+          "form": "대여해",
+          "upos": "VERB",
+          "analysis": "대여/NNC+하/XSV+어/ECS"
+        },
+        {
+          "form": "달라고",
+          "upos": "AUX",
+          "analysis": "달/VX+라/EFN+고/PAD"
+        },
+        {
+          "form": "요청을",
+          "upos": "NOUN",
+          "analysis": "요청/NNC+을/PCA"
+        },
+        {
+          "form": "하는",
+          "upos": "VERB",
+          "analysis": "하/VV+는/EAN"
+        }
+      ]
+    }
+  ],
+  "07-08": [
+    {
+      "id": "07-08-1",
+      "corpus": "penn",
+      "split": "train",
+      "sentence_id": "309002.fid.utf8-s00019",
+      "span": [
+        10,
+        11
+      ],
+      "text": "울려 퍼진",
+      "tree": "(VP (VERB 울려) (VERB 퍼진))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "울려",
+          "upos": "VERB",
+          "analysis": "울리/VV+어/ECS"
+        },
+        {
+          "form": "퍼진",
+          "upos": "VERB",
+          "analysis": "퍼지/VV+은/EAN"
+        }
+      ]
+    }
+  ],
+  "07-09": [
+    {
+      "id": "07-09-1",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "MH2_0094.TREE-s00171",
+      "span": [
+        1,
+        4
+      ],
+      "text": "이른바 12.12 증시부양대책을 발표했다",
+      "tree": "(VP (NP-OBJ (ADVP (ADV 이른바)) (NP (NP (NUM 12.12)) (NOUN 증시부양대책을))) (VERB 발표했다))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "이른바",
+          "upos": "ADV",
+          "analysis": "이른바/mag"
+        },
+        {
+          "form": "12.12",
+          "upos": "NUM",
+          "analysis": "12.12/nnc"
+        },
+        {
+          "form": "증시부양대책을",
+          "upos": "NOUN",
+          "analysis": "증시부양대책/ncn+을/jco"
+        },
+        {
+          "form": "발표했다",
+          "upos": "VERB",
+          "analysis": "발표/ncpa+하/xsv+었/ep+다/ef"
+        }
+      ]
+    },
+    {
+      "id": "07-09-2",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "M2TA_086.TREE-s00048",
+      "span": [
+        1,
+        2
+      ],
+      "text": "참 이상한",
+      "tree": "(ADJP (ADVP (ADV 참)) (ADJ 이상한))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "참",
+          "upos": "ADV",
+          "analysis": "참/mag"
+        },
+        {
+          "form": "이상한",
+          "upos": "ADJ",
+          "analysis": "이상/ncps+하/xsm+ㄴ/etm"
+        }
+      ]
+    }
+  ],
+  "07-10": [
+    {
+      "id": "07-10-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGGO0358.xml-s01513",
+      "span": [
+        1,
+        5
+      ],
+      "text": "나라 잃은 것을 분하게 생각한",
+      "tree": "(VP (NP-OBJ (S (VP (NP-OBJ (NOUN 나라)) (VERB 잃은))) (NOUN 것을)) (ADJP (ADJ 분하게)) (VERB 생각한))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "나라",
+          "upos": "NOUN",
+          "analysis": "나라/NNG"
+        },
+        {
+          "form": "잃은",
+          "upos": "VERB",
+          "analysis": "잃/VV+은/ETM"
+        },
+        {
+          "form": "것을",
+          "upos": "NOUN",
+          "analysis": "것/NNB+을/JKO"
+        },
+        {
+          "form": "분하게",
+          "upos": "ADJ",
+          "analysis": "분/NNG+하/XSA+게/EC"
+        },
+        {
+          "form": "생각한",
+          "upos": "VERB",
+          "analysis": "생각/NNG+하/XSV+ㄴ/ETM"
+        }
+      ]
+    }
+  ],
+  "08-01": [
+    {
+      "id": "08-01-1",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "MH2_0145.TREE-s00064",
+      "span": [
+        20,
+        23
+      ],
+      "text": "2500 명이 포로로 잡혔다",
+      "tree": "(S (NP-SBJ (NP (NUM 2500)) (NOUN 명이)) (VP (NP-COMP (NOUN 포로로)) (VERB 잡혔다)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "2500",
+          "upos": "NUM",
+          "analysis": "2500/nnc"
+        },
+        {
+          "form": "명이",
+          "upos": "NOUN",
+          "analysis": "명/nbu+이/jcs"
+        },
+        {
+          "form": "포로로",
+          "upos": "NOUN",
+          "analysis": "포로/ncn+로/jca"
+        },
+        {
+          "form": "잡혔다",
+          "upos": "VERB",
+          "analysis": "잡히/pvg+었/ep+다/ef"
+        }
+      ]
+    }
+  ],
+  "08-02": [
+    {
+      "id": "08-02-1",
+      "corpus": "penn",
+      "split": "train",
+      "sentence_id": "310005.fid.utf8-s00029",
+      "span": [
+        25,
+        29
+      ],
+      "text": "외국인과 부유층만 돈을 벌게 하는",
+      "tree": "(VP (S-COMP (NP-SBJ (NP (NOUN 외국인과)) (NP (NOUN 부유층만))) (VP (NP-OBJ (NOUN 돈을)) (VERB 벌게))) (VERB 하는))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "외국인과",
+          "upos": "NOUN",
+          "analysis": "외국인/NNC+과/PCJ"
+        },
+        {
+          "form": "부유층만",
+          "upos": "NOUN",
+          "analysis": "부유층/NNC+만/PAU"
+        },
+        {
+          "form": "돈을",
+          "upos": "NOUN",
+          "analysis": "돈/NNC+을/PCA"
+        },
+        {
+          "form": "벌게",
+          "upos": "VERB",
+          "analysis": "벌/VV+게/ECS"
+        },
+        {
+          "form": "하는",
+          "upos": "VERB",
+          "analysis": "하/VV+는/EAN"
+        }
+      ]
+    }
+  ],
+  "08-03": [
+    {
+      "id": "08-03-1",
+      "corpus": "penn",
+      "split": "train",
+      "sentence_id": "309004.fid.utf8-s00047",
+      "span": [
+        28,
+        32
+      ],
+      "text": "IMF의 비상 금융지원을 불가능하게 만들",
+      "tree": "(VP (NP-OBJ (NP (PROPN IMF의)) (NP (NOUN 비상) (NOUN 금융지원을))) (S-COMP (ADJP (ADJ 불가능하게))) (VERB 만들))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "IMF의",
+          "upos": "PROPN",
+          "analysis": "IMF/NFW+의/PAN"
+        },
+        {
+          "form": "비상",
+          "upos": "NOUN",
+          "analysis": "비상/NNC"
+        },
+        {
+          "form": "금융지원을",
+          "upos": "NOUN",
+          "analysis": "금융/NNC+지원/NNC+을/PCA"
+        },
+        {
+          "form": "불가능하게",
+          "upos": "ADJ",
+          "analysis": "불가능/NNC+하/XSJ+게/ECS"
+        },
+        {
+          "form": "만들",
+          "upos": "VERB",
+          "analysis": "만들/VV+을/EAN"
+        }
+      ]
+    }
+  ],
+  "08-04": [
+    {
+      "id": "08-04-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGBZ0073.xml-s01249",
+      "span": [
+        31,
+        38
+      ],
+      "text": "어린이 채널의 경우는 광고와 영화제작사의 참여가 주목할 만하다",
+      "tree": "(S (NP-ADV (NP (NP (NOUN 어린이)) (NOUN 채널의)) (NOUN 경우는)) (NP-SBJ (NP (NP (NOUN 광고와)) (NOUN 영화제작사의)) (NOUN 참여가)) (ADJP (VP (VERB 주목할)) (ADJ 만하다)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "어린이",
+          "upos": "NOUN",
+          "analysis": "어린이/NNG"
+        },
+        {
+          "form": "채널의",
+          "upos": "NOUN",
+          "analysis": "채널/NNG+의/JKG"
+        },
+        {
+          "form": "경우는",
+          "upos": "NOUN",
+          "analysis": "경우/NNG+는/JX"
+        },
+        {
+          "form": "광고와",
+          "upos": "NOUN",
+          "analysis": "광고/NNG+와/JC"
+        },
+        {
+          "form": "영화제작사의",
+          "upos": "NOUN",
+          "analysis": "영화/NNG+제작사/NNG+의/JKG"
+        },
+        {
+          "form": "참여가",
+          "upos": "NOUN",
+          "analysis": "참여/NNG+가/JKS"
+        },
+        {
+          "form": "주목할",
+          "upos": "VERB",
+          "analysis": "주목/NNG+하/XSV+ㄹ/ETM"
+        },
+        {
+          "form": "만하다",
+          "upos": "ADJ",
+          "analysis": "만/NNB+하/XSA+다/EF"
+        }
+      ]
+    }
+  ],
+  "08-05": [
+    {
+      "id": "08-05-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGHO0437.xml-s02244",
+      "span": [
+        8,
+        12
+      ],
+      "text": "나 혼자 달랑 남게 되었다",
+      "tree": "(S (NP-SBJ (NP (PRON 나)) (NOUN 혼자)) (VP (ADVP (ADV 달랑)) (VP (VERB 남게)) (VERB 되었다)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "나",
+          "upos": "PRON",
+          "analysis": "나/NP"
+        },
+        {
+          "form": "혼자",
+          "upos": "NOUN",
+          "analysis": "혼자/NNG"
+        },
+        {
+          "form": "달랑",
+          "upos": "ADV",
+          "analysis": "달랑/MAG"
+        },
+        {
+          "form": "남게",
+          "upos": "VERB",
+          "analysis": "남/VV+게/EC"
+        },
+        {
+          "form": "되었다",
+          "upos": "VERB",
+          "analysis": "되/VV+었/EP+다/EF"
+        }
+      ]
+    }
+  ],
+  "09-01": [
+    {
+      "id": "09-01-1",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "MH2_0042.TREE-s00327",
+      "span": [
+        8,
+        11
+      ],
+      "text": "분명히 값이 상당히 뛴",
+      "tree": "(S (ADVP (ADV 분명히)) (NP-SBJ (NOUN 값이)) (VP (ADVP (ADV 상당히)) (VERB 뛴)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "분명히",
+          "upos": "ADV",
+          "analysis": "분명/ncps+히/xsa"
+        },
+        {
+          "form": "값이",
+          "upos": "NOUN",
+          "analysis": "값/ncn+이/jcs"
+        },
+        {
+          "form": "상당히",
+          "upos": "ADV",
+          "analysis": "상당히/mag"
+        },
+        {
+          "form": "뛴",
+          "upos": "VERB",
+          "analysis": "뛰/pvg+ㄴ/etm"
+        }
+      ]
+    }
+  ],
+  "09-02": [
+    {
+      "id": "09-02-1",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "MH2_0285.TREE-s00253",
+      "span": [
+        8,
+        9
+      ],
+      "text": "아주 큰",
+      "tree": "(ADJP (ADVP (ADV 아주)) (ADJ 큰))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "아주",
+          "upos": "ADV",
+          "analysis": "아주/mag"
+        },
+        {
+          "form": "큰",
+          "upos": "ADJ",
+          "analysis": "크/paa+ㄴ/etm"
+        }
+      ]
+    }
+  ],
+  "09-03": [
+    {
+      "id": "09-03-1",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "MH2_0148.TREE-s00470",
+      "span": [
+        4,
+        5
+      ],
+      "text": "서로 사랑해야",
+      "tree": "(VP (ADVP (ADV 서로)) (VERB 사랑해야))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "서로",
+          "upos": "ADV",
+          "analysis": "서로/mag"
+        },
+        {
+          "form": "사랑해야",
+          "upos": "VERB",
+          "analysis": "사랑/ncpa+하/xsv+어야/ecx"
+        }
+      ]
+    }
+  ],
+  "09-04": [
+    {
+      "id": "09-04-1",
+      "corpus": "penn",
+      "split": "train",
+      "sentence_id": "307005.fid.utf8-s00048",
+      "span": [
+        24,
+        25
+      ],
+      "text": "매우 민감하게",
+      "tree": "(ADVP (ADVP (ADV 매우)) (ADVP (ADJ 민감하게)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "매우",
+          "upos": "ADV",
+          "analysis": "매우/ADV"
+        },
+        {
+          "form": "민감하게",
+          "upos": "ADJ",
+          "analysis": "민감하/VJ+게/ECS"
+        }
+      ]
+    }
+  ],
+  "09-05": [
+    {
+      "id": "09-05-1",
+      "corpus": "penn",
+      "split": "train",
+      "sentence_id": "302003.fid.utf8-s00049",
+      "span": [
+        6,
+        9
+      ],
+      "text": "가족 6 명과 함께",
+      "tree": "(ADVP (NP-COMP (NOUN 가족) (NUM 6) (NOUN 명과)) (ADV 함께))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "가족",
+          "upos": "NOUN",
+          "analysis": "가족/NNC"
+        },
+        {
+          "form": "6",
+          "upos": "NUM",
+          "analysis": "6/NNU"
+        },
+        {
+          "form": "명과",
+          "upos": "NOUN",
+          "analysis": "명/NNX+과/PAD"
+        },
+        {
+          "form": "함께",
+          "upos": "ADV",
+          "analysis": "함께/ADV"
+        }
+      ]
+    }
+  ],
+  "09-06": [
+    {
+      "id": "09-06-1",
+      "corpus": "sejong",
+      "split": "dev",
+      "sentence_id": "BGEO0320.xml-s02892",
+      "span": [
+        1,
+        5
+      ],
+      "text": "그전에는 이런 일도 있었다 .",
+      "tree": "(TOP (S (NP-ADV (NOUN 그전에는)) (NP-SBJ (DET 이런) (NOUN 일도)) (VP (VERB 있었다)) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "그전에는",
+          "upos": "NOUN",
+          "analysis": "그전/NNG+에/JKB+는/JX"
+        },
+        {
+          "form": "이런",
+          "upos": "DET",
+          "analysis": "이런/MM"
+        },
+        {
+          "form": "일도",
+          "upos": "NOUN",
+          "analysis": "일/NNG+도/JX"
+        },
+        {
+          "form": "있었다",
+          "upos": "VERB",
+          "analysis": "있/VV+었/EP+다/EF"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./SF"
+        }
+      ]
+    }
+  ],
+  "10-01": [
+    {
+      "id": "10-01-1",
+      "corpus": "sejong",
+      "split": "dev",
+      "sentence_id": "BGEO0077.xml-s03763",
+      "span": [
+        21,
+        23
+      ],
+      "text": "귀빈 및 외계인",
+      "tree": "(NP (NOUN 귀빈) (CCONJ 및) (NOUN 외계인))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "귀빈",
+          "upos": "NOUN",
+          "analysis": "귀빈/NNG"
+        },
+        {
+          "form": "및",
+          "upos": "CCONJ",
+          "analysis": "및/MAJ"
+        },
+        {
+          "form": "외계인",
+          "upos": "NOUN",
+          "analysis": "외계인/NNG"
+        }
+      ]
+    },
+    {
+      "id": "10-01-2",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "MH2_0116.TREE-s00012",
+      "span": [
+        15,
+        19
+      ],
+      "text": "2 개월 내지 3 개월",
+      "tree": "(NP (NP (NP (NUM 2)) (NOUN 개월)) (CCONJ 내지) (NP (NP (NUM 3)) (NOUN 개월)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "2",
+          "upos": "NUM",
+          "analysis": "2/nnc"
+        },
+        {
+          "form": "개월",
+          "upos": "NOUN",
+          "analysis": "개월/nbu"
+        },
+        {
+          "form": "내지",
+          "upos": "CCONJ",
+          "analysis": "내지/maj"
+        },
+        {
+          "form": "3",
+          "upos": "NUM",
+          "analysis": "3/nnc"
+        },
+        {
+          "form": "개월",
+          "upos": "NOUN",
+          "analysis": "개월/nbu"
+        }
+      ]
+    }
+  ],
+  "10-02": [
+    {
+      "id": "10-02-1",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "MH2_0068.TREE-s00032",
+      "span": [
+        7,
+        11
+      ],
+      "text": "탕이 되고 , 국이 된다",
+      "tree": "(VP (VP (NP-COMP (NOUN 탕이)) (VERB 되고) (PUNCT ,)) (VP (NP-COMP (NOUN 국이)) (VERB 된다)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "탕이",
+          "upos": "NOUN",
+          "analysis": "탕/ncn+이/jcc"
+        },
+        {
+          "form": "되고",
+          "upos": "VERB",
+          "analysis": "되/pvg+고/ecc"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "analysis": ",/sp"
+        },
+        {
+          "form": "국이",
+          "upos": "NOUN",
+          "analysis": "국/ncn+이/jcc"
+        },
+        {
+          "form": "된다",
+          "upos": "VERB",
+          "analysis": "되/pvg+ㄴ다/ef"
+        }
+      ]
+    },
+    {
+      "id": "10-02-2",
+      "corpus": "kaist",
+      "split": "test",
+      "sentence_id": "MH2_0110.TREE-s00443",
+      "span": [
+        1,
+        5
+      ],
+      "text": "견장이 있고 벨트가 있다 .",
+      "tree": "(TOP (S (S (NP-SBJ (NOUN 견장이)) (ADJP (ADJ 있고))) (S (NP-SBJ (NOUN 벨트가)) (ADJP (ADJ 있다))) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "견장이",
+          "upos": "NOUN",
+          "analysis": "견장/ncn+이/jcs"
+        },
+        {
+          "form": "있고",
+          "upos": "ADJ",
+          "analysis": "있/paa+고/ecc"
+        },
+        {
+          "form": "벨트가",
+          "upos": "NOUN",
+          "analysis": "벨트/ncn+가/jcs"
+        },
+        {
+          "form": "있다",
+          "upos": "ADJ",
+          "analysis": "있/paa+다/ef"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./sf"
+        }
+      ]
+    }
+  ],
+  "10-03": [
+    {
+      "id": "10-03-1",
+      "corpus": "sejong",
+      "split": "dev",
+      "sentence_id": "BGHO0409.xml-s01455",
+      "span": [
+        4,
+        8
+      ],
+      "text": "낙관주의적이고 , 자기 신뢰감이 높으며",
+      "tree": "(S (S (VP (VERB 낙관주의적이고))) (PUNCT ,) (NP-SBJ (NP (NOUN 자기)) (NOUN 신뢰감이)) (ADJP (ADJ 높으며)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "낙관주의적이고",
+          "upos": "VERB",
+          "analysis": "낙관주의/NNG+적/XSN+이/VCP+고/EC"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "analysis": ",/SP"
+        },
+        {
+          "form": "자기",
+          "upos": "NOUN",
+          "analysis": "자기/NNG"
+        },
+        {
+          "form": "신뢰감이",
+          "upos": "NOUN",
+          "analysis": "신뢰감/NNG+이/JKS"
+        },
+        {
+          "form": "높으며",
+          "upos": "ADJ",
+          "analysis": "높/VA+으며/EC"
+        }
+      ]
+    }
+  ],
+  "10-04": [
+    {
+      "id": "10-04-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGEO0292.xml-s01932",
+      "span": [
+        2,
+        3
+      ],
+      "text": "안 가",
+      "tree": "(VP (ADVP (ADV 안)) (VERB 가))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "안",
+          "upos": "ADV",
+          "analysis": "안/MAG"
+        },
+        {
+          "form": "가",
+          "upos": "VERB",
+          "analysis": "가/VV+아/EF"
+        }
+      ]
+    }
+  ],
+  "10-05": [
+    {
+      "id": "10-05-1",
+      "corpus": "kaist",
+      "split": "dev",
+      "sentence_id": "MH2_0169.TREE-s00136",
+      "span": [
+        13,
+        17
+      ],
+      "text": "11 % 에 지나지 않았다",
+      "tree": "(VP (VP (NP-COMP (NUM 11) (SYM %) (ADP 에)) (VERB 지나지)) (AUX 않았다))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "11",
+          "upos": "NUM",
+          "analysis": "11/nnc"
+        },
+        {
+          "form": "%",
+          "upos": "SYM",
+          "analysis": "%25/su"
+        },
+        {
+          "form": "에",
+          "upos": "ADP",
+          "analysis": "에/jca"
+        },
+        {
+          "form": "지나지",
+          "upos": "VERB",
+          "analysis": "지나/pvg+지/ecx"
+        },
+        {
+          "form": "않았다",
+          "upos": "AUX",
+          "analysis": "않/px+았/ep+다/ef"
+        }
+      ]
+    }
+  ],
+  "11-01": [
+    {
+      "id": "11-01-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGEO0292.xml-s03856",
+      "span": [
+        1,
+        4
+      ],
+      "text": "이 손 놔요 .",
+      "tree": "(TOP (S (VP (NP-OBJ (DET 이) (NOUN 손)) (VERB 놔요)) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "이",
+          "upos": "DET",
+          "analysis": "이/MM"
+        },
+        {
+          "form": "손",
+          "upos": "NOUN",
+          "analysis": "손/NNG"
+        },
+        {
+          "form": "놔요",
+          "upos": "VERB",
+          "analysis": "놓/VV+아요/EF"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./SF"
+        }
+      ]
+    }
+  ],
+  "11-02": [
+    {
+      "id": "11-02-1",
+      "corpus": "penn",
+      "split": "train",
+      "sentence_id": "303005.fid.utf8-s00016",
+      "span": [
+        1,
+        12
+      ],
+      "text": "99 년 미국의 온라인 소매는 360 억달러 , 유럽은 35 억달러였다 .",
+      "tree": "(TOP (S (NP-ADV (NUM 99) (NOUN 년)) (S (NP-SBJ (NP (PROPN 미국의)) (NP (NOUN 온라인) (NOUN 소매는))) (VP (NP (NUM 360) (NOUN 억달러)))) (PUNCT ,) (S (NP-SBJ (PROPN 유럽은)) (VP (NP (NUM 35) (VERB 억달러였다)))) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "99",
+          "upos": "NUM",
+          "analysis": "99/NNU"
+        },
+        {
+          "form": "년",
+          "upos": "NOUN",
+          "analysis": "년/NNX"
+        },
+        {
+          "form": "미국의",
+          "upos": "PROPN",
+          "analysis": "미국/NPR+의/PAN"
+        },
+        {
+          "form": "온라인",
+          "upos": "NOUN",
+          "analysis": "온라인/NNC"
+        },
+        {
+          "form": "소매는",
+          "upos": "NOUN",
+          "analysis": "소매/NNC+은/PAU"
+        },
+        {
+          "form": "360",
+          "upos": "NUM",
+          "analysis": "360/NNU"
+        },
+        {
+          "form": "억달러",
+          "upos": "NOUN",
+          "analysis": "억/NNU+달러/NNX"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "analysis": ",/SCM"
+        },
+        {
+          "form": "유럽은",
+          "upos": "PROPN",
+          "analysis": "유럽/NPR+은/PAU"
+        },
+        {
+          "form": "35",
+          "upos": "NUM",
+          "analysis": "35/NNU"
+        },
+        {
+          "form": "억달러였다",
+          "upos": "VERB",
+          "analysis": "억/NNU+달러/NNX+이/CO+었/EPF+다/EFN"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./SFN"
+        }
+      ]
+    }
+  ],
+  "11-03": [
+    {
+      "id": "11-03-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGGO0358.xml-s00589",
+      "span": [
+        1,
+        5
+      ],
+      "text": "\" 오늘 밤 ? \"",
+      "tree": "(TOP (NP (PUNCT \") (NOUN 오늘) (NOUN 밤) (PUNCT ?) (PUNCT \")))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "\"",
+          "upos": "PUNCT",
+          "analysis": "\"/SS"
+        },
+        {
+          "form": "오늘",
+          "upos": "NOUN",
+          "analysis": "오늘/NNG"
+        },
+        {
+          "form": "밤",
+          "upos": "NOUN",
+          "analysis": "밤/NNG"
+        },
+        {
+          "form": "?",
+          "upos": "PUNCT",
+          "analysis": "?/SF"
+        },
+        {
+          "form": "\"",
+          "upos": "PUNCT",
+          "analysis": "\"/SS"
+        }
+      ]
+    }
+  ],
+  "11-04": [
+    {
+      "id": "11-04-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGEO0292.xml-s02230",
+      "span": [
+        1,
+        4
+      ],
+      "text": "내가 뭘 잘못했는데요 ?",
+      "tree": "(TOP (S (NP-SBJ (PRON 내가)) (VP (NP-OBJ (PRON 뭘)) (VERB 잘못했는데요)) (PUNCT ?)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "내가",
+          "upos": "PRON",
+          "analysis": "내/NP+가/JKS"
+        },
+        {
+          "form": "뭘",
+          "upos": "PRON",
+          "analysis": "무엇/NP+ㄹ/JKO"
+        },
+        {
+          "form": "잘못했는데요",
+          "upos": "VERB",
+          "analysis": "잘못/NNG+하/XSV+았/EP+는데요/EF"
+        },
+        {
+          "form": "?",
+          "upos": "PUNCT",
+          "analysis": "?/SF"
+        }
+      ]
+    }
+  ],
+  "11-05": [
+    {
+      "id": "11-05-1",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "MH2_0072.TREE-s00501",
+      "span": [
+        1,
+        5
+      ],
+      "text": "그래서 그런 말이 있었다 .",
+      "tree": "(TOP (S (ADVP (CCONJ 그래서)) (NP-SBJ (DET 그런) (NOUN 말이)) (ADJP (ADJ 있었다)) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "그래서",
+          "upos": "CCONJ",
+          "analysis": "그래서/maj"
+        },
+        {
+          "form": "그런",
+          "upos": "DET",
+          "analysis": "그런/mmd"
+        },
+        {
+          "form": "말이",
+          "upos": "NOUN",
+          "analysis": "말/ncpa+이/jcs"
+        },
+        {
+          "form": "있었다",
+          "upos": "ADJ",
+          "analysis": "있/paa+었/ep+다/ef"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./sf"
+        }
+      ]
+    }
+  ],
+  "11-06": [
+    {
+      "id": "11-06-1",
+      "corpus": "penn",
+      "split": "train",
+      "sentence_id": "303001.fid.utf8-s00011",
+      "span": [
+        21,
+        25
+      ],
+      "text": "( 약 6 억원 )",
+      "tree": "(PRN (PUNCT -LRB-) (NP (DET 약) (NUM 6) (NOUN 억원)) (PUNCT -RRB-))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "(",
+          "upos": "PUNCT",
+          "analysis": "(/SLQ"
+        },
+        {
+          "form": "약",
+          "upos": "DET",
+          "analysis": "약/DAN"
+        },
+        {
+          "form": "6",
+          "upos": "NUM",
+          "analysis": "6/NNU"
+        },
+        {
+          "form": "억원",
+          "upos": "NOUN",
+          "analysis": "억/NNU+원/NNX"
+        },
+        {
+          "form": ")",
+          "upos": "PUNCT",
+          "analysis": ")/SRQ"
+        }
+      ]
+    },
+    {
+      "id": "11-06-2",
+      "corpus": "kaist",
+      "split": "train",
+      "sentence_id": "MH2_0173.TREE-s00278",
+      "span": [
+        1,
+        11
+      ],
+      "text": "1 각지로부터 온 동학접장 및 교도 천여 명 삼례역에 집결 .",
+      "tree": "(TOP (S (LST (NUM 1)) (NP-SBJ (NOUN 각지로부터) (VERB 온) (NP (NP (NOUN 동학접장) (CCONJ 및) (NOUN 교도)) (NP (NP (NOUN 천여)) (NOUN 명)))) (VP (NP-COMP (PROPN 삼례역에)) (NOUN 집결)) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "1",
+          "upos": "NUM",
+          "analysis": "1/nnc"
+        },
+        {
+          "form": "각지로부터",
+          "upos": "NOUN",
+          "analysis": "각지/ncn+로부터/jca"
+        },
+        {
+          "form": "온",
+          "upos": "VERB",
+          "analysis": "오/pvg+ㄴ/etm"
+        },
+        {
+          "form": "동학접장",
+          "upos": "NOUN",
+          "analysis": "동학/ncn+접장/ncn"
+        },
+        {
+          "form": "및",
+          "upos": "CCONJ",
+          "analysis": "및/maj"
+        },
+        {
+          "form": "교도",
+          "upos": "NOUN",
+          "analysis": "교도/ncn"
+        },
+        {
+          "form": "천여",
+          "upos": "NOUN",
+          "analysis": "천/nnc+여/xsn"
+        },
+        {
+          "form": "명",
+          "upos": "NOUN",
+          "analysis": "명/nbu"
+        },
+        {
+          "form": "삼례역에",
+          "upos": "PROPN",
+          "analysis": "삼례역/nq+에/jca"
+        },
+        {
+          "form": "집결",
+          "upos": "NOUN",
+          "analysis": "집결/ncpa"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./sf"
+        }
+      ]
+    }
+  ],
+  "11-07": [
+    {
+      "id": "11-07-1",
+      "corpus": "sejong",
+      "split": "train",
+      "sentence_id": "BGGO0098.xml-s00766",
+      "span": [
+        1,
+        5
+      ],
+      "text": "민수야 , 잘 가 .",
+      "tree": "(TOP (S (NP-VOC (NP (PROPN 민수야)) (PUNCT ,)) (VP (ADVP (ADV 잘)) (VERB 가)) (PUNCT .)))",
+      "coverage": "positive",
+      "tokens": [
+        {
+          "form": "민수야",
+          "upos": "PROPN",
+          "analysis": "민수/NNP+야/JKV"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "analysis": ",/SP"
+        },
+        {
+          "form": "잘",
+          "upos": "ADV",
+          "analysis": "잘/MAG"
+        },
+        {
+          "form": "가",
+          "upos": "VERB",
+          "analysis": "가/VV+아/EF"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "analysis": "./SF"
+        }
+      ]
+    }
+  ]
+}

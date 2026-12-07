@@ -1,0 +1,5162 @@
+{
+  "title": "한국어 통합 구구조 지침",
+  "updated": "2026-12-08",
+  "sections": [
+    {
+      "id": "01",
+      "title": "술어와 기본 논항 문형",
+      "items": [
+        "01-01",
+        "01-02",
+        "01-03",
+        "01-04",
+        "01-05",
+        "01-06",
+        "01-07",
+        "01-08",
+        "01-09"
+      ]
+    },
+    {
+      "id": "02",
+      "title": "논항의 실현과 어순",
+      "items": [
+        "02-01",
+        "02-02",
+        "02-03",
+        "02-04",
+        "02-05",
+        "02-06",
+        "02-07",
+        "02-08",
+        "02-09"
+      ]
+    },
+    {
+      "id": "03",
+      "title": "명사구의 구성과 수식",
+      "items": [
+        "03-01",
+        "03-02",
+        "03-03",
+        "03-04"
+      ]
+    },
+    {
+      "id": "04",
+      "title": "관계절과 핵 명사",
+      "items": [
+        "04-01",
+        "04-02",
+        "04-03",
+        "04-04",
+        "04-05",
+        "04-06"
+      ]
+    },
+    {
+      "id": "05",
+      "title": "명사화절과 선택된 절",
+      "items": [
+        "05-01",
+        "05-02",
+        "05-03",
+        "05-04",
+        "05-05",
+        "05-06",
+        "05-07",
+        "05-08",
+        "05-09",
+        "05-10",
+        "05-11"
+      ]
+    },
+    {
+      "id": "06",
+      "title": "시간·조건·이유·양보·목적 부가절",
+      "items": [
+        "06-01",
+        "06-02",
+        "06-03",
+        "06-04",
+        "06-05"
+      ]
+    },
+    {
+      "id": "07",
+      "title": "동사구의 확장과 복합 술어",
+      "items": [
+        "07-01",
+        "07-02",
+        "07-03",
+        "07-04",
+        "07-05",
+        "07-06",
+        "07-07",
+        "07-08",
+        "07-09",
+        "07-10"
+      ]
+    },
+    {
+      "id": "08",
+      "title": "피동·사동·상승",
+      "items": [
+        "08-01",
+        "08-02",
+        "08-03",
+        "08-04",
+        "08-05"
+      ]
+    },
+    {
+      "id": "09",
+      "title": "부사적 수식과 부가",
+      "items": [
+        "09-01",
+        "09-02",
+        "09-03",
+        "09-04",
+        "09-05",
+        "09-06"
+      ]
+    },
+    {
+      "id": "10",
+      "title": "병렬과 부정",
+      "items": [
+        "10-01",
+        "10-02",
+        "10-03",
+        "10-04",
+        "10-05"
+      ]
+    },
+    {
+      "id": "11",
+      "title": "생략·단편·담화 표현",
+      "items": [
+        "11-01",
+        "11-02",
+        "11-03",
+        "11-04",
+        "11-05",
+        "11-06",
+        "11-07"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "01-01",
+      "section_id": "01",
+      "section_title": "술어와 기본 논항 문형",
+      "title": "자동사 문형",
+      "patterns": [
+        "주어 + 자동사"
+      ],
+      "criteria": "주어는 S의 자식, 자동사 술어는 VP로 둔다. 장소·시간 성분이 있으면 사전이 선택하는 보충어와 자유 부가어를 먼저 구별한다.",
+      "notes": [],
+      "families": [
+        "Tnx0V"
+      ],
+      "examples": [
+        {
+          "id": "01-01-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGEO0292.xml-s00549",
+          "span": [
+            1,
+            5
+          ],
+          "text": "그가 큰 소리로 웃었다 .",
+          "tree": "(TOP (S (NP-SBJ (PRON 그가)) (VP (NP-ADV (ADJP (ADJ 큰)) (NOUN 소리로)) (VERB 웃었다)) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "그가",
+              "upos": "PRON",
+              "analysis": "그/NP+가/JKS"
+            },
+            {
+              "form": "큰",
+              "upos": "ADJ",
+              "analysis": "크/VA+ㄴ/ETM"
+            },
+            {
+              "form": "소리로",
+              "upos": "NOUN",
+              "analysis": "소리/NNG+로/JKB"
+            },
+            {
+              "form": "웃었다",
+              "upos": "VERB",
+              "analysis": "웃/VV+었/EP+다/EF"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./SF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01-02",
+      "section_id": "01",
+      "section_title": "술어와 기본 논항 문형",
+      "title": "타동사 문형",
+      "patterns": [
+        "주어 + 목적어 + 타동사"
+      ],
+      "criteria": "목적어 NP-OBJ와 해당 동사를 같은 VP 안에 둔다. 동사 앞의 모든 명사구를 목적어로 해석하지 않는다.",
+      "notes": [],
+      "families": [
+        "Tnx1V",
+        "Tnx0nx1V"
+      ],
+      "examples": [
+        {
+          "id": "01-02-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGHO0437.xml-s01719",
+          "span": [
+            1,
+            4
+          ],
+          "text": "그는 눈을 감았다 .",
+          "tree": "(TOP (S (NP-SBJ (PRON 그는)) (VP (NP-OBJ (NOUN 눈을)) (VERB 감았다)) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "그는",
+              "upos": "PRON",
+              "analysis": "그/NP+는/JX"
+            },
+            {
+              "form": "눈을",
+              "upos": "NOUN",
+              "analysis": "눈/NNG+을/JKO"
+            },
+            {
+              "form": "감았다",
+              "upos": "VERB",
+              "analysis": "감/VV+았/EP+다/EF"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./SF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01-03",
+      "section_id": "01",
+      "section_title": "술어와 기본 논항 문형",
+      "title": "선택된 부사격 보충어를 취하는 동사 문형",
+      "patterns": [
+        "주어 + 명사구-에/로/에게 + 동사"
+      ],
+      "criteria": "사전에서 선택된 도착점·상대·기준 등의 명사구는 NP-COMP로 표시한다. 같은 에/로/에게 표지의 자유 부가어와 구별한다.",
+      "notes": [],
+      "families": [
+        "Tnx2V",
+        "Tnx0nx2V"
+      ],
+      "examples": [
+        {
+          "id": "01-03-1",
+          "corpus": "penn",
+          "split": "train",
+          "sentence_id": "306002.fid.utf8-s00075",
+          "span": [
+            18,
+            19
+          ],
+          "text": "미국에 갔다",
+          "tree": "(VP (NP-COMP (PROPN 미국에)) (VERB 갔다))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "미국에",
+              "upos": "PROPN",
+              "analysis": "미국/NPR+에/PAD"
+            },
+            {
+              "form": "갔다",
+              "upos": "VERB",
+              "analysis": "가/VV+었/EPF+다/ECS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01-04",
+      "section_id": "01",
+      "section_title": "술어와 기본 논항 문형",
+      "title": "목적어와 보충어를 함께 취하는 동사 문형",
+      "patterns": [
+        "주어 + 명사구-에게 + 목적어 + 동사",
+        "주어 + 목적어 + 명사구-로 + 동사"
+      ],
+      "criteria": "목적어 NP-OBJ와 선택된 NP-COMP를 해당 술어의 VP 안에서 구별한다. 명칭·결과 보충어는 독립 서술을 가진 인용절과 구별한다.",
+      "notes": [],
+      "families": [
+        "Tnx1nx2V",
+        "Tnx0nx1nx2V"
+      ],
+      "examples": [
+        {
+          "id": "01-04-1",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "MH2_0024.TREE-s00221",
+          "span": [
+            4,
+            8
+          ],
+          "text": "유럽 대륙에 지대한 영향을 주었다",
+          "tree": "(VP (NP-COMP (NP (PROPN 유럽)) (NOUN 대륙에)) (NP-OBJ (ADJP (ADJ 지대한)) (NOUN 영향을)) (VERB 주었다))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "유럽",
+              "upos": "PROPN",
+              "analysis": "유럽/nq"
+            },
+            {
+              "form": "대륙에",
+              "upos": "NOUN",
+              "analysis": "대륙/ncn+에/jca"
+            },
+            {
+              "form": "지대한",
+              "upos": "ADJ",
+              "analysis": "지대/ncps+하/xsm+ㄴ/etm"
+            },
+            {
+              "form": "영향을",
+              "upos": "NOUN",
+              "analysis": "영향/ncn+을/jco"
+            },
+            {
+              "form": "주었다",
+              "upos": "VERB",
+              "analysis": "주/pvg+었/ep+다/ef"
+            }
+          ]
+        },
+        {
+          "id": "01-04-2",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGAE0200.xml-s02032",
+          "span": [
+            7,
+            11
+          ],
+          "text": "1%의 이익을 남성 그룹에 주었다",
+          "tree": "(VP (NP-OBJ (NP (NUM 1%의)) (NOUN 이익을)) (NP-COMP (NP (NOUN 남성)) (NOUN 그룹에)) (VERB 주었다))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "1%의",
+              "upos": "NUM",
+              "analysis": "1/SN+%25/SW+의/JKG"
+            },
+            {
+              "form": "이익을",
+              "upos": "NOUN",
+              "analysis": "이익/NNG+을/JKO"
+            },
+            {
+              "form": "남성",
+              "upos": "NOUN",
+              "analysis": "남성/NNG"
+            },
+            {
+              "form": "그룹에",
+              "upos": "NOUN",
+              "analysis": "그룹/NNG+에/JKB"
+            },
+            {
+              "form": "주었다",
+              "upos": "VERB",
+              "analysis": "주/VV+었/EP+다/EF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01-05",
+      "section_id": "01",
+      "section_title": "술어와 기본 논항 문형",
+      "title": "복수의 선택된 명사구 보충어",
+      "patterns": [
+        "주어 + 동반자 보충어 + 출발점 보충어 + 도착점 보충어 + 동사",
+        "주어 + 목적어 + 명사구 보충어 + 명사구 보충어 + 동사"
+      ],
+      "criteria": "동일한 사전 문형·하위 의미 안의 논항만 함께 대조한다. 여러 보충어는 각각의 범위를 보존하며, 동일 술어에 속한 목적어·보충어 사이의 근거 없는 중간 VP는 정리한다.",
+      "notes": [],
+      "families": [
+        "Tnx2nx3V",
+        "Tnx0nx2nx3V",
+        "Tnx2(sN)nx3V",
+        "Tnx0nx2nx3s4V",
+        "Tnx2nx3nx4LlV",
+        "Tnx0nx1nx2nx3V",
+        "Tnx0nx2nx3AdvV",
+        "Tnx0nx2nx3nx4V",
+        "Tnx0nx2(sN)nx3V",
+        "Tnx2nx3nx4Ls5lV",
+        "Tnx0nx1Lnx2nx3lV",
+        "Tnx0nx2nx3nx4LlV"
+      ],
+      "examples": [
+        {
+          "id": "01-05-1",
+          "corpus": "penn",
+          "split": "train",
+          "sentence_id": "306002.fid.utf8-s00057",
+          "span": [
+            26,
+            30
+          ],
+          "text": "직원을 A에서 B 지점으로 움직일",
+          "tree": "(VP (NP-OBJ (NOUN 직원을)) (NP-COMP (X A에서)) (NP-COMP (X B) (NOUN 지점으로)) (VERB 움직일))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "직원을",
+              "upos": "NOUN",
+              "analysis": "직원/NNC+을/PCA"
+            },
+            {
+              "form": "A에서",
+              "upos": "X",
+              "analysis": "A/NFW+에서/PAD"
+            },
+            {
+              "form": "B",
+              "upos": "X",
+              "analysis": "B/NFW"
+            },
+            {
+              "form": "지점으로",
+              "upos": "NOUN",
+              "analysis": "지점/NNC+으로/PAD"
+            },
+            {
+              "form": "움직일",
+              "upos": "VERB",
+              "analysis": "움직이/VV+을/EAN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01-06",
+      "section_id": "01",
+      "section_title": "술어와 기본 논항 문형",
+      "title": "형용사 문형",
+      "patterns": [
+        "주어 + 형용사"
+      ],
+      "criteria": "형용사 술어는 ADJP로, 주어는 그 바깥 S에 둔다. 독립 주어 없는 단순 관형형에는 S를 추가하지 않는다.",
+      "notes": [],
+      "families": [
+        "Tnx0A"
+      ],
+      "examples": [
+        {
+          "id": "01-06-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGHO0411.xml-s00209",
+          "span": [
+            1,
+            4
+          ],
+          "text": "세상 참 넓다 !",
+          "tree": "(TOP (S (NP-SBJ (NOUN 세상)) (ADJP (ADVP (ADV 참)) (ADJ 넓다)) (PUNCT !)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "세상",
+              "upos": "NOUN",
+              "analysis": "세상/NNG"
+            },
+            {
+              "form": "참",
+              "upos": "ADV",
+              "analysis": "참/MAG"
+            },
+            {
+              "form": "넓다",
+              "upos": "ADJ",
+              "analysis": "넓/VA+다/EF"
+            },
+            {
+              "form": "!",
+              "upos": "PUNCT",
+              "analysis": "!/SF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01-07",
+      "section_id": "01",
+      "section_title": "술어와 기본 논항 문형",
+      "title": "보충어를 취하는 형용사 문형",
+      "patterns": [
+        "주어 + 명사구-와/과 + 형용사",
+        "명사구-에게 + 주어 + 형용사",
+        "주어 + 명사구 보충어 + 명사구 보충어 + 형용사",
+        "기준 보충어 + 수단 보충어 + 형용사"
+      ],
+      "criteria": "선택된 보충어는 ADJP 안에 둔다. 경험자·기준·수단을 사전의 N0 지수나 사격 표지만으로 주어·부가어로 확정하지 않는다.",
+      "notes": [],
+      "families": [
+        "Tnx0nx2A",
+        "Tnx2nx3A",
+        "Tnx0nx2nx3A",
+        "Tnx2(sN)nx3A",
+        "Tnx0nx2(sN)nx3A"
+      ],
+      "examples": [
+        {
+          "id": "01-07-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGHO0431.xml-s01652",
+          "span": [
+            2,
+            4
+          ],
+          "text": "내 생각과 비슷했고",
+          "tree": "(ADJP (NP-COMP (NP (PRON 내)) (NOUN 생각과)) (ADJ 비슷했고))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "내",
+              "upos": "PRON",
+              "analysis": "나/NP+의/JKG"
+            },
+            {
+              "form": "생각과",
+              "upos": "NOUN",
+              "analysis": "생각/NNG+과/JKB"
+            },
+            {
+              "form": "비슷했고",
+              "upos": "ADJ",
+              "analysis": "비슷/XR+하/XSA+았/EP+고/EC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01-08",
+      "section_id": "01",
+      "section_title": "술어와 기본 논항 문형",
+      "title": "계사문과 부정 계사문",
+      "patterns": [
+        "주어 + 명사구-이다",
+        "주어 + 명사구-이/가 + 아니다"
+      ],
+      "criteria": "기능 지표 없는 NP의 유일한 자식이 단일 VERB 어절이고 원자료 형태소열에 긍정 계사가 확인되면 그 NP만 생략한다. Sejong·KLUE의 VCP, KAIST의 jp, Penn의 CO를 확인하며 표면형이 이다로 끝난다는 이유만으로 적용하지 않는다. S와 VP 및 기능 지표는 유지한다. 수식어·논항을 포함한 NP, NP-SBJ·NP-OBJ 등 기능 지표가 있는 NP, 계사가 생략된 명사 술어 NP는 보존한다. 아니다의 주격형 명사구는 사전과 문맥으로 NP-COMP인지 확인하고 형용사 투사와 구별한다.",
+      "notes": [
+        "명사와 계사가 한 어절로 실현된 서울입니다는 VP 아래 VERB로 직접 표시한다. 실제 명사구 안의 수식·논항 관계는 유지하며, 형태소·XPOS는 어절에 대응하는 분석 정보로 확인할 수 있다."
+      ],
+      "families": [
+        "TNCO",
+        "Tnx0NCO",
+        "Tnx0(sN)NCO",
+        "Tnx0(sN)N(sCO)"
+      ],
+      "examples": [
+        {
+          "id": "01-08-1",
+          "corpus": "kaist",
+          "split": "dev",
+          "sentence_id": "M2TA_069.TREE-s00001",
+          "span": [
+            1,
+            4
+          ],
+          "text": "내 고향은 서울입니다 .",
+          "tree": "(TOP (S (NP-SBJ (DET 내) (NOUN 고향은)) (VP (VERB 서울입니다)) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "내",
+              "upos": "DET",
+              "analysis": "내/mma"
+            },
+            {
+              "form": "고향은",
+              "upos": "NOUN",
+              "analysis": "고향/ncn+은/jxt"
+            },
+            {
+              "form": "서울입니다",
+              "upos": "VERB",
+              "analysis": "서울/nq+이/jp+ㅂ니다/ef"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./sf"
+            }
+          ]
+        },
+        {
+          "id": "01-08-2",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGGO0098.xml-s00950",
+          "span": [
+            1,
+            5
+          ],
+          "text": "넌 내 자식이 아니다 .",
+          "tree": "(TOP (S (NP-SBJ (PRON 넌)) (ADJP (NP-COMP (NP (PRON 내)) (NOUN 자식이)) (ADJ 아니다)) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "넌",
+              "upos": "PRON",
+              "analysis": "너/NP+ㄴ/JX"
+            },
+            {
+              "form": "내",
+              "upos": "PRON",
+              "analysis": "나/NP+의/JKG"
+            },
+            {
+              "form": "자식이",
+              "upos": "NOUN",
+              "analysis": "자식/NNG+이/JKC"
+            },
+            {
+              "form": "아니다",
+              "upos": "ADJ",
+              "analysis": "아니/VCN+다/EF"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./SF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01-09",
+      "section_id": "01",
+      "section_title": "술어와 기본 논항 문형",
+      "title": "명사 술어의 명사구·절 논항",
+      "patterns": [
+        "명사구·절 주어 + 명사 술어-이다",
+        "주어 + 명사구 보충어 + 명사 술어-이다",
+        "주어 + 명사구 보충어 + 보문 + 명사 술어-이다"
+      ],
+      "criteria": "명사 술어의 VP, 선택된 논항 및 실제 명사구의 내부 범위를 보존한다. 단일 계사 어절만 감싼 NP의 표시 생략은 \\ref{guide-01-08}절을 따르며 명사 술어의 사전 문형이나 논항 기능을 바꾸지 않는다. 반대·계획 같은 명사만으로 반대하다·계획하다의 문형을 대신 적용하지 않는다.",
+      "notes": [
+        "이 용례에서는 명사 술어 일쑤였다가 절 주어와 결합한다. 명사 술어라는 이유로 동사 내기의 목적어 소리를 바깥으로 옮기지 않는다."
+      ],
+      "families": [
+        "Tnx0s2NCO",
+        "Tnx0nx2NCO",
+        "Tnx0nx2s3NCO",
+        "Tnx0nx2(sN)NCO"
+      ],
+      "examples": [
+        {
+          "id": "01-09-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGHO0431.xml-s01266",
+          "span": [
+            13,
+            17
+          ],
+          "text": "귀 아픈 소리를 내기 일쑤였다",
+          "tree": "(S (S-SBJ (VP (NP-OBJ (S (NP-SBJ (NOUN 귀)) (ADJP (ADJ 아픈))) (NOUN 소리를)) (NOUN 내기))) (VP (VERB 일쑤였다)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "귀",
+              "upos": "NOUN",
+              "analysis": "귀/NNG"
+            },
+            {
+              "form": "아픈",
+              "upos": "ADJ",
+              "analysis": "아프/VA+ㄴ/ETM"
+            },
+            {
+              "form": "소리를",
+              "upos": "NOUN",
+              "analysis": "소리/NNG+를/JKO"
+            },
+            {
+              "form": "내기",
+              "upos": "NOUN",
+              "analysis": "내/VV+기/ETN"
+            },
+            {
+              "form": "일쑤였다",
+              "upos": "VERB",
+              "analysis": "일쑤/NNG+이/VCP+었/EP+다/EF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02-01",
+      "section_id": "02",
+      "section_title": "논항의 실현과 어순",
+      "title": "주격형 보충어",
+      "patterns": [
+        "주어-이/가 + 보충어-이/가 + 동사·형용사"
+      ],
+      "criteria": "외부 주어 NP-SBJ와 술어가 선택하는 주격형 NP-COMP를 구별한다. 두 주격형이 있다는 이유로 절을 중첩하지 않는다.",
+      "notes": [],
+      "families": [
+        "Ts0nx2A",
+        "Ts0nx2V",
+        "Tnx0nx2A",
+        "Tnx0nx2V",
+        "Tnx0nx2NCO",
+        "Tnx0nx2s3A",
+        "Tnx0nx2AdvV",
+        "Tnx0nx2nx3A",
+        "Tnx0nx2nx3V",
+        "Tnx0(sN)nx2A",
+        "Tnx0nx2(sN)A",
+        "Tnx0nx2(sN)V",
+        "Ts0nx2nx3LlV",
+        "Tnx0nx2nx3LlV",
+        "Tnx0nx2(sN)NCO",
+        "Tnx0(sN)nx2nx3A",
+        "Tnx0nx2(sN)nx3A",
+        "Tnx0nx2(sN)nx3V",
+        "Tnx0(sN)nx2(sN)A"
+      ],
+      "examples": [
+        {
+          "id": "02-01-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGGO0358.xml-s01339",
+          "span": [
+            1,
+            5
+          ],
+          "text": "온 줄마당이 피바다가 되었다 .",
+          "tree": "(TOP (S (NP-SBJ (DET 온) (NOUN 줄마당이)) (VP (NP-COMP (NOUN 피바다가)) (VERB 되었다)) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "온",
+              "upos": "DET",
+              "analysis": "온/MM"
+            },
+            {
+              "form": "줄마당이",
+              "upos": "NOUN",
+              "analysis": "줄마당/NNG+이/JKS"
+            },
+            {
+              "form": "피바다가",
+              "upos": "NOUN",
+              "analysis": "피바다/NNG+가/JKC"
+            },
+            {
+              "form": "되었다",
+              "upos": "VERB",
+              "analysis": "되/VV+었/EP+다/EF"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./SF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02-02",
+      "section_id": "02",
+      "section_title": "논항의 실현과 어순",
+      "title": "중첩 주어",
+      "patterns": [
+        "전체 명사구-이/가 + 부분 명사구-이/가 + 상태 술어"
+      ],
+      "criteria": "전체와 부분의 서술 관계가 확인된 중첩 주어는 각각의 S에 둔다. 선택된 주격 보충어 또는 하나의 명사구 내부 소유 구조와 구별한다.",
+      "notes": [],
+      "families": [
+        "Tnx0s(s2A)",
+        "Tnx0s(s2V)",
+        "Ts0s(nx2A)",
+        "Ts0s(nx2V)",
+        "Tnx0s(nx2A)",
+        "Tnx0s(nx2V)",
+        "Tnx0s(nx2s3A)",
+        "Tnx0s(s2nx3A)",
+        "Tnx0s(nx2AdvV)",
+        "Tnx0s(nx2nx3A)",
+        "Tnx0s(nx2nx3V)",
+        "Tnx0(sN)s(nx2A)",
+        "Tnx0s(nx2(sN)A)",
+        "Tnx0s(nx2(sN)V)",
+        "Tnx0s(nx2s(nx3A))",
+        "Tnx0(sN)s(nx2nx3A)",
+        "Tnx0s(nx2(sN)nx3A)",
+        "Tnx0s(nx2nx3(sN)V)"
+      ],
+      "examples": [
+        {
+          "id": "02-02-1",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "M2TA_087.TREE-s00049",
+          "span": [
+            1,
+            5
+          ],
+          "text": "그 쪽이 마음이 편했다 .",
+          "tree": "(TOP (S (NP-SBJ (DET 그) (NOUN 쪽이)) (S (NP-SBJ (NOUN 마음이)) (ADJP (ADJ 편했다))) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "그",
+              "upos": "DET",
+              "analysis": "그/mmd"
+            },
+            {
+              "form": "쪽이",
+              "upos": "NOUN",
+              "analysis": "쪽/ncn+이/jcs"
+            },
+            {
+              "form": "마음이",
+              "upos": "NOUN",
+              "analysis": "마음/ncn+이/jcs"
+            },
+            {
+              "form": "편했다",
+              "upos": "ADJ",
+              "analysis": "편하/paa+었/ep+다/ef"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./sf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02-03",
+      "section_id": "02",
+      "section_title": "논항의 실현과 어순",
+      "title": "사격 경험자·기준과 기관 주어",
+      "patterns": [
+        "경험자-에게(는) + 대상-이/가 + 상태 술어",
+        "기관·단체-에서 + 목적어 + 행위 술어"
+      ],
+      "criteria": "경험자·기준과 신체 기관 등의 논항을 사전 변수·격틀·서술 의미로 대조한다. 사격 경험자를 생략된 주어 대신 NP-SBJ로 바꾸지 않는다.",
+      "notes": [],
+      "families": [
+        "Tnx0nx1V",
+        "Tnx0nx2A",
+        "Tnx0nx2V",
+        "Tnx1nx2V",
+        "Tnx2nx3A",
+        "Tnx2nx3V",
+        "Tnx0nx1nx2V",
+        "Tnx0(sN)nx2A"
+      ],
+      "examples": [
+        {
+          "id": "02-03-1",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "MH2_0045.TREE-s00296",
+          "span": [
+            1,
+            5
+          ],
+          "text": "그에게는 모순된 일면이 있다 .",
+          "tree": "(TOP (S (NP-COMP (PRON 그에게는)) (S (NP-SBJ (S (VP (VERB 모순된))) (NOUN 일면이)) (ADJP (ADJ 있다))) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "그에게는",
+              "upos": "PRON",
+              "analysis": "그/npp+에게/jca+는/jxt"
+            },
+            {
+              "form": "모순된",
+              "upos": "VERB",
+              "analysis": "모순/ncn+되/xsv+ㄴ/etm"
+            },
+            {
+              "form": "일면이",
+              "upos": "NOUN",
+              "analysis": "일면/ncn+이/jcs"
+            },
+            {
+              "form": "있다",
+              "upos": "ADJ",
+              "analysis": "있/paa+다/ef"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./sf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02-04",
+      "section_id": "02",
+      "section_title": "논항의 실현과 어순",
+      "title": "다중 목적격",
+      "patterns": [
+        "주어 + 소유자 명사구-을/를 + 부분 명사구-을/를 + 동사"
+      ],
+      "criteria": "술어에 직접 결합하는 목적어와 더 바깥 목적격 성분의 소속을 원본으로 확인한다. 유동 수량사의 격 일치와 구별하고 모든 목적격을 같은 층에 나열하지 않는다.",
+      "notes": [
+        "전위된 제안과 승인 명사구가 모두 목적격으로 실현되어 있다. 원본이 구별한 바깥 목적어와 받다에 직접 결합하는 승인 목적어의 층위를 보존한다."
+      ],
+      "families": [
+        "Tnx0nx1nx2V",
+        "Tnx0nx1nx2nx3V"
+      ],
+      "examples": [
+        {
+          "id": "02-04-1",
+          "corpus": "penn",
+          "split": "train",
+          "sentence_id": "310003.fid.utf8-s00058",
+          "span": [
+            10,
+            14
+          ],
+          "text": "이 제안을 주주들의 승인을 받았으나",
+          "tree": "(VP (NP-OBJ (DET 이) (NOUN 제안을)) (VP (NP-OBJ (NP (NOUN 주주들의)) (NP (NOUN 승인을))) (VERB 받았으나)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "이",
+              "upos": "DET",
+              "analysis": "이/DAN"
+            },
+            {
+              "form": "제안을",
+              "upos": "NOUN",
+              "analysis": "제안/NNC+을/PCA"
+            },
+            {
+              "form": "주주들의",
+              "upos": "NOUN",
+              "analysis": "주주/NNC+들/XSF+의/PAN"
+            },
+            {
+              "form": "승인을",
+              "upos": "NOUN",
+              "analysis": "승인/NNC+을/PCA"
+            },
+            {
+              "form": "받았으나",
+              "upos": "VERB",
+              "analysis": "받/VV+었/EPF+으나/ECS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02-05",
+      "section_id": "02",
+      "section_title": "논항의 실현과 어순",
+      "title": "유동 수량사",
+      "patterns": [
+        "주어 + 수량사-이/가 + 동사",
+        "목적어 + 수량사-을/를 + 동사"
+      ],
+      "criteria": "별도 수량사의 격 일치를 독립된 주어·목적어로 바로 해석하지 않는다. 부가적 수량사는 NP-ADV로, 실제 선택 논항인 경우는 그 기능으로 표시한다.",
+      "notes": [
+        "체첸군도와 수량 표현 6 백여명이의 관계를 보인다. 격형이 주격이어도 수량 표현을 별도 주어로 늘리지 않는다."
+      ],
+      "families": [],
+      "examples": [
+        {
+          "id": "02-05-1",
+          "corpus": "penn",
+          "split": "train",
+          "sentence_id": "306006.fid.utf8-s00018",
+          "span": [
+            3,
+            6
+          ],
+          "text": "체첸군도 6 백여명이 숨졌다고",
+          "tree": "(S (NP-SBJ (NOUN 체첸군도)) (VP (NP-ADV (NUM 6) (NOUN 백여명이)) (VP (VERB 숨졌다고))))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "체첸군도",
+              "upos": "NOUN",
+              "analysis": "체첸/NPR+군/NNC+도/PAU"
+            },
+            {
+              "form": "6",
+              "upos": "NUM",
+              "analysis": "6/NNU"
+            },
+            {
+              "form": "백여명이",
+              "upos": "NOUN",
+              "analysis": "백/NNU+여/XSF+명/NNX+이/PCA"
+            },
+            {
+              "form": "숨졌다고",
+              "upos": "VERB",
+              "analysis": "숨지/VV+었/EPF+다/EFN+고/PAD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02-06",
+      "section_id": "02",
+      "section_title": "논항의 실현과 어순",
+      "title": "주어·목적어의 화제화와 전위",
+      "patterns": [
+        "주어-은/는 + 목적어 + 동사",
+        "목적어-은/는 + 주어 + 동사",
+        "목적어-을/를 + 주어 + 동사"
+      ],
+      "criteria": "은/는이 붙은 논항도 NP-SBJ·NP-OBJ 기능을 유지한다. 전위되면 실제 표면 위치를 보존하고 빈 흔적은 추가하지 않는다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "02-06-1",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "MH2_0072.TREE-s00310",
+          "span": [
+            1,
+            5
+          ],
+          "text": "긴자의 밤은 내가 다스린다 .",
+          "tree": "(TOP (S (NP-OBJ (NP (PROPN 긴자의)) (NOUN 밤은)) (NP-SBJ (PRON 내가)) (VP (VERB 다스린다)) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "긴자의",
+              "upos": "PROPN",
+              "analysis": "긴자/nq+의/jcm"
+            },
+            {
+              "form": "밤은",
+              "upos": "NOUN",
+              "analysis": "밤/ncn+은/jxt"
+            },
+            {
+              "form": "내가",
+              "upos": "PRON",
+              "analysis": "내/npp+가/jcs"
+            },
+            {
+              "form": "다스린다",
+              "upos": "VERB",
+              "analysis": "다스리/pvg+ㄴ다/ef"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./sf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02-07",
+      "section_id": "02",
+      "section_title": "논항의 실현과 어순",
+      "title": "부가어의 화제화와 전위",
+      "patterns": [
+        "시간·장소 부가어-은/는 + 주절",
+        "부가어 + 주어 + 술어"
+      ],
+      "criteria": "시간·장소 등의 자유 부가어는 화제 표지가 있어도 NP-ADV를 유지한다. 선택된 도착점·경험자·상대와 구별한다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "02-07-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGHO0431.xml-s01918",
+          "span": [
+            1,
+            5
+          ],
+          "text": "홍대 안에는 우물이 있었다 .",
+          "tree": "(TOP (S (NP-ADV (NP (PROPN 홍대)) (NOUN 안에는)) (NP-SBJ (NOUN 우물이)) (VP (VERB 있었다)) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "홍대",
+              "upos": "PROPN",
+              "analysis": "홍대/NNP"
+            },
+            {
+              "form": "안에는",
+              "upos": "NOUN",
+              "analysis": "안/NNG+에/JKB+는/JX"
+            },
+            {
+              "form": "우물이",
+              "upos": "NOUN",
+              "analysis": "우물/NNG+이/JKS"
+            },
+            {
+              "form": "있었다",
+              "upos": "VERB",
+              "analysis": "있/VV+었/EP+다/EF"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./SF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02-08",
+      "section_id": "02",
+      "section_title": "논항의 실현과 어순",
+      "title": "선택된 명사구 보충어·보문의 전위",
+      "patterns": [
+        "선택된 명사구 보충어 + 주어 + 술어",
+        "선택된 보문 + 주어 + 술어"
+      ],
+      "criteria": "선택된 명사구·절의 COMP 기능을 전위 후에도 유지한다. 주어 앞에 있다는 이유로 자유 부가어나 별도 주어로 바꾸지 않으며 표면 어순을 보존한다.",
+      "notes": [],
+      "families": [
+        "Tnx0s2A",
+        "Tnx0s2V",
+        "Ts0nx2A",
+        "Tnx0nx2A",
+        "Tnx0nx2V",
+        "Tnx0nx2s3A",
+        "Tnx0nx2AdvV",
+        "Tnx0nx2nx3A",
+        "Tnx0nx2nx3V",
+        "Tnx0(sN)nx2A",
+        "Tnx0nx2(sN)A",
+        "Tnx0nx2(sN)V",
+        "Ts0nx2nx3LlV",
+        "Tnx0nx2nx3LlV",
+        "Tnx0s(nx2s3A)",
+        "Tnx0s(nx2nx3A)",
+        "Tnx0s(nx2nx3V)",
+        "Tnx0(sN)nx2nx3A",
+        "Tnx0nx2(sN)nx3V",
+        "Tnx0(sN)s(nx2nx3A)"
+      ],
+      "examples": [
+        {
+          "id": "02-08-1",
+          "corpus": "sejong",
+          "split": "test",
+          "sentence_id": "BGHO0437.xml-s04084",
+          "span": [
+            1,
+            5
+          ],
+          "text": "어느 이웃에 불이 났군 .",
+          "tree": "(TOP (S (NP-COMP (DET 어느) (NOUN 이웃에)) (S (NP-SBJ (NOUN 불이)) (VP (VERB 났군))) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "어느",
+              "upos": "DET",
+              "analysis": "어느/MM"
+            },
+            {
+              "form": "이웃에",
+              "upos": "NOUN",
+              "analysis": "이웃/NNG+에/JKB"
+            },
+            {
+              "form": "불이",
+              "upos": "NOUN",
+              "analysis": "불/NNG+이/JKS"
+            },
+            {
+              "form": "났군",
+              "upos": "VERB",
+              "analysis": "나/VV+았/EP+군/EF"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./SF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02-09",
+      "section_id": "02",
+      "section_title": "논항의 실현과 어순",
+      "title": "격 표지의 중첩과 범위 명사구",
+      "patterns": [
+        "명사구-에서부터-이/가 + 술어",
+        "명사구-부터 + 명사구-까지-이/가 + 술어"
+      ],
+      "criteria": "중첩된 조사 전체의 범위와 기능을 판정한다. 마지막 격 표지만으로 앞의 출발점·범위 표현을 독립 논항으로 나누지 않는다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "02-09-1",
+          "corpus": "kaist",
+          "split": "test",
+          "sentence_id": "MH2_0070.TREE-s00101",
+          "span": [
+            12,
+            16
+          ],
+          "text": "30대 후반에서 40대 중반까지가 높게",
+          "tree": "(S (NP-SBJ (NP (NP (NUM 30대)) (NOUN 후반에서)) (NP (NP (NUM 40대)) (NOUN 중반까지가))) (ADJP (ADJ 높게)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "30대",
+              "upos": "NUM",
+              "analysis": "30/nnc+대/xsn"
+            },
+            {
+              "form": "후반에서",
+              "upos": "NOUN",
+              "analysis": "후반/ncn+에서/jca"
+            },
+            {
+              "form": "40대",
+              "upos": "NUM",
+              "analysis": "40/nnc+대/xsn"
+            },
+            {
+              "form": "중반까지가",
+              "upos": "NOUN",
+              "analysis": "중반/ncn+까지/jxc+가/jcs"
+            },
+            {
+              "form": "높게",
+              "upos": "ADJ",
+              "analysis": "높/paa+게/ecs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03-01",
+      "section_id": "03",
+      "section_title": "명사구의 구성과 수식",
+      "title": "명사 복합체",
+      "patterns": [
+        "명사 + 명사",
+        "명사 + 명사 + 명사"
+      ],
+      "criteria": "명사 복합체는 평탄한 명사 결합을 기본으로 한다. 실제 수식구·병렬·동격의 구성 관계까지 없애지 않는다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "03-01-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGAA0001.xml-s00296",
+          "span": [
+            1,
+            3
+          ],
+          "text": "물 속 체조",
+          "tree": "(NP (NOUN 물) (NOUN 속) (NOUN 체조))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "물",
+              "upos": "NOUN",
+              "analysis": "물/NNG"
+            },
+            {
+              "form": "속",
+              "upos": "NOUN",
+              "analysis": "속/NNG"
+            },
+            {
+              "form": "체조",
+              "upos": "NOUN",
+              "analysis": "체조/NNG"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03-02",
+      "section_id": "03",
+      "section_title": "명사구의 구성과 수식",
+      "title": "관형사·소유 표현·수량 표현",
+      "patterns": [
+        "관형사 + 명사구",
+        "명사구-의 + 명사구",
+        "명사 + 수사 + 단위 명사"
+      ],
+      "criteria": "관형사 DET와 수사 NUM은 NP 내부에 직접 둔다. 거의 모든·바로 이런처럼 관형사를 수식하는 부사는 ADVP로 나타내며 DET와 함께 명사구에 부착한다. 실제 소유 명사구와 수량 표현의 내부 관계를 보존하고, 관형사와 형용사·동사 관계절을 구별한다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "03-02-1",
+          "corpus": "sejong",
+          "split": "dev",
+          "sentence_id": "BGBZ0073.xml-s03842",
+          "span": [
+            1,
+            3
+          ],
+          "text": "한 편의 시",
+          "tree": "(NP (NP (DET 한) (NOUN 편의)) (NOUN 시))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "한",
+              "upos": "DET",
+              "analysis": "한/MM"
+            },
+            {
+              "form": "편의",
+              "upos": "NOUN",
+              "analysis": "편/NNB+의/JKG"
+            },
+            {
+              "form": "시",
+              "upos": "NOUN",
+              "analysis": "시/NNG"
+            }
+          ]
+        },
+        {
+          "id": "03-02-2",
+          "corpus": "klue",
+          "split": "test",
+          "sentence_id": "klue-dp-v1_dev_01598_airbnb",
+          "span": [
+            1,
+            4
+          ],
+          "text": "피렌체의 거의 모든 관광지를",
+          "tree": "(NP-OBJ (NP (PROPN 피렌체의)) (ADVP (ADV 거의)) (DET 모든) (NOUN 관광지를))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "피렌체의",
+              "upos": "PROPN",
+              "analysis": "피렌체/NNP+의/JKG"
+            },
+            {
+              "form": "거의",
+              "upos": "ADV",
+              "analysis": "거의/MAG"
+            },
+            {
+              "form": "모든",
+              "upos": "DET",
+              "analysis": "모든/MM"
+            },
+            {
+              "form": "관광지를",
+              "upos": "NOUN",
+              "analysis": "관광지/NNG+를/JKO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03-03",
+      "section_id": "03",
+      "section_title": "명사구의 구성과 수식",
+      "title": "부사격 표현에 의한 명사구 수식",
+      "patterns": [
+        "명사구-에서의 + 명사구",
+        "명사구-에 대한 + 명사구"
+      ],
+      "criteria": "명사구를 수식하는 사격 표현과 절의 논항·부가어를 구별한다. 대한과 같은 술어가 있으면 그 선택된 보충어와 관형절 내부를 함께 보존한다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "03-03-1",
+          "corpus": "sejong",
+          "split": "test",
+          "sentence_id": "BGHO0127.xml-s01503",
+          "span": [
+            2,
+            6
+          ],
+          "text": "진공 중에서의 물질 입자의 운동을",
+          "tree": "(NP-OBJ (NP (NP (NOUN 진공)) (NOUN 중에서의)) (NP (NP (NOUN 물질)) (NOUN 입자의)) (NOUN 운동을))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "진공",
+              "upos": "NOUN",
+              "analysis": "진공/NNG"
+            },
+            {
+              "form": "중에서의",
+              "upos": "NOUN",
+              "analysis": "중/NNG+에서/JKB+의/JKG"
+            },
+            {
+              "form": "물질",
+              "upos": "NOUN",
+              "analysis": "물질/NNG"
+            },
+            {
+              "form": "입자의",
+              "upos": "NOUN",
+              "analysis": "입자/NNG+의/JKG"
+            },
+            {
+              "form": "운동을",
+              "upos": "NOUN",
+              "analysis": "운동/NNG+을/JKO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03-04",
+      "section_id": "03",
+      "section_title": "명사구의 구성과 수식",
+      "title": "동격과 동일 지시 표현",
+      "patterns": [
+        "명사구 + 동격 명사구",
+        "명사구 + 괄호 안의 동일 지시 표현"
+      ],
+      "criteria": "동일 지시의 명사구와 삽입구의 범위 및 부호를 보존한다. 약어·기관명 등의 고유명사 여부는 실제 문맥으로 확인한다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "03-04-1",
+          "corpus": "penn",
+          "split": "train",
+          "sentence_id": "303003.fid.utf8-s00041",
+          "span": [
+            1,
+            5
+          ],
+          "text": "유럽연합 ( EU ) 은",
+          "tree": "(NP-SBJ (NOUN 유럽연합) (PRN (PUNCT -LRB-) (PROPN EU) (PUNCT -RRB-)) (ADP 은))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "유럽연합",
+              "upos": "NOUN",
+              "analysis": "유럽/NPR+연합/NNC"
+            },
+            {
+              "form": "(",
+              "upos": "PUNCT",
+              "analysis": "(/SLQ"
+            },
+            {
+              "form": "EU",
+              "upos": "PROPN",
+              "analysis": "EU/NFW"
+            },
+            {
+              "form": ")",
+              "upos": "PUNCT",
+              "analysis": ")/SRQ"
+            },
+            {
+              "form": "은",
+              "upos": "ADP",
+              "analysis": "은/PAU"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04-01",
+      "section_id": "04",
+      "section_title": "관계절과 핵 명사",
+      "title": "주어·목적어 관계절",
+      "patterns": [
+        "주어 관계절 + 핵 명사",
+        "목적어 관계절 + 핵 명사"
+      ],
+      "criteria": "동사 관계절 S와 핵 명사구를 구별하며 관계화된 빈 논항을 출력하지 않는다. 단순 형용사 수식 ADJP와 자체 주어를 가진 형용사절 S를 구별한다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "04-01-1",
+          "corpus": "sejong",
+          "split": "test",
+          "sentence_id": "BGAE0200.xml-s04545",
+          "span": [
+            4,
+            6
+          ],
+          "text": "글을 읽는 사람의",
+          "tree": "(NP (S (VP (NP-OBJ (NOUN 글을)) (VERB 읽는))) (NOUN 사람의))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "글을",
+              "upos": "NOUN",
+              "analysis": "글/NNG+을/JKO"
+            },
+            {
+              "form": "읽는",
+              "upos": "VERB",
+              "analysis": "읽/VV+는/ETM"
+            },
+            {
+              "form": "사람의",
+              "upos": "NOUN",
+              "analysis": "사람/NNG+의/JKG"
+            }
+          ]
+        },
+        {
+          "id": "04-01-2",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "MH2_0148.TREE-s00030",
+          "span": [
+            8,
+            10
+          ],
+          "text": "내가 쓴 책을",
+          "tree": "(NP (S (NP-SBJ (PRON 내가)) (VP (VERB 쓴))) (NOUN 책을))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "내가",
+              "upos": "PRON",
+              "analysis": "내/npp+가/jcs"
+            },
+            {
+              "form": "쓴",
+              "upos": "VERB",
+              "analysis": "쓰/pvg+ㄴ/etm"
+            },
+            {
+              "form": "책을",
+              "upos": "NOUN",
+              "analysis": "책/ncn+을/jco"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04-02",
+      "section_id": "04",
+      "section_title": "관계절과 핵 명사",
+      "title": "보충어 관계절",
+      "patterns": [
+        "선택된 보충어에 대응하는 관계절 + 핵 명사"
+      ],
+      "criteria": "핵 명사와 술어의 선택 관계를 사전으로 확인한다. 관계절 내부에 핵 명사나 빈 보충어를 복사하지 않는다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "04-02-1",
+          "corpus": "sejong",
+          "split": "dev",
+          "sentence_id": "BGHO0411.xml-s01739",
+          "span": [
+            1,
+            4
+          ],
+          "text": "안네의 가족이 살던 집",
+          "tree": "(NP (S (NP-SBJ (NP (PROPN 안네의)) (NOUN 가족이)) (VP (VERB 살던))) (NOUN 집))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "안네의",
+              "upos": "PROPN",
+              "analysis": "안네/NNP+의/JKG"
+            },
+            {
+              "form": "가족이",
+              "upos": "NOUN",
+              "analysis": "가족/NNG+이/JKS"
+            },
+            {
+              "form": "살던",
+              "upos": "VERB",
+              "analysis": "살/VV+던/ETM"
+            },
+            {
+              "form": "집",
+              "upos": "NOUN",
+              "analysis": "집/NNG"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04-03",
+      "section_id": "04",
+      "section_title": "관계절과 핵 명사",
+      "title": "부가어 관계절",
+      "patterns": [
+        "시간·상황 부가어에 대응하는 관계절 + 핵 명사"
+      ],
+      "criteria": "시간·장소·상황의 수식 관계를 실제 문맥으로 확인한다. 선택된 보충어의 관계화와 구별하며 없는 흔적은 추가하지 않는다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "04-03-1",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "MH2_0185.TREE-s00370",
+          "span": [
+            13,
+            16
+          ],
+          "text": "뇌우나 눈이 내릴 때",
+          "tree": "(NP-ADV (S (NP-SBJ (NOUN 뇌우나) (NOUN 눈이)) (VP (VERB 내릴))) (NOUN 때))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "뇌우나",
+              "upos": "NOUN",
+              "analysis": "뇌우/ncn+나/jcj"
+            },
+            {
+              "form": "눈이",
+              "upos": "NOUN",
+              "analysis": "눈/ncn+이/jcs"
+            },
+            {
+              "form": "내릴",
+              "upos": "VERB",
+              "analysis": "내리/pvg+ㄹ/etm"
+            },
+            {
+              "form": "때",
+              "upos": "NOUN",
+              "analysis": "때/ncn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04-04",
+      "section_id": "04",
+      "section_title": "관계절과 핵 명사",
+      "title": "내핵 관계절",
+      "patterns": [
+        "내부 핵 명사를 포함한 관형절 + 것"
+      ],
+      "criteria": "원본에서 절 내부의 명사와 바깥 술어의 해석상 연결을 확인한다. 표면의 것과 내부 절을 보존하며 일반적인 것 명사구를 모두 내핵 관계절로 판정하지 않는다.",
+      "notes": [
+        "이 용례는 관찰한 사건을 나타내는 것 명사구의 대조 예다. 내부에 사과가라는 주어가 있어도 그것만으로 내핵 관계절로 확정하지 않는다. 바깥 술어가 절 내부의 개체를 지시하는지 사건 전체를 지시하는지를 원문에서 확인한다."
+      ],
+      "families": [],
+      "examples": [
+        {
+          "id": "04-04-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGHO0127.xml-s00363",
+          "span": [
+            6,
+            9
+          ],
+          "text": "사과가 떨어지는 것을 보고서",
+          "tree": "(VP (NP-OBJ (S (NP-SBJ (NOUN 사과가)) (VP (VERB 떨어지는))) (NOUN 것을)) (VERB 보고서))",
+          "coverage": "contrast",
+          "tokens": [
+            {
+              "form": "사과가",
+              "upos": "NOUN",
+              "analysis": "사과/NNG+가/JKS"
+            },
+            {
+              "form": "떨어지는",
+              "upos": "VERB",
+              "analysis": "떨어지/VV+는/ETM"
+            },
+            {
+              "form": "것을",
+              "upos": "NOUN",
+              "analysis": "것/NNB+을/JKO"
+            },
+            {
+              "form": "보고서",
+              "upos": "VERB",
+              "analysis": "보/VV+고서/EC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04-05",
+      "section_id": "04",
+      "section_title": "관계절과 핵 명사",
+      "title": "복합 명사구 내부에서의 관계화",
+      "patterns": [
+        "명사 보문절 내부의 논항과 연결되는 관계절 + 핵 명사"
+      ],
+      "criteria": "바깥 핵 명사와 명사 보문절 내부 논항의 관계를 원본과 문맥으로 확인한다. 관계절과 그 안의 명사 보문을 하나의 평면 수식구로 합치지 않는다.",
+      "notes": [
+        "이 용례는 명사 보문을 포함한 명사구가 다시 수식절 안에 나타나는 중첩 구성이다. 사실의 명사 핵과 바깥 수식절을 보존한다. 이러한 중첩만으로 명사 보문 내부에서 바깥 핵으로의 관계화까지 확정하지 않는다."
+      ],
+      "families": [],
+      "examples": [
+        {
+          "id": "04-05-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGHO0127.xml-s00367",
+          "span": [
+            4,
+            8
+          ],
+          "text": "물체가 낙하하는 사실에만 관계된 것이",
+          "tree": "(NP-COMP (S (VP (NP-COMP (S (NP-SBJ (NOUN 물체가)) (VP (VERB 낙하하는))) (NOUN 사실에만)) (VERB 관계된))) (NOUN 것이))",
+          "coverage": "contrast",
+          "tokens": [
+            {
+              "form": "물체가",
+              "upos": "NOUN",
+              "analysis": "물체/NNG+가/JKS"
+            },
+            {
+              "form": "낙하하는",
+              "upos": "VERB",
+              "analysis": "낙하/NNG+하/XSV+는/ETM"
+            },
+            {
+              "form": "사실에만",
+              "upos": "NOUN",
+              "analysis": "사실/NNG+에/JKB+만/JX"
+            },
+            {
+              "form": "관계된",
+              "upos": "VERB",
+              "analysis": "관계/NNG+되/XSV+ㄴ/ETM"
+            },
+            {
+              "form": "것이",
+              "upos": "NOUN",
+              "analysis": "것/NNB+이/JKC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04-06",
+      "section_id": "04",
+      "section_title": "관계절과 핵 명사",
+      "title": "관계절의 병렬과 관형사 결합",
+      "patterns": [
+        "관계절 + 관계절 + 공유 핵 명사",
+        "관형사 + 관계절 + 핵 명사"
+      ],
+      "criteria": "공유 핵 명사에 대한 병렬절의 범위와 관형사의 바깥 수식 범위를 보존한다. 연결어미만으로 병렬과 종속을 결정하지 않는다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "04-06-1",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "MH2_0014.TREE-s00423",
+          "span": [
+            13,
+            16
+          ],
+          "text": "책을 선택하고 읽는 사람에게도",
+          "tree": "(NP-COMP (S (S (VP (NP-OBJ (NOUN 책을)) (VERB 선택하고))) (S (VP (VERB 읽는)))) (NOUN 사람에게도))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "책을",
+              "upos": "NOUN",
+              "analysis": "책/ncn+을/jco"
+            },
+            {
+              "form": "선택하고",
+              "upos": "VERB",
+              "analysis": "선택/ncpa+하/xsv+고/ecc"
+            },
+            {
+              "form": "읽는",
+              "upos": "VERB",
+              "analysis": "읽/pvg+는/etm"
+            },
+            {
+              "form": "사람에게도",
+              "upos": "NOUN",
+              "analysis": "사람/ncn+에게/jca+도/jxc"
+            }
+          ]
+        },
+        {
+          "id": "04-06-2",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGEO0077.xml-s03588",
+          "span": [
+            4,
+            8
+          ],
+          "text": "그 말 안 듣는 딴따라부대를",
+          "tree": "(NP-OBJ (DET 그) (S (VP (NP-OBJ (NOUN 말)) (ADVP (ADV 안)) (VERB 듣는))) (NOUN 딴따라부대를))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "그",
+              "upos": "DET",
+              "analysis": "그/MM"
+            },
+            {
+              "form": "말",
+              "upos": "NOUN",
+              "analysis": "말/NNG"
+            },
+            {
+              "form": "안",
+              "upos": "ADV",
+              "analysis": "안/MAG"
+            },
+            {
+              "form": "듣는",
+              "upos": "VERB",
+              "analysis": "듣/VV+는/ETM"
+            },
+            {
+              "form": "딴따라부대를",
+              "upos": "NOUN",
+              "analysis": "딴따라/NNG+부대/NNG+를/JKO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05-01",
+      "section_id": "05",
+      "section_title": "명사화절과 선택된 절",
+      "title": "절 주어",
+      "patterns": [
+        "명사화절-기/음-이/가 + 술어",
+        "의문절-이/가 + 술어"
+      ],
+      "criteria": "명사 핵이 없는 주어절은 S-SBJ로 표시한다. 내부 주어·목적어·보충어를 해당 술어와 함께 포함하고 명사화만을 위한 NP나 같은 범위의 S를 덧씌우지 않는다.",
+      "notes": [],
+      "families": [
+        "Ts0A",
+        "Ts0V",
+        "Ts0AdvV",
+        "Ts0nx2A",
+        "Ts0nx2V",
+        "Tnx0s(s2A)",
+        "Tnx0s(s2V)",
+        "Ts0s(nx2A)",
+        "Ts0s(nx2V)",
+        "Ts0nx2nx3LlV",
+        "Tnx0s(s2nx3A)"
+      ],
+      "examples": [
+        {
+          "id": "05-01-1",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "MH2_0285.TREE-s00291",
+          "span": [
+            13,
+            17
+          ],
+          "text": "그 개념을 바로 이해하기가 쉽지",
+          "tree": "(S (S-SBJ (VP (NP-OBJ (DET 그) (NOUN 개념을)) (ADVP (ADV 바로)) (NOUN 이해하기가))) (ADJP (ADJ 쉽지)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "그",
+              "upos": "DET",
+              "analysis": "그/mmd"
+            },
+            {
+              "form": "개념을",
+              "upos": "NOUN",
+              "analysis": "개념/ncn+을/jco"
+            },
+            {
+              "form": "바로",
+              "upos": "ADV",
+              "analysis": "바로/mag"
+            },
+            {
+              "form": "이해하기가",
+              "upos": "NOUN",
+              "analysis": "이해/ncpa+하/xsv+기/etn+가/jcs"
+            },
+            {
+              "form": "쉽지",
+              "upos": "ADJ",
+              "analysis": "쉽/paa+지/ecx"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05-02",
+      "section_id": "05",
+      "section_title": "명사화절과 선택된 절",
+      "title": "절 목적어",
+      "patterns": [
+        "주어 + 명사화절-기/음-을/를 + 동사"
+      ],
+      "criteria": "명사 핵이 없는 목적어절은 S-OBJ로 표시한다. 풀칠을 하기처럼 내포 술어의 목적어까지 같은 절 안에 넣되 상위 동사의 논항은 밖에 유지한다.",
+      "notes": [
+        "풀칠을은 하다의 목적어이므로 하기와 함께 S-OBJ 안에 들어간다. 시작했다는 그 전체 절을 선택한다."
+      ],
+      "families": [
+        "Ts1V",
+        "Tnx0s1V",
+        "Tnx0s1nx2V"
+      ],
+      "examples": [
+        {
+          "id": "05-02-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGGO0358.xml-s00059",
+          "span": [
+            8,
+            10
+          ],
+          "text": "풀칠을 하기 시작했다",
+          "tree": "(VP (S-OBJ (VP (NP-OBJ (NOUN 풀칠을)) (NOUN 하기))) (VERB 시작했다))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "풀칠을",
+              "upos": "NOUN",
+              "analysis": "풀칠/NNG+을/JKO"
+            },
+            {
+              "form": "하기",
+              "upos": "NOUN",
+              "analysis": "하/VV+기/ETN"
+            },
+            {
+              "form": "시작했다",
+              "upos": "VERB",
+              "analysis": "시작/NNG+하/XSV+았/EP+다/EF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05-03",
+      "section_id": "05",
+      "section_title": "명사화절과 선택된 절",
+      "title": "선택된 보문",
+      "patterns": [
+        "주어 + 명사화절-기에 + 동사",
+        "명사화절-음 + 없이",
+        "보고·행동·결정 내용절 + 술어"
+      ],
+      "criteria": "선택된 명사화절·내용절은 S-COMP로 표시한다. 일반 명사 목적어, 명칭 NP-COMP와 구별하며 원본에 없는 인용 표지나 명사 핵을 만들지 않는다.",
+      "notes": [],
+      "families": [
+        "Ts2A",
+        "Ts2V",
+        "Tnx0s2A",
+        "Tnx0s2V",
+        "Tnx2s3A",
+        "Tnx2s3V",
+        "Tnx0s2NCO",
+        "Tnx0s2s3V",
+        "Tnx2Ls3lV",
+        "Tnx0nx1s2V",
+        "Tnx0nx2s3A",
+        "Tnx0nx2s3V",
+        "Tnx0(sN)s2A",
+        "Tnx0nx1Ls2lV",
+        "Tnx0nx2Ls3lV",
+        "Tnx0nx2s3NCO",
+        "Tnx1nx2Ls3lV",
+        "Tnx2nx3Ls4lV",
+        "Tnx0nx1nx2s3V",
+        "Tnx0nx2nx3s4V",
+        "Tnx0s(nx2s3A)",
+        "Tnx0nx1Lnx2s3lV",
+        "Tnx0nx2nx3Ls4lV",
+        "Tnx2nx3nx4Ls5lV"
+      ],
+      "examples": [
+        {
+          "id": "05-03-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGGO0098.xml-s02149",
+          "span": [
+            9,
+            13
+          ],
+          "text": "그 분의 말이 옳다고 생각해",
+          "tree": "(VP (S-COMP (NP-SBJ (NP (DET 그) (NOUN 분의)) (NOUN 말이)) (ADJP (ADJ 옳다고))) (VERB 생각해))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "그",
+              "upos": "DET",
+              "analysis": "그/MM"
+            },
+            {
+              "form": "분의",
+              "upos": "NOUN",
+              "analysis": "분/NNB+의/JKG"
+            },
+            {
+              "form": "말이",
+              "upos": "NOUN",
+              "analysis": "말/NNG+이/JKS"
+            },
+            {
+              "form": "옳다고",
+              "upos": "ADJ",
+              "analysis": "옳/VA+다고/EC"
+            },
+            {
+              "form": "생각해",
+              "upos": "VERB",
+              "analysis": "생각/NNG+하/XSV+아/EF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05-04",
+      "section_id": "05",
+      "section_title": "명사화절과 선택된 절",
+      "title": "일반명사·의존명사 핵을 가진 절 포함 명사구",
+      "patterns": [
+        "절-다는 + 일반명사",
+        "관형절 + 의존명사 + 격 표지"
+      ],
+      "criteria": "실제 일반명사·의존명사 핵이 있으면 NP와 그 안의 수식절을 유지한다. -기·-음 어미만 있는 순수 명사화절과 구별한다.",
+      "notes": [],
+      "families": [
+        "Tnx0(sN)A",
+        "Tnx0(sN)V",
+        "Tnx1(sN)V",
+        "Tnx2(sN)A",
+        "Tnx2(sN)V",
+        "Tnx0(sN)NCO",
+        "Tnx0(sN)s2A",
+        "Tnx0(sN)nx2A",
+        "Tnx0(sN)nx2V",
+        "Tnx0nx1(sN)V",
+        "Tnx0nx2(sN)A",
+        "Tnx0nx2(sN)V",
+        "Tnx2(sN)nx3A",
+        "Tnx2(sN)nx3V",
+        "Tnx0(sN)N(sCO)",
+        "Tnx0nx2(sN)NCO",
+        "Tnx0(sN)nx1nx2V",
+        "Tnx0(sN)nx2nx3A",
+        "Tnx0(sN)s(nx2A)",
+        "Tnx0nx1(sN)nx2V",
+        "Tnx0nx1nx2(sN)V",
+        "Tnx0nx2(sN)nx3A",
+        "Tnx0nx2(sN)nx3V",
+        "Tnx0s(nx2(sN)A)",
+        "Tnx0s(nx2(sN)V)",
+        "Tnx0(sN)nx1(sN)V",
+        "Tnx0(sN)nx2(sN)A",
+        "Tnx0nx2(sN)nx3LlV",
+        "Tnx0(sN)s(nx2nx3A)",
+        "Tnx0s(nx2(sN)nx3A)",
+        "Tnx0s(nx2nx3(sN)V)",
+        "Tnx0nx1(sN)nx2(sN)V"
+      ],
+      "examples": [
+        {
+          "id": "05-04-1",
+          "corpus": "sejong",
+          "split": "dev",
+          "sentence_id": "BGHO0437.xml-s03443",
+          "span": [
+            1,
+            5
+          ],
+          "text": "꽤 많은 돈을 모았다는 소문도",
+          "tree": "(NP-SBJ (S (VP (NP-OBJ (ADJP (ADVP (ADV 꽤)) (ADJ 많은)) (NOUN 돈을)) (VERB 모았다는))) (NOUN 소문도))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "꽤",
+              "upos": "ADV",
+              "analysis": "꽤/MAG"
+            },
+            {
+              "form": "많은",
+              "upos": "ADJ",
+              "analysis": "많/VA+은/ETM"
+            },
+            {
+              "form": "돈을",
+              "upos": "NOUN",
+              "analysis": "돈/NNG+을/JKO"
+            },
+            {
+              "form": "모았다는",
+              "upos": "VERB",
+              "analysis": "모으/VV+았/EP+다는/ETM"
+            },
+            {
+              "form": "소문도",
+              "upos": "NOUN",
+              "analysis": "소문/NNG+도/JX"
+            }
+          ]
+        },
+        {
+          "id": "05-04-2",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGEO0292.xml-s02855",
+          "span": [
+            1,
+            5
+          ],
+          "text": "아직 잠이 덜 깬 것이",
+          "tree": "(NP-COMP (S (ADVP (ADV 아직)) (NP-SBJ (NOUN 잠이)) (VP (ADVP (ADV 덜)) (VERB 깬))) (NOUN 것이))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "아직",
+              "upos": "ADV",
+              "analysis": "아직/MAG"
+            },
+            {
+              "form": "잠이",
+              "upos": "NOUN",
+              "analysis": "잠/NNG+이/JKS"
+            },
+            {
+              "form": "덜",
+              "upos": "ADV",
+              "analysis": "덜/MAG"
+            },
+            {
+              "form": "깬",
+              "upos": "VERB",
+              "analysis": "깨/VV+ㄴ/ETM"
+            },
+            {
+              "form": "것이",
+              "upos": "NOUN",
+              "analysis": "것/NNB+이/JKC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05-05",
+      "section_id": "05",
+      "section_title": "명사화절과 선택된 절",
+      "title": "절 포함 명사구의 기능과 논항 결합",
+      "patterns": [
+        "관형절 + 명사 핵으로 된 주어·목적어·보충어",
+        "절 포함 명사구 주어 + 절 포함 명사구 목적어 + 동사",
+        "주어 + 절 포함 명사구 목적어 + 절 포함 명사구 보충어 + 동사"
+      ],
+      "criteria": "명사 핵을 가진 절 포함 NP는 외부 NP-SBJ·NP-OBJ·NP-COMP 기능을 유지한다. 내부 절의 논항을 바깥 술어의 논항과 혼합하지 않는다.",
+      "notes": [],
+      "families": [
+        "Tnx0(sN)A",
+        "Tnx0(sN)V",
+        "Tnx1(sN)V",
+        "Tnx2(sN)A",
+        "Tnx2(sN)V",
+        "Tnx0(sN)NCO",
+        "Tnx0(sN)s2A",
+        "Tnx0(sN)nx2A",
+        "Tnx0(sN)nx2V",
+        "Tnx0nx1(sN)V",
+        "Tnx0nx2(sN)A",
+        "Tnx0nx2(sN)V",
+        "Tnx2(sN)nx3A",
+        "Tnx2(sN)nx3V",
+        "Tnx0(sN)N(sCO)",
+        "Tnx0nx2(sN)NCO",
+        "Tnx0(sN)nx1nx2V",
+        "Tnx0(sN)nx2nx3A",
+        "Tnx0(sN)s(nx2A)",
+        "Tnx0nx1(sN)nx2V",
+        "Tnx0nx1nx2(sN)V",
+        "Tnx0nx2(sN)nx3A",
+        "Tnx0nx2(sN)nx3V",
+        "Tnx0s(nx2(sN)A)",
+        "Tnx0s(nx2(sN)V)",
+        "Tnx0(sN)nx1(sN)V",
+        "Tnx0(sN)nx2(sN)A",
+        "Tnx0nx2(sN)nx3LlV",
+        "Tnx0(sN)s(nx2nx3A)",
+        "Tnx0s(nx2(sN)nx3A)",
+        "Tnx0s(nx2nx3(sN)V)",
+        "Tnx0nx1(sN)nx2(sN)V"
+      ],
+      "examples": [
+        {
+          "id": "05-05-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGBZ0073.xml-s01550",
+          "span": [
+            1,
+            5
+          ],
+          "text": "그는 모으는 것을 좋아한다 .",
+          "tree": "(TOP (S (NP-SBJ (PRON 그는)) (VP (NP-OBJ (S (VP (VERB 모으는))) (NOUN 것을)) (VERB 좋아한다)) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "그는",
+              "upos": "PRON",
+              "analysis": "그/NP+는/JX"
+            },
+            {
+              "form": "모으는",
+              "upos": "VERB",
+              "analysis": "모으/VV+는/ETM"
+            },
+            {
+              "form": "것을",
+              "upos": "NOUN",
+              "analysis": "것/NNB+을/JKO"
+            },
+            {
+              "form": "좋아한다",
+              "upos": "VERB",
+              "analysis": "좋아하/VV+ㄴ다/EF"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./SF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05-06",
+      "section_id": "05",
+      "section_title": "명사화절과 선택된 절",
+      "title": "간접 의문절",
+      "patterns": [
+        "주어 + 의문절-는지 + 동사",
+        "주어 + 의문절-냐고 + 동사",
+        "의문절 주어·목적어·보충어 + 술어"
+      ],
+      "criteria": "의문절 자체를 외부 기능에 따라 S-SBJ·S-OBJ·S-COMP로 표시한다. 뒤에 격조사가 있어도 그 이유만으로 NP를 추가하지 않는다.",
+      "notes": [],
+      "families": [
+        "Ts0A",
+        "Ts1V",
+        "Tnx0s1V",
+        "Tnx0s2A",
+        "Tnx0s2V",
+        "Ts0AdvV",
+        "Ts0nx2A",
+        "Ts0nx2V",
+        "Tnx0s2NCO",
+        "Tnx0nx2s3A",
+        "Tnx0s(s2A)",
+        "Tnx0s1nx2V",
+        "Ts0s(nx2V)",
+        "Tnx0nx1(sN)V",
+        "Tnx0nx2(sN)A",
+        "Tnx0nx2Ls3lV",
+        "Ts0nx2nx3LlV",
+        "Tnx0s(nx2s3A)",
+        "Tnx0nx1(sN)nx2V"
+      ],
+      "examples": [
+        {
+          "id": "05-06-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGEO0077.xml-s02310",
+          "span": [
+            2,
+            4
+          ],
+          "text": "그 인물이 누구인지",
+          "tree": "(S-OBJ (NP-SBJ (DET 그) (NOUN 인물이)) (VP (VERB 누구인지)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "그",
+              "upos": "DET",
+              "analysis": "그/MM"
+            },
+            {
+              "form": "인물이",
+              "upos": "NOUN",
+              "analysis": "인물/NNG+이/JKS"
+            },
+            {
+              "form": "누구인지",
+              "upos": "VERB",
+              "analysis": "누구/NP+이/VCP+ㄴ지/EC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05-07",
+      "section_id": "05",
+      "section_title": "명사화절과 선택된 절",
+      "title": "직접 인용과 간접 인용",
+      "patterns": [
+        "주어 + 직접 인용절 + 라고 + 인용 동사",
+        "주어 + 절-다고/라고/자고 + 인용 동사"
+      ],
+      "criteria": "독립 서술과 주어를 가진 직접·간접 인용은 내용절 범위로 표시한다. 여는 부호와 닫는 부호를 같은 구 부모에 붙이고 내부 종결 부호를 인용 범위 안에 보존한다. 명칭 인용 NP와 구별한다.",
+      "notes": [],
+      "families": [
+        "Ts2V",
+        "Tnx0s2V",
+        "Tnx2s3V",
+        "Tnx0s2NCO",
+        "Tnx0s2s3V",
+        "Tnx2Ls3lV",
+        "Tnx0nx1s2V",
+        "Tnx0nx2s3V",
+        "Tnx0nx1Ls2lV",
+        "Tnx0nx2Ls3lV",
+        "Tnx0nx2s3NCO",
+        "Tnx1nx2Ls3lV",
+        "Tnx2nx3Ls4lV",
+        "Tnx0nx1nx2s3V",
+        "Tnx0nx2nx3s4V",
+        "Tnx0nx1Lnx2s3lV",
+        "Tnx0nx2nx3Ls4lV",
+        "Tnx2nx3nx4Ls5lV"
+      ],
+      "examples": [
+        {
+          "id": "05-07-1",
+          "corpus": "penn",
+          "split": "test",
+          "sentence_id": "303000.fid.utf8-s00016",
+          "span": [
+            20,
+            25
+          ],
+          "text": "\" 두고 보자 \" 고 말했다",
+          "tree": "(VP (S-COMP (PUNCT \") (VP (VP (VERB 두고)) (AUX 보자)) (PUNCT \") (ADP 고)) (VERB 말했다))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "\"",
+              "upos": "PUNCT",
+              "analysis": "\"/SLQ"
+            },
+            {
+              "form": "두고",
+              "upos": "VERB",
+              "analysis": "두/VV+고/ECS"
+            },
+            {
+              "form": "보자",
+              "upos": "AUX",
+              "analysis": "보/VX+자/EFN"
+            },
+            {
+              "form": "\"",
+              "upos": "PUNCT",
+              "analysis": "\"/SRQ"
+            },
+            {
+              "form": "고",
+              "upos": "ADP",
+              "analysis": "고/PAD"
+            },
+            {
+              "form": "말했다",
+              "upos": "VERB",
+              "analysis": "말하/VV+었/EPF+다/EFN"
+            }
+          ]
+        },
+        {
+          "id": "05-07-2",
+          "corpus": "penn",
+          "split": "train",
+          "sentence_id": "320004.fid.utf8-s00010",
+          "span": [
+            31,
+            33
+          ],
+          "text": "긍정적으로 검토하겠다고 말했다",
+          "tree": "(VP (S-COMP (VP (NP-ADV (NOUN 긍정적으로)) (VP (VERB 검토하겠다고)))) (VERB 말했다))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "긍정적으로",
+              "upos": "NOUN",
+              "analysis": "긍정/NNC+적/XSF+으로/PAD"
+            },
+            {
+              "form": "검토하겠다고",
+              "upos": "VERB",
+              "analysis": "검토/NNC+하/XSV+겠/EPF+다/EFN+고/PAD"
+            },
+            {
+              "form": "말했다",
+              "upos": "VERB",
+              "analysis": "말하/VV+었/EPF+다/EFN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05-08",
+      "section_id": "05",
+      "section_title": "명사화절과 선택된 절",
+      "title": "명명 결과와 명사구 인용",
+      "patterns": [
+        "주어 + 상대방-에게 + 목적어 + 명칭-라고 + 동사"
+      ],
+      "criteria": "이름·명칭·결과를 나타내는 인용 명사구는 NP-COMP로 표시한다. 한 쌍의 따옴표는 모두 NP-COMP의 직접 자식으로 둔다. 여는 부호만 내부 수식 명사구에 포함시키지 않는다. 하다·부르다의 사전 문형과 대조하며 명사 핵을 감싼 근거 없는 S-COMP--VP 외피는 제거한다.",
+      "notes": [
+        "이를은 목적어이고 주체의 문제는 명칭 보충어다. 두 따옴표는 NP-COMP의 같은 부모를 가지며, 내부 NP는 주체의의 수식 관계를 유지한다. 인용 표지가 있어도 완전한 서술절과 동일시하지 않는다."
+      ],
+      "families": [
+        "Tnx0nx1nx2nx3V"
+      ],
+      "examples": [
+        {
+          "id": "05-08-1",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "MH2_0127.TREE-s00185",
+          "span": [
+            1,
+            7
+          ],
+          "text": "이를 ' 주체의 문제 ' 라 하자",
+          "tree": "(VP (NP-OBJ (PRON 이를)) (NP-COMP (PUNCT ') (NP (NOUN 주체의)) (NOUN 문제) (PUNCT ') (ADP 라)) (VERB 하자))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "이를",
+              "upos": "PRON",
+              "analysis": "이/npd+를/jco"
+            },
+            {
+              "form": "'",
+              "upos": "PUNCT",
+              "analysis": "'/sl"
+            },
+            {
+              "form": "주체의",
+              "upos": "NOUN",
+              "analysis": "주체/ncn+의/jcm"
+            },
+            {
+              "form": "문제",
+              "upos": "NOUN",
+              "analysis": "문제/ncn"
+            },
+            {
+              "form": "'",
+              "upos": "PUNCT",
+              "analysis": "'/sr"
+            },
+            {
+              "form": "라",
+              "upos": "ADP",
+              "analysis": "라/jcr"
+            },
+            {
+              "form": "하자",
+              "upos": "VERB",
+              "analysis": "하/pvg+자/ef"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05-09",
+      "section_id": "05",
+      "section_title": "명사화절과 선택된 절",
+      "title": "통제와 논항 공유",
+      "patterns": [
+        "주어 + 수신자-에게 + 주어와 논항을 공유하는 보충어 + 약속하다",
+        "주어 + 수신자-에게 + 수신자와 논항을 공유하는 보충어 + 명령하다"
+      ],
+      "criteria": "통제·논항 공유는 사전 문형과 원본으로 해석하되 빈 주어나 복사한 논항은 추가하지 않는다. 상위 술어의 수신자를 단순 인접 때문에 내포절에 옮기지 않는다.",
+      "notes": [
+        "여러분에게는 권하다의 수신자이며, 한국에는 투자하기의 보충어다. 권하다의 수신자를 명사화절 안으로 옮기지 않는다."
+      ],
+      "families": [],
+      "examples": [
+        {
+          "id": "05-09-1",
+          "corpus": "penn",
+          "split": "train",
+          "sentence_id": "307008.fid.utf8-s00028",
+          "span": [
+            1,
+            9
+          ],
+          "text": "나는 여러분에게 한국에 투자하기를 자신 있게 권하고 싶다 .",
+          "tree": "(TOP (S (NP-SBJ (PRON 나는)) (ADJP (NP-COMP (PRON 여러분에게)) (S-OBJ (VP (NP-COMP (PROPN 한국에)) (NOUN 투자하기를))) (ADVP (NP-COMP (NOUN 자신)) (ADJ 있게)) (VP (VERB 권하고)) (AUX 싶다)) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "나는",
+              "upos": "PRON",
+              "analysis": "나/NPN+은/PAU"
+            },
+            {
+              "form": "여러분에게",
+              "upos": "PRON",
+              "analysis": "여러분/NPN+에게/PAD"
+            },
+            {
+              "form": "한국에",
+              "upos": "PROPN",
+              "analysis": "한국/NPR+에/PAD"
+            },
+            {
+              "form": "투자하기를",
+              "upos": "NOUN",
+              "analysis": "투자/NNC+하/XSV+기/ENM+을/PCA"
+            },
+            {
+              "form": "자신",
+              "upos": "NOUN",
+              "analysis": "자신/NNC"
+            },
+            {
+              "form": "있게",
+              "upos": "ADJ",
+              "analysis": "있/VJ+게/ECS"
+            },
+            {
+              "form": "권하고",
+              "upos": "VERB",
+              "analysis": "권하/VV+고/ECS"
+            },
+            {
+              "form": "싶다",
+              "upos": "AUX",
+              "analysis": "싶/VX+다/EFN"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./SFN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05-10",
+      "section_id": "05",
+      "section_title": "명사화절과 선택된 절",
+      "title": "절 논항과 명사구 논항의 결합",
+      "patterns": [
+        "절 주어 + 명사구 보충어 + 술어",
+        "주어 + 명사구 보충어 + 절 목적어·보문 + 술어",
+        "주어 + 보문 + 명사구 목적어 + 명사구 보충어 + 술어"
+      ],
+      "criteria": "명사구 논항과 절 논항의 각각의 지배 술어·기능·범위를 확인한다. 동일 격의 성분도 다른 술어에 속할 수 있다.",
+      "notes": [],
+      "families": [
+        "Tnx2s3A",
+        "Tnx2s3V",
+        "Ts0nx2V",
+        "Tnx0nx1s2V",
+        "Tnx0nx2s3A",
+        "Tnx0nx2s3V",
+        "Tnx0s1nx2V",
+        "Tnx0nx1nx2s3V",
+        "Tnx0nx2nx3s4V"
+      ],
+      "examples": [
+        {
+          "id": "05-10-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGEO0320.xml-s00220",
+          "span": [
+            2,
+            5
+          ],
+          "text": "식구들에게 서울에 올라가겠다고 말했다",
+          "tree": "(VP (NP-COMP (NOUN 식구들에게)) (S-COMP (VP (NP-COMP (PROPN 서울에)) (VERB 올라가겠다고))) (VERB 말했다))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "식구들에게",
+              "upos": "NOUN",
+              "analysis": "식구/NNG+들/XSN+에게/JKB"
+            },
+            {
+              "form": "서울에",
+              "upos": "PROPN",
+              "analysis": "서울/NNP+에/JKB"
+            },
+            {
+              "form": "올라가겠다고",
+              "upos": "VERB",
+              "analysis": "올라가/VV+겠/EP+다고/EC"
+            },
+            {
+              "form": "말했다",
+              "upos": "VERB",
+              "analysis": "말/NNG+하/XSV+았/EP+다/EF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05-11",
+      "section_id": "05",
+      "section_title": "명사화절과 선택된 절",
+      "title": "복수 절 논항과 반복 구성",
+      "patterns": [
+        "주어 + 보문 + 보문 + 동사",
+        "주어 + 절-고 + 절-고 + 하다",
+        "주어 + 절-다 + 절-다 + 하다"
+      ],
+      "criteria": "반복·병렬·열거된 술어들이 실제로 하나의 선택된 절인지 여러 절 논항인지 확인한다. 서로 다른 사전 하위 의미의 논항을 합쳐 새 문형을 만들지 않는다.",
+      "notes": [
+        "반복되는 왔다·갔다와 이를 받는 하다의 범위를 보인다. 반복된 술어구를 모두 독립적인 문장 논항으로 바꾸지 않는다."
+      ],
+      "families": [
+        "Tnx0s2s3V"
+      ],
+      "examples": [
+        {
+          "id": "05-11-1",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "M2TA_087.TREE-s00023",
+          "span": [
+            9,
+            12
+          ],
+          "text": "창밖에서 왔다 갔다 하는",
+          "tree": "(VP (NP-COMP (NOUN 창밖에서)) (VP (VP (VERB 왔다)) (VP (VERB 갔다))) (VERB 하는))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "창밖에서",
+              "upos": "NOUN",
+              "analysis": "창밖/ncn+에서/jca"
+            },
+            {
+              "form": "왔다",
+              "upos": "VERB",
+              "analysis": "오/pvg+았/ep+다/ecc"
+            },
+            {
+              "form": "갔다",
+              "upos": "VERB",
+              "analysis": "가/pvg+았/ep+다/ecs"
+            },
+            {
+              "form": "하는",
+              "upos": "VERB",
+              "analysis": "하/pvg+는/etm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06-01",
+      "section_id": "06",
+      "section_title": "시간·조건·이유·양보·목적 부가절",
+      "title": "시간 관계",
+      "patterns": [
+        "절-자 + 주절",
+        "절-면서 + 주절"
+      ],
+      "criteria": "시간 부가절의 자체 술어와 논항을 S로 묶어 실제 수식 위치에 둔다. 때 등의 명사 핵이 있는 NP 구성과 구별한다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "06-01-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGEO0320.xml-s00364",
+          "span": [
+            1,
+            5
+          ],
+          "text": "노래가 다 끝나자 녹음기를 끄고",
+          "tree": "(S (S (NP-SBJ (NOUN 노래가)) (VP (ADVP (ADV 다)) (VERB 끝나자))) (VP (NP-OBJ (NOUN 녹음기를)) (VERB 끄고)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "노래가",
+              "upos": "NOUN",
+              "analysis": "노래/NNG+가/JKS"
+            },
+            {
+              "form": "다",
+              "upos": "ADV",
+              "analysis": "다/MAG"
+            },
+            {
+              "form": "끝나자",
+              "upos": "VERB",
+              "analysis": "끝나/VV+자/EC"
+            },
+            {
+              "form": "녹음기를",
+              "upos": "NOUN",
+              "analysis": "녹음기/NNG+를/JKO"
+            },
+            {
+              "form": "끄고",
+              "upos": "VERB",
+              "analysis": "끄/VV+고/EC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06-02",
+      "section_id": "06",
+      "section_title": "시간·조건·이유·양보·목적 부가절",
+      "title": "조건 관계",
+      "patterns": [
+        "절-면 + 주절"
+      ],
+      "criteria": "조건절 S와 주절을 구별한다. 가정의 의미만으로 내포절을 선택된 보문으로 바꾸지 않는다.",
+      "notes": [
+        "비가 오면은 조건 부가절이다. 원본에서 구별한 주절의 성분 범위는 그대로 보인다."
+      ],
+      "families": [
+        "TA",
+        "TV",
+        "Tnx0A",
+        "Tnx0AdvV",
+        "Tnx0nx2A"
+      ],
+      "examples": [
+        {
+          "id": "06-02-1",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "MH2_0094.TREE-s01602",
+          "span": [
+            1,
+            6
+          ],
+          "text": "비가 오면 여름에도 기온이 내려갑니다 .",
+          "tree": "(TOP (S (S (NP-SBJ (NOUN 비가)) (VP (VERB 오면))) (NP-COMP (NOUN 여름에도)) (S (NP-SBJ (NOUN 기온이)) (VP (VERB 내려갑니다))) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "비가",
+              "upos": "NOUN",
+              "analysis": "비/ncn+가/jcs"
+            },
+            {
+              "form": "오면",
+              "upos": "VERB",
+              "analysis": "오/pvg+면/ecs"
+            },
+            {
+              "form": "여름에도",
+              "upos": "NOUN",
+              "analysis": "여름/ncn+에/jca+도/jxc"
+            },
+            {
+              "form": "기온이",
+              "upos": "NOUN",
+              "analysis": "기온/ncn+이/jcs"
+            },
+            {
+              "form": "내려갑니다",
+              "upos": "VERB",
+              "analysis": "내리/pvg+어/ecx+가/px+ㅂ니다/ef"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./sf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06-03",
+      "section_id": "06",
+      "section_title": "시간·조건·이유·양보·목적 부가절",
+      "title": "이유·원인 관계",
+      "patterns": [
+        "절-아서/어서 + 주절",
+        "절-니까 + 주절"
+      ],
+      "criteria": "이유·원인절의 내부 논항과 주절의 논항을 구별한다. -아서/-니까 형태만으로 병렬·보조 구성과 동일시하지 않는다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "06-03-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGAE0200.xml-s02409",
+          "span": [
+            12,
+            15
+          ],
+          "text": "배가 아파서 그걸 먹었는데",
+          "tree": "(S (S (NP-SBJ (NOUN 배가)) (ADJP (ADJ 아파서))) (VP (NP-OBJ (PRON 그걸)) (VERB 먹었는데)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "배가",
+              "upos": "NOUN",
+              "analysis": "배/NNG+가/JKS"
+            },
+            {
+              "form": "아파서",
+              "upos": "ADJ",
+              "analysis": "아프/VA+아서/EC"
+            },
+            {
+              "form": "그걸",
+              "upos": "PRON",
+              "analysis": "그것/NP+ㄹ/JKO"
+            },
+            {
+              "form": "먹었는데",
+              "upos": "VERB",
+              "analysis": "먹/VV+었/EP+는데/EC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06-04",
+      "section_id": "06",
+      "section_title": "시간·조건·이유·양보·목적 부가절",
+      "title": "양보 관계",
+      "patterns": [
+        "절-아도/어도 + 주절",
+        "절-더라도 + 주절"
+      ],
+      "criteria": "양보절의 절 범위를 유지하고 수식 대상에 부가한다. 후행 부정이나 병렬과의 실제 의미 관계를 문맥으로 확인한다.",
+      "notes": [],
+      "families": [
+        "Tnx0A",
+        "Tnx0V"
+      ],
+      "examples": [
+        {
+          "id": "06-04-1",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "M2TA_084.TREE-s00153",
+          "span": [
+            1,
+            5
+          ],
+          "text": "에어컨병은 있어도 부채병은 없다 .",
+          "tree": "(TOP (S (S (NP-SBJ (NOUN 에어컨병은)) (ADJP (ADJ 있어도))) (NP-SBJ (NOUN 부채병은)) (ADJP (ADJ 없다)) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "에어컨병은",
+              "upos": "NOUN",
+              "analysis": "에어컨병/ncn+은/jxt"
+            },
+            {
+              "form": "있어도",
+              "upos": "ADJ",
+              "analysis": "있/paa+어도/ecs"
+            },
+            {
+              "form": "부채병은",
+              "upos": "NOUN",
+              "analysis": "부채병/ncn+은/jxt"
+            },
+            {
+              "form": "없다",
+              "upos": "ADJ",
+              "analysis": "없/paa+다/ef"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./sf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06-05",
+      "section_id": "06",
+      "section_title": "시간·조건·이유·양보·목적 부가절",
+      "title": "목적 관계",
+      "patterns": [
+        "절-러 + 이동 동사",
+        "명사화절-기 + 위해 + 주절"
+      ],
+      "criteria": "후행 술어를 수식하는 -기 위해 전체는 ADVP로 표시한다. 내부의 위해는 VERB로, 명사화된 목적어절은 S-OBJ로 유지한다. -러 절과 독립 어휘 용법을 구별한다.",
+      "notes": [],
+      "families": [
+        "Tnx0V",
+        "Tnx0nx1V",
+        "Tnx0nx2V",
+        "Tnx0nx1nx2V",
+        "Tnx0nx2nx3V",
+        "Tnx0nx1nx2nx3V"
+      ],
+      "examples": [
+        {
+          "id": "06-05-1",
+          "corpus": "penn",
+          "split": "train",
+          "sentence_id": "307003.fid.utf8-s00049",
+          "span": [
+            3,
+            7
+          ],
+          "text": "미국 경제의 과열을 막기 위해",
+          "tree": "(ADVP (S (VP (S-OBJ (VP (NP-OBJ (NP (PROPN 미국) (NOUN 경제의)) (NP (NOUN 과열을))) (NOUN 막기))) (VERB 위해))))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "미국",
+              "upos": "PROPN",
+              "analysis": "미국/NPR"
+            },
+            {
+              "form": "경제의",
+              "upos": "NOUN",
+              "analysis": "경제/NNC+의/PAN"
+            },
+            {
+              "form": "과열을",
+              "upos": "NOUN",
+              "analysis": "과열/NNC+을/PCA"
+            },
+            {
+              "form": "막기",
+              "upos": "NOUN",
+              "analysis": "막/VV+기/ENM"
+            },
+            {
+              "form": "위해",
+              "upos": "VERB",
+              "analysis": "위하/VV+어/ECS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07-01",
+      "section_id": "07",
+      "section_title": "동사구의 확장과 복합 술어",
+      "title": "보조동사",
+      "patterns": [
+        "동사-아/어 + 보조동사",
+        "동사-고 + 보조동사",
+        "형용사구 + 보조동사"
+      ],
+      "criteria": "보조동사가 취하는 내포 VP·ADJP와 바깥 VP를 유지한다. 보조 핵 자체만 감싼 POS 중복층과 실제 보문 관계를 구별한다.",
+      "notes": [
+        "VP를 받아 VP를 이루는 보조동사는 $\\beta$\\texttt{vvvx}로 분리할 수 있다. ADJP를 받아 VP를 이루는 경우는 루트와 foot의 범주가 달라 선택된 ADJP를 가진 초기트리로 유지한다."
+      ],
+      "families": [
+        "Tvavx",
+        "Tvvvx"
+      ],
+      "examples": [
+        {
+          "id": "07-01-1",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "MH2_0091.TREE-s00333",
+          "span": [
+            8,
+            10
+          ],
+          "text": "다시 읽어 보았소",
+          "tree": "(VP (VP (ADVP (ADV 다시)) (VERB 읽어)) (AUX 보았소))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "다시",
+              "upos": "ADV",
+              "analysis": "다시/mag"
+            },
+            {
+              "form": "읽어",
+              "upos": "VERB",
+              "analysis": "읽/pvg+어/ecx"
+            },
+            {
+              "form": "보았소",
+              "upos": "AUX",
+              "analysis": "보/px+았/ep+소/ef"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07-02",
+      "section_id": "07",
+      "section_title": "동사구의 확장과 복합 술어",
+      "title": "보조형용사와 내포 술어 범주",
+      "patterns": [
+        "동사구 + 보조형용사",
+        "형용사구 + 보조형용사",
+        "동사-고 + 있다(Aaux)"
+      ],
+      "criteria": "보조형용사는 ADJP를 이루되 취하는 VP·ADJP 범주를 보존한다. 표시용 AUX 하나로 보조용언의 구범주를 결정하지 않는다.",
+      "notes": [
+        "ADJP를 받아 ADJP를 이루는 보조형용사는 $\\beta$\\texttt{vaax}로 분리할 수 있다. VP를 받아 ADJP를 이루는 경우는 선택된 VP를 가진 초기트리로 유지한다."
+      ],
+      "families": [
+        "Tvaax",
+        "Tvvax"
+      ],
+      "examples": [
+        {
+          "id": "07-02-1",
+          "corpus": "kaist",
+          "split": "test",
+          "sentence_id": "MH2_0010.TREE-s00252",
+          "span": [
+            1,
+            4
+          ],
+          "text": "유빙군을 직접 보고 싶어",
+          "tree": "(ADJP (VP (NP-OBJ (NOUN 유빙군을)) (VP (ADVP (ADV 직접)) (VERB 보고))) (AUX 싶어))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "유빙군을",
+              "upos": "NOUN",
+              "analysis": "유빙군/ncn+을/jco"
+            },
+            {
+              "form": "직접",
+              "upos": "ADV",
+              "analysis": "직접/mag"
+            },
+            {
+              "form": "보고",
+              "upos": "VERB",
+              "analysis": "보/pvg+고/ecx"
+            },
+            {
+              "form": "싶어",
+              "upos": "AUX",
+              "analysis": "싶/px+어/ecs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07-03",
+      "section_id": "07",
+      "section_title": "동사구의 확장과 복합 술어",
+      "title": "복수 보조 술어",
+      "patterns": [
+        "본동사 + 보조 술어 + 보조 술어"
+      ],
+      "criteria": "연속 보조용언은 각 보조 술어의 선택·수식 범위대로 중첩한다. 서로 다른 보조 핵이 있는 투사를 동일 범주 단항 중복으로 제거하지 않는다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "07-03-1",
+          "corpus": "sejong",
+          "split": "dev",
+          "sentence_id": "BGHO0431.xml-s01955",
+          "span": [
+            4,
+            6
+          ],
+          "text": "해 보고 있는",
+          "tree": "(VP (VP (VERB 해) (AUX 보고)) (AUX 있는))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "해",
+              "upos": "VERB",
+              "analysis": "하/VV+아/EC"
+            },
+            {
+              "form": "보고",
+              "upos": "AUX",
+              "analysis": "보/VX+고/EC"
+            },
+            {
+              "form": "있는",
+              "upos": "AUX",
+              "analysis": "있/VX+는/ETM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07-04",
+      "section_id": "07",
+      "section_title": "동사구의 확장과 복합 술어",
+      "title": "명사적·복합 보조 술어",
+      "patterns": [
+        "관형형 동사 + 수 + 있다",
+        "관형절 + 것 + 같다",
+        "관형형 용언 + 듯 싶다·성 싶다·성싶다"
+      ],
+      "criteria": "수 있다/없다·것 같다 등의 원본 구성과 실제 명사 핵 유무를 확인한다. 관형절과 명사 핵을 가진 계사문을 명사적 보조 구성과 일괄 통합하지 않는다.",
+      "notes": [
+        "수 있다가 이루는 명사적 보조 구성을 보인다. 실제 명사 핵을 가진 다른 것·수 명사구에 이 분석을 일괄 적용하지 않는다."
+      ],
+      "families": [
+        "Tvaax",
+        "Tvvax"
+      ],
+      "examples": [
+        {
+          "id": "07-04-1",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "MH2_0043.TREE-s00314",
+          "span": [
+            18,
+            20
+          ],
+          "text": "할 수 있다",
+          "tree": "(VP (VP (VERB 할)) (VP (NOUN 수) (AUX 있다)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "할",
+              "upos": "VERB",
+              "analysis": "하/pvg+ㄹ/etm"
+            },
+            {
+              "form": "수",
+              "upos": "NOUN",
+              "analysis": "수/nbn"
+            },
+            {
+              "form": "있다",
+              "upos": "AUX",
+              "analysis": "있/paa+다/ef"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07-05",
+      "section_id": "07",
+      "section_title": "동사구의 확장과 복합 술어",
+      "title": "경동사 구문",
+      "patterns": [
+        "주어 + 기저 명사-을/를 + 하다",
+        "주어 + 목적어 + 필요-로 + 하다"
+      ],
+      "criteria": "경동사의 사전 문형과 기저 술어명사를 확인하고 NP-OBJ·NP-COMP 등 일반 문법 기능으로 표시한다. 실제 명사구와 바깥 VP를 보존한다. 일반 명사+하다 또는 Npr 표기만으로 경동사로 확정하지 않는다.",
+      "notes": [],
+      "families": [
+        "Tnx0nx1LlV",
+        "Tnx0nx1Ls2lV",
+        "Tnx0nx1Lnx2lV",
+        "Tnx0nx1nx2LlV",
+        "Tnx0nx1Lnx2s3lV",
+        "Tnx0nx1Lnx2nx3lV",
+        "Tnx0nx1nx2Lnx3lV"
+      ],
+      "examples": [
+        {
+          "id": "07-05-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGHO0411.xml-s00659",
+          "span": [
+            11,
+            12
+          ],
+          "text": "박수 칠",
+          "tree": "(VP (NP-OBJ (NOUN 박수)) (VERB 칠))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "박수",
+              "upos": "NOUN",
+              "analysis": "박수/NNG"
+            },
+            {
+              "form": "칠",
+              "upos": "VERB",
+              "analysis": "치/VV+ㄹ/ETM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07-06",
+      "section_id": "07",
+      "section_title": "동사구의 확장과 복합 술어",
+      "title": "주격형 술어명사와 경동사",
+      "patterns": [
+        "주어 + 술어명사-이/가 + 경동사",
+        "명사구 보충어 + 술어명사-이/가 + 경동사"
+      ],
+      "criteria": "주격형 술어명사가 경동사와 이루는 관계를 사전 문형으로 확인한다. 명사구의 주어·보충어 기능은 NP-SBJ·NP-COMP로 표시한다. 경동사 기저 명사라는 정보는 사전과 문맥 근거에 보존한다.",
+      "notes": [],
+      "families": [
+        "Tnx2LlV",
+        "Tnx2Ls3lV",
+        "Tnx0nx2LlV",
+        "Tnx2nx3LlV",
+        "Tnx0nx2Ls3lV",
+        "Tnx1nx2Ls3lV",
+        "Tnx2nx3Ls4lV",
+        "Ts0nx2nx3LlV",
+        "Tnx0nx1nx2LlV",
+        "Tnx0nx2nx3LlV",
+        "Tnx2nx3nx4LlV",
+        "Tnx0nx2nx3Ls4lV",
+        "Tnx2nx3nx4Ls5lV",
+        "Tnx0nx2nx3nx4LlV",
+        "Tnx0nx2(sN)nx3LlV"
+      ],
+      "examples": [
+        {
+          "id": "07-06-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGEO0320.xml-s01794",
+          "span": [
+            5,
+            8
+          ],
+          "text": "그의 말로 결정이 되었다",
+          "tree": "(VP (NP-COMP (NP (PRON 그의)) (NOUN 말로)) (NP-COMP (NOUN 결정이)) (VERB 되었다))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "그의",
+              "upos": "PRON",
+              "analysis": "그/NP+의/JKG"
+            },
+            {
+              "form": "말로",
+              "upos": "NOUN",
+              "analysis": "말/NNG+로/JKB"
+            },
+            {
+              "form": "결정이",
+              "upos": "NOUN",
+              "analysis": "결정/NNG+이/JKC"
+            },
+            {
+              "form": "되었다",
+              "upos": "VERB",
+              "analysis": "되/VV+었/EP+다/EF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07-07",
+      "section_id": "07",
+      "section_title": "동사구의 확장과 복합 술어",
+      "title": "술어명사의 명사구·절 논항",
+      "patterns": [
+        "주어 + 명사구 보충어 + 술어명사 + 경동사",
+        "주어 + 보문 + 술어명사 + 경동사",
+        "주어 + 명사구 보충어 + 보문 + 술어명사 + 경동사"
+      ],
+      "criteria": "술어명사가 선택하는 명사구·절 논항을 경동사 구문 안에서 보존한다. 결정이라는 명사만 있을 때 없는 -고/-기로 보문을 생성하지 않는다.",
+      "notes": [
+        "대여해 달라고는 요청의 내용절이다. 요청을과 경동사 하는의 관계 및 그 안쪽의 보조용언 달라고를 구별한다."
+      ],
+      "families": [
+        "Tnx2Ls3lV",
+        "Tnx2nx3LlV",
+        "Tnx0nx1Ls2lV",
+        "Tnx0nx2Ls3lV",
+        "Tnx1nx2Ls3lV",
+        "Tnx2nx3Ls4lV",
+        "Ts0nx2nx3LlV",
+        "Tnx0nx1Lnx2lV",
+        "Tnx0nx1nx2LlV",
+        "Tnx0nx2nx3LlV",
+        "Tnx2nx3nx4LlV",
+        "Tnx0nx1Lnx2s3lV",
+        "Tnx0nx2nx3Ls4lV",
+        "Tnx2nx3nx4Ls5lV",
+        "Tnx0nx1Lnx2nx3lV",
+        "Tnx0nx1nx2Lnx3lV",
+        "Tnx0nx2nx3nx4LlV",
+        "Tnx0nx2(sN)nx3LlV"
+      ],
+      "examples": [
+        {
+          "id": "07-07-1",
+          "corpus": "penn",
+          "split": "dev",
+          "sentence_id": "309009.fid.utf8-s00050",
+          "span": [
+            16,
+            21
+          ],
+          "text": "여분의 쌀을 대여해 달라고 요청을 하는",
+          "tree": "(VP (S-COMP (VP (VP (NP-OBJ (NP (NOUN 여분의)) (NP (NOUN 쌀을))) (VERB 대여해)) (AUX 달라고))) (VP (NP-OBJ (NOUN 요청을)) (VERB 하는)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "여분의",
+              "upos": "NOUN",
+              "analysis": "여분/NNC+의/PAN"
+            },
+            {
+              "form": "쌀을",
+              "upos": "NOUN",
+              "analysis": "쌀/NNC+을/PCA"
+            },
+            {
+              "form": "대여해",
+              "upos": "VERB",
+              "analysis": "대여/NNC+하/XSV+어/ECS"
+            },
+            {
+              "form": "달라고",
+              "upos": "AUX",
+              "analysis": "달/VX+라/EFN+고/PAD"
+            },
+            {
+              "form": "요청을",
+              "upos": "NOUN",
+              "analysis": "요청/NNC+을/PCA"
+            },
+            {
+              "form": "하는",
+              "upos": "VERB",
+              "analysis": "하/VV+는/EAN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07-08",
+      "section_id": "07",
+      "section_title": "동사구의 확장과 복합 술어",
+      "title": "복합동사",
+      "patterns": [
+        "동사 어간 + 연결 요소 + 동사 어간"
+      ],
+      "criteria": "복합동사 결합은 VP로 표시하고, 원본 CV와 복합동사 여부는 사전·변경 기록에 보존한다. 동일 범위에 중복되는 VP 단항만 합치며, 논항을 포함하는 바깥 VP와 복합 술어를 묶는 내부 VP는 구별한다. 보조용언과의 어휘적 차이를 유지하고 원래 형태소와 단어 내부의 원자적 어간을 임의로 분할하지 않는다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "07-08-1",
+          "corpus": "penn",
+          "split": "train",
+          "sentence_id": "309002.fid.utf8-s00019",
+          "span": [
+            10,
+            11
+          ],
+          "text": "울려 퍼진",
+          "tree": "(VP (VERB 울려) (VERB 퍼진))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "울려",
+              "upos": "VERB",
+              "analysis": "울리/VV+어/ECS"
+            },
+            {
+              "form": "퍼진",
+              "upos": "VERB",
+              "analysis": "퍼지/VV+은/EAN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07-09",
+      "section_id": "07",
+      "section_title": "동사구의 확장과 복합 술어",
+      "title": "파생동사와 파생형용사",
+      "patterns": [
+        "명사 + 동사화 접미사",
+        "어근 + 형용사화 접미사"
+      ],
+      "criteria": "파생 정보는 원래 형태소·XPOS에 보존하고 어절 표시에서는 단일 POS preterminal을 둔다. 파생 품사를 보여주려고 POS 위에 다른 POS를 쌓지 않는다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "07-09-1",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "MH2_0094.TREE-s00171",
+          "span": [
+            1,
+            4
+          ],
+          "text": "이른바 12.12 증시부양대책을 발표했다",
+          "tree": "(VP (NP-OBJ (ADVP (ADV 이른바)) (NP (NP (NUM 12.12)) (NOUN 증시부양대책을))) (VERB 발표했다))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "이른바",
+              "upos": "ADV",
+              "analysis": "이른바/mag"
+            },
+            {
+              "form": "12.12",
+              "upos": "NUM",
+              "analysis": "12.12/nnc"
+            },
+            {
+              "form": "증시부양대책을",
+              "upos": "NOUN",
+              "analysis": "증시부양대책/ncn+을/jco"
+            },
+            {
+              "form": "발표했다",
+              "upos": "VERB",
+              "analysis": "발표/ncpa+하/xsv+었/ep+다/ef"
+            }
+          ]
+        },
+        {
+          "id": "07-09-2",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "M2TA_086.TREE-s00048",
+          "span": [
+            1,
+            2
+          ],
+          "text": "참 이상한",
+          "tree": "(ADJP (ADVP (ADV 참)) (ADJ 이상한))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "참",
+              "upos": "ADV",
+              "analysis": "참/mag"
+            },
+            {
+              "form": "이상한",
+              "upos": "ADJ",
+              "analysis": "이상/ncps+하/xsm+ㄴ/etm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07-10",
+      "section_id": "07",
+      "section_title": "동사구의 확장과 복합 술어",
+      "title": "결과 상태와 이차 술어",
+      "patterns": [
+        "주어 + 목적어 + 결과 상태 술어-게 + 동사",
+        "주어 + 방식 수식어-게 + 동사"
+      ],
+      "criteria": "결과 상태·정도·방식의 선택 여부와 지배 술어를 사전으로 확인한다. 표면의 -게만으로 모든 성분을 결과 보충어로 처리하지 않는다.",
+      "notes": [
+        "분하게는 생각하다와 결합하는 평가적 이차 술어다. 목적어 내부의 잃은을 생각하다의 직접 술어와 섞지 않는다."
+      ],
+      "families": [],
+      "examples": [
+        {
+          "id": "07-10-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGGO0358.xml-s01513",
+          "span": [
+            1,
+            5
+          ],
+          "text": "나라 잃은 것을 분하게 생각한",
+          "tree": "(VP (NP-OBJ (S (VP (NP-OBJ (NOUN 나라)) (VERB 잃은))) (NOUN 것을)) (ADJP (ADJ 분하게)) (VERB 생각한))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "나라",
+              "upos": "NOUN",
+              "analysis": "나라/NNG"
+            },
+            {
+              "form": "잃은",
+              "upos": "VERB",
+              "analysis": "잃/VV+은/ETM"
+            },
+            {
+              "form": "것을",
+              "upos": "NOUN",
+              "analysis": "것/NNB+을/JKO"
+            },
+            {
+              "form": "분하게",
+              "upos": "ADJ",
+              "analysis": "분/NNG+하/XSA+게/EC"
+            },
+            {
+              "form": "생각한",
+              "upos": "VERB",
+              "analysis": "생각/NNG+하/XSV+ㄴ/ETM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08-01",
+      "section_id": "08",
+      "section_title": "피동·사동·상승",
+      "title": "피동과 논항 교체",
+      "patterns": [
+        "행위주-이/가 + 대상-을/를 + 능동사",
+        "대상-이/가 + 행위주-에게 + 피동사"
+      ],
+      "criteria": "능동·피동 각각의 사전 문형과 격 실현을 확인한다. 의미역을 고정된 주어·목적어와 일대일로 대응시키지 않는다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "08-01-1",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "MH2_0145.TREE-s00064",
+          "span": [
+            20,
+            23
+          ],
+          "text": "2500 명이 포로로 잡혔다",
+          "tree": "(S (NP-SBJ (NP (NUM 2500)) (NOUN 명이)) (VP (NP-COMP (NOUN 포로로)) (VERB 잡혔다)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "2500",
+              "upos": "NUM",
+              "analysis": "2500/nnc"
+            },
+            {
+              "form": "명이",
+              "upos": "NOUN",
+              "analysis": "명/nbu+이/jcs"
+            },
+            {
+              "form": "포로로",
+              "upos": "NOUN",
+              "analysis": "포로/ncn+로/jca"
+            },
+            {
+              "form": "잡혔다",
+              "upos": "VERB",
+              "analysis": "잡히/pvg+었/ep+다/ef"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08-02",
+      "section_id": "08",
+      "section_title": "피동·사동·상승",
+      "title": "피사동주가 내포절 주어인 사동",
+      "patterns": [
+        "사동주 + 피사동주-이/가 + 내포 술어-게 + 하다"
+      ],
+      "criteria": "피사동주가 내포절 주어로 실현되면 그 절 안의 NP-SBJ를 유지한다. 같은 명사구를 주절 목적어로 다시 출력하지 않는다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "08-02-1",
+          "corpus": "penn",
+          "split": "train",
+          "sentence_id": "310005.fid.utf8-s00029",
+          "span": [
+            25,
+            29
+          ],
+          "text": "외국인과 부유층만 돈을 벌게 하는",
+          "tree": "(VP (S-COMP (NP-SBJ (NP (NOUN 외국인과)) (NP (NOUN 부유층만))) (VP (NP-OBJ (NOUN 돈을)) (VERB 벌게))) (VERB 하는))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "외국인과",
+              "upos": "NOUN",
+              "analysis": "외국인/NNC+과/PCJ"
+            },
+            {
+              "form": "부유층만",
+              "upos": "NOUN",
+              "analysis": "부유층/NNC+만/PAU"
+            },
+            {
+              "form": "돈을",
+              "upos": "NOUN",
+              "analysis": "돈/NNC+을/PCA"
+            },
+            {
+              "form": "벌게",
+              "upos": "VERB",
+              "analysis": "벌/VV+게/ECS"
+            },
+            {
+              "form": "하는",
+              "upos": "VERB",
+              "analysis": "하/VV+는/EAN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08-03",
+      "section_id": "08",
+      "section_title": "피동·사동·상승",
+      "title": "피사동주가 주절 목적어·보충어인 사동",
+      "patterns": [
+        "사동주 + 피사동주-을/를 + 내포 술어-게 + 하다",
+        "사동주 + 피사동주-에게 + 내포 술어-게 + 하다"
+      ],
+      "criteria": "피사동주가 상위 목적어·보충어이면 그 기능과 위치를 유지한다. 내포절의 빈 주어를 추가하지 않는다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "08-03-1",
+          "corpus": "penn",
+          "split": "train",
+          "sentence_id": "309004.fid.utf8-s00047",
+          "span": [
+            28,
+            32
+          ],
+          "text": "IMF의 비상 금융지원을 불가능하게 만들",
+          "tree": "(VP (NP-OBJ (NP (PROPN IMF의)) (NP (NOUN 비상) (NOUN 금융지원을))) (S-COMP (ADJP (ADJ 불가능하게))) (VERB 만들))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "IMF의",
+              "upos": "PROPN",
+              "analysis": "IMF/NFW+의/PAN"
+            },
+            {
+              "form": "비상",
+              "upos": "NOUN",
+              "analysis": "비상/NNC"
+            },
+            {
+              "form": "금융지원을",
+              "upos": "NOUN",
+              "analysis": "금융/NNC+지원/NNC+을/PCA"
+            },
+            {
+              "form": "불가능하게",
+              "upos": "ADJ",
+              "analysis": "불가능/NNC+하/XSJ+게/ECS"
+            },
+            {
+              "form": "만들",
+              "upos": "VERB",
+              "analysis": "만들/VV+을/EAN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08-04",
+      "section_id": "08",
+      "section_title": "피동·사동·상승",
+      "title": "만하다 구문의 목적어·보충어 상승",
+      "patterns": [
+        "표면 주어 + 내포 주어 + 동사-을 만하다",
+        "주어 + 목적어 + 동사-을 만하다"
+      ],
+      "criteria": "표면 주어와 내포 술어의 목적어·보충어 사이의 관계를 원본과 문맥으로 확인한다. 모든 만하다를 상승으로 판정하지 않는다.",
+      "notes": [
+        "광고와 영화제작사의 참여가는 주목하다의 대상으로 해석된다. 만하다 앞의 내포 술어에는 빈 목적어를 추가하지 않는다."
+      ],
+      "families": [
+        "Tvvax"
+      ],
+      "examples": [
+        {
+          "id": "08-04-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGBZ0073.xml-s01249",
+          "span": [
+            31,
+            38
+          ],
+          "text": "어린이 채널의 경우는 광고와 영화제작사의 참여가 주목할 만하다",
+          "tree": "(S (NP-ADV (NP (NP (NOUN 어린이)) (NOUN 채널의)) (NOUN 경우는)) (NP-SBJ (NP (NP (NOUN 광고와)) (NOUN 영화제작사의)) (NOUN 참여가)) (ADJP (VP (VERB 주목할)) (ADJ 만하다)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "어린이",
+              "upos": "NOUN",
+              "analysis": "어린이/NNG"
+            },
+            {
+              "form": "채널의",
+              "upos": "NOUN",
+              "analysis": "채널/NNG+의/JKG"
+            },
+            {
+              "form": "경우는",
+              "upos": "NOUN",
+              "analysis": "경우/NNG+는/JX"
+            },
+            {
+              "form": "광고와",
+              "upos": "NOUN",
+              "analysis": "광고/NNG+와/JC"
+            },
+            {
+              "form": "영화제작사의",
+              "upos": "NOUN",
+              "analysis": "영화/NNG+제작사/NNG+의/JKG"
+            },
+            {
+              "form": "참여가",
+              "upos": "NOUN",
+              "analysis": "참여/NNG+가/JKS"
+            },
+            {
+              "form": "주목할",
+              "upos": "VERB",
+              "analysis": "주목/NNG+하/XSV+ㄹ/ETM"
+            },
+            {
+              "form": "만하다",
+              "upos": "ADJ",
+              "analysis": "만/NNB+하/XSA+다/EF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08-05",
+      "section_id": "08",
+      "section_title": "피동·사동·상승",
+      "title": "되다 구문의 목적어·보충어 상승",
+      "patterns": [
+        "표면 주어 + 동사-게 + 되다",
+        "표면 주어 + 부정 표현 + 동사-게 + 되다"
+      ],
+      "criteria": "되다의 변화·피동·보조·상승 용법을 사전과 원본으로 구별한다. 내포 술어의 논항을 거리만으로 상위로 올리지 않는다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "08-05-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGHO0437.xml-s02244",
+          "span": [
+            8,
+            12
+          ],
+          "text": "나 혼자 달랑 남게 되었다",
+          "tree": "(S (NP-SBJ (NP (PRON 나)) (NOUN 혼자)) (VP (ADVP (ADV 달랑)) (VP (VERB 남게)) (VERB 되었다)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "나",
+              "upos": "PRON",
+              "analysis": "나/NP"
+            },
+            {
+              "form": "혼자",
+              "upos": "NOUN",
+              "analysis": "혼자/NNG"
+            },
+            {
+              "form": "달랑",
+              "upos": "ADV",
+              "analysis": "달랑/MAG"
+            },
+            {
+              "form": "남게",
+              "upos": "VERB",
+              "analysis": "남/VV+게/EC"
+            },
+            {
+              "form": "되었다",
+              "upos": "VERB",
+              "analysis": "되/VV+었/EP+다/EF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-01",
+      "section_id": "09",
+      "section_title": "부사적 수식과 부가",
+      "title": "절 수식과 동사구 수식",
+      "patterns": [
+        "문장 부사 + 절",
+        "주어 + 방식 부사 + 동사구"
+      ],
+      "criteria": "부사의 수식 범위에 따라 S 또는 VP에 부가한다. 주어 생략이나 문두 위치만으로 절 수식이라고 확정하지 않는다.",
+      "notes": [
+        "{ 관련 보조트리: $\\beta$\\texttt{Advs}, $\\beta$\\texttt{Advvv}}.",
+        "분명히는 표시된 S에, 상당히는 안쪽 VP에 붙어 있어 두 수식 범위를 함께 보여준다."
+      ],
+      "families": [
+        "TAdvA",
+        "Tnx0V",
+        "Tnx0s2V",
+        "Ts0AdvV",
+        "Tnx0AdvV",
+        "Tnx0nx1V",
+        "Tnx0nx2V",
+        "Tnx0nx1LlV",
+        "Tnx0nx2LlV",
+        "Tnx0nx2s3V",
+        "Tnx0nx1AdvV",
+        "Tnx0nx1nx2V",
+        "Tnx0nx2AdvV",
+        "Tnx0nx2nx3V",
+        "Tnx0s(nx2A)",
+        "Tnx0s(nx2V)",
+        "Tnx0nx1Lnx2lV",
+        "Tnx0nx1nx2LlV",
+        "Tnx0nx2nx3LlV",
+        "Tnx0nx1nx2AdvV",
+        "Tnx0nx1nx2nx3V",
+        "Tnx0nx2nx3AdvV",
+        "Tnx0s(nx2AdvV)",
+        "Tnx0s(nx2nx3A)",
+        "Tnx0s(nx2nx3V)",
+        "Tnx0nx1nx2Lnx3lV",
+        "Tnx0nx2nx3nx4LlV"
+      ],
+      "examples": [
+        {
+          "id": "09-01-1",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "MH2_0042.TREE-s00327",
+          "span": [
+            8,
+            11
+          ],
+          "text": "분명히 값이 상당히 뛴",
+          "tree": "(S (ADVP (ADV 분명히)) (NP-SBJ (NOUN 값이)) (VP (ADVP (ADV 상당히)) (VERB 뛴)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "분명히",
+              "upos": "ADV",
+              "analysis": "분명/ncps+히/xsa"
+            },
+            {
+              "form": "값이",
+              "upos": "NOUN",
+              "analysis": "값/ncn+이/jcs"
+            },
+            {
+              "form": "상당히",
+              "upos": "ADV",
+              "analysis": "상당히/mag"
+            },
+            {
+              "form": "뛴",
+              "upos": "VERB",
+              "analysis": "뛰/pvg+ㄴ/etm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-02",
+      "section_id": "09",
+      "section_title": "부사적 수식과 부가",
+      "title": "형용사구·부사구 수식",
+      "patterns": [
+        "정도 부사 + 형용사구",
+        "정도 부사 + 부사구"
+      ],
+      "criteria": "형용사·부사를 수식하는 부사구는 그 범위의 ADJP·ADVP 안에 둔다. 독립 주어 없는 단순 형용사 수식은 ADJP로 유지한다.",
+      "notes": [
+        "{ 관련 보조트리: $\\beta$\\texttt{Advva}}."
+      ],
+      "families": [
+        "TAdvA",
+        "Tnx0A",
+        "Tnx0nx2A",
+        "Tnx0nx2nx3A",
+        "Tnx0s(nx2A)",
+        "Tnx0s(nx2nx3A)"
+      ],
+      "examples": [
+        {
+          "id": "09-02-1",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "MH2_0285.TREE-s00253",
+          "span": [
+            8,
+            9
+          ],
+          "text": "아주 큰",
+          "tree": "(ADJP (ADVP (ADV 아주)) (ADJ 큰))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "아주",
+              "upos": "ADV",
+              "analysis": "아주/mag"
+            },
+            {
+              "form": "큰",
+              "upos": "ADJ",
+              "analysis": "크/paa+ㄴ/etm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-03",
+      "section_id": "09",
+      "section_title": "부사적 수식과 부가",
+      "title": "상호 표현과 부사 수식 범위",
+      "patterns": [
+        "복수 주어 + 서로 + 동사구·형용사구",
+        "주어 + 상대방-와/과 + 서로 + 술어",
+        "주어 + 선택된 보충어·목적어 + (서로) + 술어"
+      ],
+      "criteria": "상호 표현과 동반자 보충어의 범위를 구별한다. 서로의 유무만으로 명사구를 주어·목적어·보충어로 바꾸지 않는다.",
+      "notes": [],
+      "families": [
+        "Tnx0A",
+        "Tnx0V",
+        "Tnx0s2V",
+        "Tnx0AdvV",
+        "Tnx0nx1V",
+        "Tnx0nx2A",
+        "Tnx0nx2V",
+        "Tnx0nx1LlV",
+        "Tnx0nx2LlV",
+        "Tnx0nx2s3V",
+        "Tnx0nx1nx2V",
+        "Tnx0nx2AdvV",
+        "Tnx0nx2nx3A",
+        "Tnx0nx2nx3V",
+        "Tnx0s(nx2A)",
+        "Tnx0s(nx2V)",
+        "Tnx0nx1Lnx2lV",
+        "Tnx0nx1nx2LlV",
+        "Tnx0nx2nx3LlV",
+        "Tnx0nx1nx2nx3V",
+        "Tnx0s(nx2nx3A)",
+        "Tnx0s(nx2nx3V)",
+        "Tnx0nx1nx2Lnx3lV",
+        "Tnx0nx2nx3nx4LlV"
+      ],
+      "examples": [
+        {
+          "id": "09-03-1",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "MH2_0148.TREE-s00470",
+          "span": [
+            4,
+            5
+          ],
+          "text": "서로 사랑해야",
+          "tree": "(VP (ADVP (ADV 서로)) (VERB 사랑해야))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "서로",
+              "upos": "ADV",
+              "analysis": "서로/mag"
+            },
+            {
+              "form": "사랑해야",
+              "upos": "VERB",
+              "analysis": "사랑/ncpa+하/xsv+어야/ecx"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-04",
+      "section_id": "09",
+      "section_title": "부사적 수식과 부가",
+      "title": "파생된 부사적 표현",
+      "patterns": [
+        "형용사-게 + 동사구",
+        "명사-적으로 + 동사구"
+      ],
+      "criteria": "파생부사의 실제 수식 범위와 내부 술어·명사구를 보존한다. -게/-적으로라는 철자만으로 모든 용법을 ADVP로 통일하지 않는다.",
+      "notes": [
+        "부사적 기능의 구범주와 형태소 기반 품사는 구별된다. 민감하게의 표시용 ADJ를 바꾸기 위해 별도 POS 층을 추가하지 않는다."
+      ],
+      "families": [],
+      "examples": [
+        {
+          "id": "09-04-1",
+          "corpus": "penn",
+          "split": "train",
+          "sentence_id": "307005.fid.utf8-s00048",
+          "span": [
+            24,
+            25
+          ],
+          "text": "매우 민감하게",
+          "tree": "(ADVP (ADVP (ADV 매우)) (ADVP (ADJ 민감하게)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "매우",
+              "upos": "ADV",
+              "analysis": "매우/ADV"
+            },
+            {
+              "form": "민감하게",
+              "upos": "ADJ",
+              "analysis": "민감하/VJ+게/ECS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-05",
+      "section_id": "09",
+      "section_title": "부사적 수식과 부가",
+      "title": "명사구 보충어를 취하는 부사",
+      "patterns": [
+        "명사구-와/과 + 달리",
+        "명사구 + 없이"
+      ],
+      "criteria": "달리·없이 등이 취하는 선택된 명사구·절과 자유 부가어를 구별한다. 각 보충어를 그 부사 술어의 투사 안에 둔다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "09-05-1",
+          "corpus": "penn",
+          "split": "train",
+          "sentence_id": "302003.fid.utf8-s00049",
+          "span": [
+            6,
+            9
+          ],
+          "text": "가족 6 명과 함께",
+          "tree": "(ADVP (NP-COMP (NOUN 가족) (NUM 6) (NOUN 명과)) (ADV 함께))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "가족",
+              "upos": "NOUN",
+              "analysis": "가족/NNC"
+            },
+            {
+              "form": "6",
+              "upos": "NUM",
+              "analysis": "6/NNU"
+            },
+            {
+              "form": "명과",
+              "upos": "NOUN",
+              "analysis": "명/NNX+과/PAD"
+            },
+            {
+              "form": "함께",
+              "upos": "ADV",
+              "analysis": "함께/ADV"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-06",
+      "section_id": "09",
+      "section_title": "부사적 수식과 부가",
+      "title": "부사적 기능의 명사구",
+      "patterns": [
+        "시간 명사구 + 주절",
+        "장소·구간 명사구 + 주절"
+      ],
+      "criteria": "시간·기간·거리 등의 명사구 부가어는 NP-ADV로 표시한다. 같은 사격 표지의 선택 논항은 NP-COMP로 구별한다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "09-06-1",
+          "corpus": "sejong",
+          "split": "dev",
+          "sentence_id": "BGEO0320.xml-s02892",
+          "span": [
+            1,
+            5
+          ],
+          "text": "그전에는 이런 일도 있었다 .",
+          "tree": "(TOP (S (NP-ADV (NOUN 그전에는)) (NP-SBJ (DET 이런) (NOUN 일도)) (VP (VERB 있었다)) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "그전에는",
+              "upos": "NOUN",
+              "analysis": "그전/NNG+에/JKB+는/JX"
+            },
+            {
+              "form": "이런",
+              "upos": "DET",
+              "analysis": "이런/MM"
+            },
+            {
+              "form": "일도",
+              "upos": "NOUN",
+              "analysis": "일/NNG+도/JX"
+            },
+            {
+              "form": "있었다",
+              "upos": "VERB",
+              "analysis": "있/VV+었/EP+다/EF"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./SF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10-01",
+      "section_id": "10",
+      "section_title": "병렬과 부정",
+      "title": "명사구 병렬",
+      "patterns": [
+        "명사구-와/과 + 명사구",
+        "명사구 + 또는 + 명사구"
+      ],
+      "criteria": "단일 명사들의 병렬은 NP 아래 명사·접속사·명사를 직접 두는 평탄한 구조로 표시한다. 및·또는 등은 CCONJ 전단말로 나타낸다. 실제 여러 어절로 이루어진 병렬 성분은 각각의 NP 내부 구조를 보존한다. 동격·복합명사와 구별한다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "10-01-1",
+          "corpus": "sejong",
+          "split": "dev",
+          "sentence_id": "BGEO0077.xml-s03763",
+          "span": [
+            21,
+            23
+          ],
+          "text": "귀빈 및 외계인",
+          "tree": "(NP (NOUN 귀빈) (CCONJ 및) (NOUN 외계인))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "귀빈",
+              "upos": "NOUN",
+              "analysis": "귀빈/NNG"
+            },
+            {
+              "form": "및",
+              "upos": "CCONJ",
+              "analysis": "및/MAJ"
+            },
+            {
+              "form": "외계인",
+              "upos": "NOUN",
+              "analysis": "외계인/NNG"
+            }
+          ]
+        },
+        {
+          "id": "10-01-2",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "MH2_0116.TREE-s00012",
+          "span": [
+            15,
+            19
+          ],
+          "text": "2 개월 내지 3 개월",
+          "tree": "(NP (NP (NP (NUM 2)) (NOUN 개월)) (CCONJ 내지) (NP (NP (NUM 3)) (NOUN 개월)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "2",
+              "upos": "NUM",
+              "analysis": "2/nnc"
+            },
+            {
+              "form": "개월",
+              "upos": "NOUN",
+              "analysis": "개월/nbu"
+            },
+            {
+              "form": "내지",
+              "upos": "CCONJ",
+              "analysis": "내지/maj"
+            },
+            {
+              "form": "3",
+              "upos": "NUM",
+              "analysis": "3/nnc"
+            },
+            {
+              "form": "개월",
+              "upos": "NOUN",
+              "analysis": "개월/nbu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10-02",
+      "section_id": "10",
+      "section_title": "병렬과 부정",
+      "title": "동사구·절 병렬",
+      "patterns": [
+        "공유 주어 + 동사구-고 + 동사구",
+        "주어를 가진 절-고 + 주어를 가진 절"
+      ],
+      "criteria": "주어를 공유하는 술어구 병렬과 자체 주어를 가진 절 병렬을 구별한다. 병렬의 표면 순서와 공유 범위를 보존한다.",
+      "notes": [
+        "첫 용례는 동사구 병렬, 둘째는 각각 주어를 가진 절 병렬을 보인다."
+      ],
+      "families": [],
+      "examples": [
+        {
+          "id": "10-02-1",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "MH2_0068.TREE-s00032",
+          "span": [
+            7,
+            11
+          ],
+          "text": "탕이 되고 , 국이 된다",
+          "tree": "(VP (VP (NP-COMP (NOUN 탕이)) (VERB 되고) (PUNCT ,)) (VP (NP-COMP (NOUN 국이)) (VERB 된다)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "탕이",
+              "upos": "NOUN",
+              "analysis": "탕/ncn+이/jcc"
+            },
+            {
+              "form": "되고",
+              "upos": "VERB",
+              "analysis": "되/pvg+고/ecc"
+            },
+            {
+              "form": ",",
+              "upos": "PUNCT",
+              "analysis": ",/sp"
+            },
+            {
+              "form": "국이",
+              "upos": "NOUN",
+              "analysis": "국/ncn+이/jcc"
+            },
+            {
+              "form": "된다",
+              "upos": "VERB",
+              "analysis": "되/pvg+ㄴ다/ef"
+            }
+          ]
+        },
+        {
+          "id": "10-02-2",
+          "corpus": "kaist",
+          "split": "test",
+          "sentence_id": "MH2_0110.TREE-s00443",
+          "span": [
+            1,
+            5
+          ],
+          "text": "견장이 있고 벨트가 있다 .",
+          "tree": "(TOP (S (S (NP-SBJ (NOUN 견장이)) (ADJP (ADJ 있고))) (S (NP-SBJ (NOUN 벨트가)) (ADJP (ADJ 있다))) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "견장이",
+              "upos": "NOUN",
+              "analysis": "견장/ncn+이/jcs"
+            },
+            {
+              "form": "있고",
+              "upos": "ADJ",
+              "analysis": "있/paa+고/ecc"
+            },
+            {
+              "form": "벨트가",
+              "upos": "NOUN",
+              "analysis": "벨트/ncn+가/jcs"
+            },
+            {
+              "form": "있다",
+              "upos": "ADJ",
+              "analysis": "있/paa+다/ef"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./sf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10-03",
+      "section_id": "10",
+      "section_title": "병렬과 부정",
+      "title": "상이한 술어 범주의 병렬",
+      "patterns": [
+        "계사 술어 + 연결어미 + 형용사 술어",
+        "명사 술어-일 뿐만 아니라 + 명사 술어"
+      ],
+      "criteria": "서로 다른 범주의 술어는 허용되는 상위 층위에서 병렬한다. 계사문의 명사 술어 NP나 형용사 ADJP를 억지로 같은 품사로 바꾸지 않는다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "10-03-1",
+          "corpus": "sejong",
+          "split": "dev",
+          "sentence_id": "BGHO0409.xml-s01455",
+          "span": [
+            4,
+            8
+          ],
+          "text": "낙관주의적이고 , 자기 신뢰감이 높으며",
+          "tree": "(S (S (VP (VERB 낙관주의적이고))) (PUNCT ,) (NP-SBJ (NP (NOUN 자기)) (NOUN 신뢰감이)) (ADJP (ADJ 높으며)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "낙관주의적이고",
+              "upos": "VERB",
+              "analysis": "낙관주의/NNG+적/XSN+이/VCP+고/EC"
+            },
+            {
+              "form": ",",
+              "upos": "PUNCT",
+              "analysis": ",/SP"
+            },
+            {
+              "form": "자기",
+              "upos": "NOUN",
+              "analysis": "자기/NNG"
+            },
+            {
+              "form": "신뢰감이",
+              "upos": "NOUN",
+              "analysis": "신뢰감/NNG+이/JKS"
+            },
+            {
+              "form": "높으며",
+              "upos": "ADJ",
+              "analysis": "높/VA+으며/EC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10-04",
+      "section_id": "10",
+      "section_title": "병렬과 부정",
+      "title": "선행 부정",
+      "patterns": [
+        "안 + 술어",
+        "못 + 동사"
+      ],
+      "criteria": "선행 부정의 부사구를 실제 수식 술어에 부가한다. 못하다의 어휘 동사 용법과 부정 부사를 구별한다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "10-04-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGEO0292.xml-s01932",
+          "span": [
+            2,
+            3
+          ],
+          "text": "안 가",
+          "tree": "(VP (ADVP (ADV 안)) (VERB 가))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "안",
+              "upos": "ADV",
+              "analysis": "안/MAG"
+            },
+            {
+              "form": "가",
+              "upos": "VERB",
+              "analysis": "가/VV+아/EF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10-05",
+      "section_id": "10",
+      "section_title": "병렬과 부정",
+      "title": "후행 부정과 한정 표현",
+      "patterns": [
+        "동사-지 + 않다/못하다",
+        "명사구-밖에 + 부정 술어"
+      ],
+      "criteria": "후행 부정의 내포 술어와 보조 술어 계층을 유지한다. 밖에 표현의 실제 논항·부가어 기능을 사전과 문맥으로 구별한다.",
+      "notes": [],
+      "families": [
+        "Tvaax",
+        "Tvvax"
+      ],
+      "examples": [
+        {
+          "id": "10-05-1",
+          "corpus": "kaist",
+          "split": "dev",
+          "sentence_id": "MH2_0169.TREE-s00136",
+          "span": [
+            13,
+            17
+          ],
+          "text": "11 % 에 지나지 않았다",
+          "tree": "(VP (VP (NP-COMP (NUM 11) (SYM %) (ADP 에)) (VERB 지나지)) (AUX 않았다))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "11",
+              "upos": "NUM",
+              "analysis": "11/nnc"
+            },
+            {
+              "form": "%",
+              "upos": "SYM",
+              "analysis": "%25/su"
+            },
+            {
+              "form": "에",
+              "upos": "ADP",
+              "analysis": "에/jca"
+            },
+            {
+              "form": "지나지",
+              "upos": "VERB",
+              "analysis": "지나/pvg+지/ecx"
+            },
+            {
+              "form": "않았다",
+              "upos": "AUX",
+              "analysis": "않/px+았/ep+다/ef"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11-01",
+      "section_id": "11",
+      "section_title": "생략·단편·담화 표현",
+      "title": "주어·목적어 생략",
+      "patterns": [
+        "목적어 + 동사",
+        "주어 + 동사",
+        "선택된 명사구 보충어·보문 + 술어",
+        "별도의 표면 주어가 없는 술어구"
+      ],
+      "criteria": "실현된 논항과 술어만 출력하고 생략 주어·목적어는 추가하지 않는다. 주어가 없다는 이유로 남은 보충어를 주어로 바꾸지 않는다.",
+      "notes": [],
+      "families": [
+        "TA",
+        "TV",
+        "TNCO",
+        "Ts1V",
+        "Ts2A",
+        "Ts2V",
+        "TAdvA",
+        "Tvaax",
+        "Tvavx",
+        "Tnx1V",
+        "Tnx2V",
+        "Tvvax",
+        "Tvvvx",
+        "Tnx2LlV",
+        "Tnx2s3A",
+        "Tnx2s3V",
+        "Tnx1nx2V",
+        "Tnx2nx3A",
+        "Tnx2nx3V",
+        "Tnx1(sN)V",
+        "Tnx2(sN)A",
+        "Tnx2(sN)V",
+        "Tnx2Ls3lV",
+        "Tnx2nx3LlV",
+        "Tnx1nx2Ls3lV",
+        "Tnx2(sN)nx3A",
+        "Tnx2(sN)nx3V",
+        "Tnx2nx3Ls4lV",
+        "Tnx2nx3nx4LlV",
+        "Tnx2nx3nx4Ls5lV"
+      ],
+      "examples": [
+        {
+          "id": "11-01-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGEO0292.xml-s03856",
+          "span": [
+            1,
+            4
+          ],
+          "text": "이 손 놔요 .",
+          "tree": "(TOP (S (VP (NP-OBJ (DET 이) (NOUN 손)) (VERB 놔요)) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "이",
+              "upos": "DET",
+              "analysis": "이/MM"
+            },
+            {
+              "form": "손",
+              "upos": "NOUN",
+              "analysis": "손/NNG"
+            },
+            {
+              "form": "놔요",
+              "upos": "VERB",
+              "analysis": "놓/VV+아요/EF"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./SF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11-02",
+      "section_id": "11",
+      "section_title": "생략·단편·담화 표현",
+      "title": "술어 생략과 병렬 잔여 성분",
+      "patterns": [
+        "완전한 절 + 술어가 생략된 병렬 성분",
+        "계사가 생략된 명사 술어"
+      ],
+      "criteria": "null 삭제 뒤 남은 성분의 원래 기능·병렬 범위와 공유 술어 관계를 확인한다. 공허한 투사·중복 단항은 정리하되 계사 생략의 실제 서술 관계는 보존한다.",
+      "notes": [
+        "첫 병렬절의 억달러 뒤에는 계사 말단을 추가하지 않는다. 원본이 표시한 서술 관계의 VP--NP는 유지한다."
+      ],
+      "families": [],
+      "examples": [
+        {
+          "id": "11-02-1",
+          "corpus": "penn",
+          "split": "train",
+          "sentence_id": "303005.fid.utf8-s00016",
+          "span": [
+            1,
+            12
+          ],
+          "text": "99 년 미국의 온라인 소매는 360 억달러 , 유럽은 35 억달러였다 .",
+          "tree": "(TOP (S (NP-ADV (NUM 99) (NOUN 년)) (S (NP-SBJ (NP (PROPN 미국의)) (NP (NOUN 온라인) (NOUN 소매는))) (VP (NP (NUM 360) (NOUN 억달러)))) (PUNCT ,) (S (NP-SBJ (PROPN 유럽은)) (VP (NP (NUM 35) (VERB 억달러였다)))) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "99",
+              "upos": "NUM",
+              "analysis": "99/NNU"
+            },
+            {
+              "form": "년",
+              "upos": "NOUN",
+              "analysis": "년/NNX"
+            },
+            {
+              "form": "미국의",
+              "upos": "PROPN",
+              "analysis": "미국/NPR+의/PAN"
+            },
+            {
+              "form": "온라인",
+              "upos": "NOUN",
+              "analysis": "온라인/NNC"
+            },
+            {
+              "form": "소매는",
+              "upos": "NOUN",
+              "analysis": "소매/NNC+은/PAU"
+            },
+            {
+              "form": "360",
+              "upos": "NUM",
+              "analysis": "360/NNU"
+            },
+            {
+              "form": "억달러",
+              "upos": "NOUN",
+              "analysis": "억/NNU+달러/NNX"
+            },
+            {
+              "form": ",",
+              "upos": "PUNCT",
+              "analysis": ",/SCM"
+            },
+            {
+              "form": "유럽은",
+              "upos": "PROPN",
+              "analysis": "유럽/NPR+은/PAU"
+            },
+            {
+              "form": "35",
+              "upos": "NUM",
+              "analysis": "35/NNU"
+            },
+            {
+              "form": "억달러였다",
+              "upos": "VERB",
+              "analysis": "억/NNU+달러/NNX+이/CO+었/EPF+다/EFN"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./SFN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11-03",
+      "section_id": "11",
+      "section_title": "생략·단편·담화 표현",
+      "title": "단편문과 명사구 응답",
+      "patterns": [
+        "독립 명사구",
+        "의문문 + 명사구 응답"
+      ],
+      "criteria": "실제 단편은 원래 범주를 유지하며 문장처럼 보이게 하려고 술어·주어·빈 S를 추가하지 않는다. 단편 명사구에 근거 없는 논항 기능을 붙이지 않는다.",
+      "notes": [
+        "명사구 응답을 보이기 위한 단편이다. 가상의 S나 서술어를 추가하지 않는다."
+      ],
+      "families": [],
+      "examples": [
+        {
+          "id": "11-03-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGGO0358.xml-s00589",
+          "span": [
+            1,
+            5
+          ],
+          "text": "\" 오늘 밤 ? \"",
+          "tree": "(TOP (NP (PUNCT \") (NOUN 오늘) (NOUN 밤) (PUNCT ?) (PUNCT \")))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "\"",
+              "upos": "PUNCT",
+              "analysis": "\"/SS"
+            },
+            {
+              "form": "오늘",
+              "upos": "NOUN",
+              "analysis": "오늘/NNG"
+            },
+            {
+              "form": "밤",
+              "upos": "NOUN",
+              "analysis": "밤/NNG"
+            },
+            {
+              "form": "?",
+              "upos": "PUNCT",
+              "analysis": "?/SF"
+            },
+            {
+              "form": "\"",
+              "upos": "PUNCT",
+              "analysis": "\"/SS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11-04",
+      "section_id": "11",
+      "section_title": "생략·단편·담화 표현",
+      "title": "연결어미의 종결 용법",
+      "patterns": [
+        "술어-는데(요) + 문장 종결",
+        "절-는데 + 주절"
+      ],
+      "criteria": "연결어미의 종결 용법은 원본 문맥과 문장 경계로 확인한다. 후행 주절이 실제 존재하는 경우와 구별한다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "11-04-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGEO0292.xml-s02230",
+          "span": [
+            1,
+            4
+          ],
+          "text": "내가 뭘 잘못했는데요 ?",
+          "tree": "(TOP (S (NP-SBJ (PRON 내가)) (VP (NP-OBJ (PRON 뭘)) (VERB 잘못했는데요)) (PUNCT ?)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "내가",
+              "upos": "PRON",
+              "analysis": "내/NP+가/JKS"
+            },
+            {
+              "form": "뭘",
+              "upos": "PRON",
+              "analysis": "무엇/NP+ㄹ/JKO"
+            },
+            {
+              "form": "잘못했는데요",
+              "upos": "VERB",
+              "analysis": "잘못/NNG+하/XSV+았/EP+는데요/EF"
+            },
+            {
+              "form": "?",
+              "upos": "PUNCT",
+              "analysis": "?/SF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11-05",
+      "section_id": "11",
+      "section_title": "생략·단편·담화 표현",
+      "title": "접속부사와 문장 연결",
+      "patterns": [
+        "접속부사 + 절",
+        "절 + 접속부사 + 절"
+      ],
+      "criteria": "접속부사구는 ADVP로 표시하고 문장 연결 범위를 유지한다. 어절의 품사와 구범주를 구별한다. 명사구 병렬의 접속사는 NP의 직접 자식으로 둔다. 그래도·그러기에 등의 접속 용법은 문맥에서 실제 동사 활용형과 구별한다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "11-05-1",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "MH2_0072.TREE-s00501",
+          "span": [
+            1,
+            5
+          ],
+          "text": "그래서 그런 말이 있었다 .",
+          "tree": "(TOP (S (ADVP (CCONJ 그래서)) (NP-SBJ (DET 그런) (NOUN 말이)) (ADJP (ADJ 있었다)) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "그래서",
+              "upos": "CCONJ",
+              "analysis": "그래서/maj"
+            },
+            {
+              "form": "그런",
+              "upos": "DET",
+              "analysis": "그런/mmd"
+            },
+            {
+              "form": "말이",
+              "upos": "NOUN",
+              "analysis": "말/ncpa+이/jcs"
+            },
+            {
+              "form": "있었다",
+              "upos": "ADJ",
+              "analysis": "있/paa+었/ep+다/ef"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./sf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11-06",
+      "section_id": "11",
+      "section_title": "생략·단편·담화 표현",
+      "title": "삽입구와 목록 표지",
+      "patterns": [
+        "명사구 + 괄호 삽입구 + 나머지 절",
+        "목록 표지 + 절"
+      ],
+      "criteria": "삽입구 PRN과 목록 LST의 범위를 부호와 함께 보존한다. EU 같은 고유 명칭과 오일 같은 일반명사를 실제 용법에 맞게 구별한다.",
+      "notes": [
+        "삽입구의 괄호와 목록 번호의 범주를 각각 보인다. 목록 번호 1은 본문의 논항 수량과 구별한다."
+      ],
+      "families": [],
+      "examples": [
+        {
+          "id": "11-06-1",
+          "corpus": "penn",
+          "split": "train",
+          "sentence_id": "303001.fid.utf8-s00011",
+          "span": [
+            21,
+            25
+          ],
+          "text": "( 약 6 억원 )",
+          "tree": "(PRN (PUNCT -LRB-) (NP (DET 약) (NUM 6) (NOUN 억원)) (PUNCT -RRB-))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "(",
+              "upos": "PUNCT",
+              "analysis": "(/SLQ"
+            },
+            {
+              "form": "약",
+              "upos": "DET",
+              "analysis": "약/DAN"
+            },
+            {
+              "form": "6",
+              "upos": "NUM",
+              "analysis": "6/NNU"
+            },
+            {
+              "form": "억원",
+              "upos": "NOUN",
+              "analysis": "억/NNU+원/NNX"
+            },
+            {
+              "form": ")",
+              "upos": "PUNCT",
+              "analysis": ")/SRQ"
+            }
+          ]
+        },
+        {
+          "id": "11-06-2",
+          "corpus": "kaist",
+          "split": "train",
+          "sentence_id": "MH2_0173.TREE-s00278",
+          "span": [
+            1,
+            11
+          ],
+          "text": "1 각지로부터 온 동학접장 및 교도 천여 명 삼례역에 집결 .",
+          "tree": "(TOP (S (LST (NUM 1)) (NP-SBJ (NOUN 각지로부터) (VERB 온) (NP (NP (NOUN 동학접장) (CCONJ 및) (NOUN 교도)) (NP (NP (NOUN 천여)) (NOUN 명)))) (VP (NP-COMP (PROPN 삼례역에)) (NOUN 집결)) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "1",
+              "upos": "NUM",
+              "analysis": "1/nnc"
+            },
+            {
+              "form": "각지로부터",
+              "upos": "NOUN",
+              "analysis": "각지/ncn+로부터/jca"
+            },
+            {
+              "form": "온",
+              "upos": "VERB",
+              "analysis": "오/pvg+ㄴ/etm"
+            },
+            {
+              "form": "동학접장",
+              "upos": "NOUN",
+              "analysis": "동학/ncn+접장/ncn"
+            },
+            {
+              "form": "및",
+              "upos": "CCONJ",
+              "analysis": "및/maj"
+            },
+            {
+              "form": "교도",
+              "upos": "NOUN",
+              "analysis": "교도/ncn"
+            },
+            {
+              "form": "천여",
+              "upos": "NOUN",
+              "analysis": "천/nnc+여/xsn"
+            },
+            {
+              "form": "명",
+              "upos": "NOUN",
+              "analysis": "명/nbu"
+            },
+            {
+              "form": "삼례역에",
+              "upos": "PROPN",
+              "analysis": "삼례역/nq+에/jca"
+            },
+            {
+              "form": "집결",
+              "upos": "NOUN",
+              "analysis": "집결/ncpa"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./sf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11-07",
+      "section_id": "11",
+      "section_title": "생략·단편·담화 표현",
+      "title": "호격과 감탄 표현",
+      "patterns": [
+        "호격 명사구 + 절",
+        "감탄 표현 + 절"
+      ],
+      "criteria": "호격은 NP-VOC, 감탄 구성은 INTJ로 구별한다. 호격 명사구를 서술 술어의 주어로 자동 대응하지 않는다.",
+      "notes": [],
+      "families": [],
+      "examples": [
+        {
+          "id": "11-07-1",
+          "corpus": "sejong",
+          "split": "train",
+          "sentence_id": "BGGO0098.xml-s00766",
+          "span": [
+            1,
+            5
+          ],
+          "text": "민수야 , 잘 가 .",
+          "tree": "(TOP (S (NP-VOC (NP (PROPN 민수야)) (PUNCT ,)) (VP (ADVP (ADV 잘)) (VERB 가)) (PUNCT .)))",
+          "coverage": "positive",
+          "tokens": [
+            {
+              "form": "민수야",
+              "upos": "PROPN",
+              "analysis": "민수/NNP+야/JKV"
+            },
+            {
+              "form": ",",
+              "upos": "PUNCT",
+              "analysis": ",/SP"
+            },
+            {
+              "form": "잘",
+              "upos": "ADV",
+              "analysis": "잘/MAG"
+            },
+            {
+              "form": "가",
+              "upos": "VERB",
+              "analysis": "가/VV+아/EF"
+            },
+            {
+              "form": ".",
+              "upos": "PUNCT",
+              "analysis": "./SF"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "principles": [
+    {
+      "title": "구범주·문법 기능·계층",
+      "text": "구범주는 구성소의 종류를, 문법 기능은 그 구성소와 술어의 관계를 나타낸다. 주어는 S에, 목적어와 선택된 명사구·절 보충어는 해당 VP·ADJP에 둔다. 같은 표면 형태라도 실제 기능과 계층은 문맥에서 확인한다."
+    },
+    {
+      "title": "사전과 논항구조",
+      "text": "술어와 논항을 판정하기 전에 세종사전의 가능한 동형어 항목·어의·문형·하위 의미·논항 정보를 확인한다. 활용형의 원형, 파생 술어와 기저 명사, 본용언과 보조용언, 계사와 동형 어휘 동사를 구별한다. 사전의 논항 변수나 의미역, 격 표지 하나만으로 문법 기능을 결정하지 않는다. 어의의 확정도와 구조 판정을 구별한다."
+    },
+    {
+      "title": "주어·목적어·보충어·부가어",
+      "text": "명사구의 주어·목적어·보충어·부가어 기능은 NP-SBJ·NP-OBJ·NP-COMP·NP-ADV로 표시한다. 은/는이 붙은 성분도 문맥과 논항구조에 따라 해당 기능으로 표시한다. 호격어는 NP-VOC로 나타낸다. 기능이 확인되지 않는 성분을 임의로 주어나 목적어로 정하지 않는다."
+    },
+    {
+      "title": "절 논항과 명사 핵",
+      "text": "명사 핵이 없는 명사화절·의문절은 외부 기능에 따라 S-SBJ·S-OBJ·S-COMP로 표시한다. 그 술어의 목적어·보충어와 내부 주어를 절 범위에 포함한다. 실제 일반명사·의존명사 핵을 가진 NP와 그 수식절은 명사구 구조를 유지한다. 내포절의 논항과 상위 술어의 논항, 공유 논항, 시간·담화 성분을 구별한다."
+    },
+    {
+      "title": "관형 수식과 명사구",
+      "text": "독립된 주어 없이 명사를 수식하는 형용사 관형형은 ADJP로 표시한다. 자체 주어가 있는 형용사절은 S와 그 안의 ADJP를 구별하고, 동사 관계절은 S로 표시한다. DET·NUM은 명사구에 직접 부착하며, 부사 수식에는 실제 ADVP를 유지한다."
+    },
+    {
+      "title": "술어와 품사 표시",
+      "text": "어절은 종단에, UPOS는 그 바로 위 전단말에 한 번 표시한다. 형태소와 native XPOS는 어절에 대응하는 분석 정보로 보존한다. 계사가 포함된 단일 술어 어절도 해당 품사 전단말로 나타낸다. 실제 수식어·논항이 포함된 명사구와 바깥 VP·절의 관계는 유지한다. 복합동사는 VP로 표시한다."
+    },
+    {
+      "title": "부가절과 목적 표현",
+      "text": "시간·조건·이유·양보 등의 부가절은 실제 절 관계와 수식 범위에 따라 S로 표시한다. 후행 술어를 수식하는 -기 위해 목적 표현 전체는 ADVP로 묶고, 그 안에서 위해의 VERB와 명사화절·목적어 관계를 유지한다. 독립적인 어휘 동사 용법은 문맥에서 구별한다."
+    },
+    {
+      "title": "명사구 병렬과 문장 연결",
+      "text": "단일 명사들의 병렬은 NP 아래 명사·CCONJ·명사를 직접 두는 구조로 나타낸다. 여러 어절로 이루어진 병렬 성분은 각각의 NP 내부 구조를 유지한다. 접속부사구는 ADVP로 표시하고 문장 연결 범위를 보존한다. 어절의 품사와 구범주를 구별한다."
+    },
+    {
+      "title": "표면 성분과 필요한 계층",
+      "text": "출력은 관찰되는 표면 성분으로 구성하며 TOP 루트는 하나만 둔다. 표면에 없는 논항·술어나 빈말단을 추가하지 않는다. 실제 통사 관계를 나타내는 S–VP·S–ADJP, 명사구의 수식·논항 관계, 보조용언과 병렬의 계층을 유지한다. 같은 범주·기능·범위만 반복하는 단항은 한 층으로 표시한다."
+    },
+    {
+      "title": "인용과 문장부호",
+      "text": "한 인용 구간을 여닫는 따옴표는 같은 구 부모의 직접 자식으로 둔다. 부분 인용의 경계와 구성소 경계가 교차하면 해당 구의 계층을 재분석하여 인용 범위를 나타낸다. 인용 표지는 닫는 부호 뒤에 둔다. 최종 종결 부호는 가장 바깥 S에 직접 부착하고, 인용·괄호 내부 부호는 해당 범위를 유지한다. S가 없는 단편에 부호를 붙이기 위해 새 절을 만들지 않는다."
+    },
+    {
+      "title": "용례의 범위와 판정 근거",
+      "text": "용례에는 트리뱅크·분할·문장 ID·토큰 범위를 표시한다. 부분구조는 해당 구성소만 보여주며 문장을 새로 만들지 않는다. 대조 예문은 해당 분석으로 확정할 수 없는 용례로 구별한다. 술어·논항 판정의 사전 문형과 문맥 근거를 기록하고 어의의 확정도와 예측 여부를 구분한다."
+    }
+  ],
+  "references": [
+    {
+      "key": "han-han-ko:2001",
+      "authors": "Chung-Hye Han, Na-Rae Han, Eon-Suk Ko",
+      "year": 2001,
+      "title": "Bracketing Guidelines for Penn Korean TreeBank",
+      "publication": "IRCS Technical Report 01-10, University of Pennsylvania",
+      "url": "https://repository.upenn.edu/items/06da722a-130e-4753-a3af-fffa697e8097"
+    },
+    {
+      "authors": "Ann Bies, Mark Ferguson, Karen Katz, Robert MacIntyre",
+      "year": 1995,
+      "title": "Bracketing Guidelines for Treebank II Style",
+      "publication": "Penn Treebank Project",
+      "url": "https://svn.spraakdata.gu.se/repos/richard/pub/kl2013_web/penn-manual.pdf"
+    }
+  ],
+  "source_sha256": "4739b35e247a3da3c26ca320c8085fae9d818553b74fbb55d002845e0f3bc38f"
+}
