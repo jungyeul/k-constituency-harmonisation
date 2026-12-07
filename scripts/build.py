@@ -4,7 +4,7 @@ from html import escape
 from html.parser import HTMLParser
 import json,re,shutil,hashlib
 from import_guideline import import_guideline
-from trees import parse,labels,svg
+from trees import parse,labels,load_svg
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT
 TITLE='한국어 통합 구구조 지침';CORPUS={'sejong':'세종','kaist':'KAIST','penn':'Penn Korean','klue':'KLUE'}
 
@@ -68,13 +68,13 @@ def write(name,s): (OUT/name).write_text(s,encoding='utf-8')
 def example(x,number,total):
     root=parse(x['tree']);assert root.leaves()==[(t['upos'],t['form']) for t in x['tokens']]
     assert not any(t in {'ADCP','DANP','DNP','LV','CV'} or 'LV' in t.split('-')[1:] for t in labels(root))
-    ident=x['id'];filename=f'assets/trees/{ident}.svg';image,w,h=svg(x['tree'],x['text']);write(filename,image)
+    ident=x['id'];filename=f'assets/trees/{ident}.svg';w,h=load_svg(OUT/filename,x['tree']);asset_url=filename+'?v='+hashlib.sha256((OUT/filename).read_bytes()).hexdigest()[:12]
     contrast=x['coverage']=='contrast';title='대조 예문' if contrast else '예문';title+=f' {number}' if total>1 else ''
     meta=f'{CORPUS[x["corpus"]]} · {x["split"]} · <code>{escape(x["sentence_id"])}</code> · 토큰 {x["span"][0]}–{x["span"][1]}'
     native='세종' if x['corpus'] in {'sejong','klue'} else CORPUS[x['corpus']]
     analyses=''.join(f'<tr><th scope="row">{escape(t["form"])}</th><td><code>{escape(t["analysis"])}</code></td><td><code>{escape(t["upos"])}</code></td></tr>' for t in x['tokens'])
-    return f'''<article class="example{' contrast' if contrast else ''}" id="example-{ident}"><div class="example-heading"><h3>{title}</h3><a href="{filename}" download="{ident}.svg">그림 저장</a></div><p class="sentence">{escape(x['text'])}</p><p class="metadata">{meta}</p>
-<div class="tree-tools"><button type="button" data-fit="tree-{ident}" aria-pressed="false">전체 보기</button></div><div class="tree-frame" id="tree-{ident}" tabindex="0" role="region" aria-label="{escape(x['text'],quote=True)} 구구조 트리, 가로 이동 가능"><img src="{filename}" width="{w}" height="{h}" alt="{escape(x['text'],quote=True)} — 어절과 UPOS를 표시한 구구조 트리" loading="lazy"></div>
+    return f'''<article class="example{' contrast' if contrast else ''}" id="example-{ident}"><div class="example-heading"><h3>{title}</h3><a href="{asset_url}" download="{ident}.svg">그림 저장</a></div><p class="sentence">{escape(x['text'])}</p><p class="metadata">{meta}</p>
+<div class="tree-tools"><button type="button" data-fit="tree-{ident}" aria-pressed="false">전체 보기</button></div><div class="tree-frame" id="tree-{ident}" tabindex="0" role="region" aria-label="{escape(x['text'],quote=True)} 구구조 트리, 가로 이동 가능"><img src="{asset_url}" width="{w}" height="{h}" alt="{escape(x['text'],quote=True)} — 어절과 UPOS를 표시한 구구조 트리" loading="lazy"></div>
 <details class="analysis"><summary>괄호 표기와 형태소 분석</summary><div class="code-tools"><span>괄호 표기</span><button type="button" data-copy="brackets-{ident}">복사</button></div><pre id="brackets-{ident}"><code>{escape(x['tree'])}</code></pre><div class="table-frame"><table><caption>{native} 형태소 분석과 어절 UPOS</caption><thead><tr><th scope="col">어절</th><th scope="col">형태소와 XPOS</th><th scope="col">UPOS</th></tr></thead><tbody>{analyses}</tbody></table></div></details></article>'''
 
 def build():
@@ -116,5 +116,5 @@ def build():
     refs=''.join(f'<li>{escape(r["authors"])}. {r["year"]}. <a href="{escape(r["url"],quote=True)}">{escape(r["title"])}</a>. {escape(r["publication"])}.</li>' for r in content['references'])
     body=f'''<main class="reading" id="main"><a class="breadcrumb" href="index.html">문형 색인</a><div class="entry-title"><h1>자료와 참고 지침</h1></div><section class="section"><h2>지침서</h2><ul class="download-list"><li><a href="source/guidelines.pdf">한국어 통합 구구조 지침 PDF</a><span>트리 그림을 포함한 전체 지침</span></li><li><a href="source/guidelines.tex" download>TeX 원본</a><span>하나의 LaTeX 문서와 Forest 트리</span></li><li><a href="examples.txt">용례 텍스트</a><span>문장·출처·토큰 범위·괄호 표기</span></li></ul></section><section class="section"><h2>용례 읽기</h2><p>용례의 출처는 세종·KAIST·Penn Korean·KLUE로 표시합니다. 문장 ID와 토큰 범위를 함께 기록하며, 부분구조는 문장 안의 해당 구성소만 보여 줍니다. 대조 예문은 해당 분석으로 확정할 수 없는 용례를 뜻합니다.</p><p>그림의 아래층에는 어절과 UPOS를 표시합니다. 각 용례의 ‘괄호 표기와 형태소 분석’에서 같은 트리의 괄호 표기와 해당 자료의 형태소·XPOS를 확인할 수 있습니다.</p></section><section class="section"><h2>참고 지침</h2><ol class="source-list">{refs}</ol></section><section class="section"><h2>함께 보기</h2><p><a href="https://jungyeul.github.io/k-ud-deprel/">다시 쓰는 한국어 UD 주석 지침</a></p><p><a href="https://github.com/jungyeul/k-constituency-harmonisation">구구조 지침 GitHub 저장소</a></p></section></main>'''
     write('resources.html',page('자료와 참고 지침',body,'resources'));write('examples.txt','\n\n'.join(texts)+'\n')
-    inventory={'sections':len(sections),'entries':len(items),'examples':sum(len(x['examples']) for x in items),'source_sha256':content['source_sha256'],'pages':['index.html','principles.html','notation.html','resources.html']+[f'guide-{x["id"]}.html' for x in items]};write('site-manifest.json',json.dumps(inventory,ensure_ascii=False,indent=2)+'\n');print(f'Built {len(inventory["pages"])} HTML pages and 88 SVG trees in the repository root.')
+    inventory={'sections':len(sections),'entries':len(items),'examples':sum(len(x['examples']) for x in items),'source_sha256':content['source_sha256'],'pages':['index.html','principles.html','notation.html','resources.html']+[f'guide-{x["id"]}.html' for x in items]};write('site-manifest.json',json.dumps(inventory,ensure_ascii=False,indent=2)+'\n');print(f'Built {len(inventory["pages"])} HTML pages and verified 88 Forest SVG trees in the repository root.')
 if __name__=='__main__':build()

@@ -40,6 +40,22 @@ python3 scripts/check_site.py
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
+## 트리 그림 갱신
+
+트리 그림은 실제 LaTeX Forest 조판을 거쳐 SVG로 만듭니다. 구범주와 어절에는 명조체를, UPOS에는 작은 회색 글꼴을 사용합니다. 한글을 포함한 모든 글자는 SVG 내부의 벡터 윤곽으로 저장하므로 브라우저의 글꼴 설치 상태에 영향을 받지 않습니다.
+
+그림을 다시 생성하려면 `latex`, `dvipdfmx`, KoTeX와 Forest가 포함된 TeX 환경이 필요합니다. 기존의 LaTeX → DVI → PDF 흐름을 사용합니다.
+
+```sh
+python3 -m venv .venv-render
+.venv-render/bin/python -m pip install -r requirements-render.txt
+.venv-render/bin/python scripts/render_forest.py
+python3 scripts/build.py
+python3 scripts/check_site.py
+```
+
+변환기는 원본 괄호 구조에서 모든 구범주·품사·어절과 부모–자식 관계를 보존합니다. 실제 조판된 PDF의 글자와 연결선 개수도 검사합니다. 긴 가지가 글자에 겹치면 Forest의 정렬을 조정하고, 최종 SVG에서 선과 글자의 겹침이나 가지끼리의 교차가 없는지 검사한 뒤 저장합니다. 원본 구조와 검증 정보는 SVG의 메타데이터에 기록하며, 웹페이지에서는 원래 괄호 표기와 형태소·XPOS를 그대로 확인할 수 있습니다.
+
 ## 자료 구성
 
 | 경로 | 내용 |
@@ -55,7 +71,8 @@ python3 -m http.server 8000 --bind 127.0.0.1
 | `content/examples.json` | 용례의 출처·범위·트리·형태소 분석 |
 | `content/editorial.json` | 웹 적용 원칙과 현행 기준의 간결한 설명 |
 | `content/guidelines.json` | 원본에서 추출한 문형별 웹 자료 |
-| `scripts/` | 문형 추출, 웹페이지·트리 생성과 검증 |
+| `scripts/` | 문형 추출, 웹페이지·Forest SVG 생성과 검증 |
+| `requirements-render.txt` | 그림 재생성에 사용하는 Python 의존성 |
 | `web/` | CSS·JavaScript 원본 |
 
 트리 그림은 저장된 괄호 트리를 직접 그립니다. 생성 과정에서 구문 구조를 추정하거나 변경하지 않습니다. 용례의 종단·UPOS는 해당 어절·UPOS 정보와 정확히 일치해야 합니다. TeX와 PDF를 갱신할 때에는 둘을 함께 교체합니다.

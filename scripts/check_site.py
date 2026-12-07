@@ -8,7 +8,7 @@ import json
 import re
 import xml.etree.ElementTree as ET
 
-from trees import parse
+from trees import parse, validate_svg
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT
@@ -84,11 +84,12 @@ def main():
         svg = ET.parse(SITE / 'assets/trees' / f"{ex['id']}.svg").getroot()
         ns = {'s': 'http://www.w3.org/2000/svg'}
         assert svg.find('s:title', ns) is not None and svg.find('s:desc', ns) is not None
-        svg_leaves = [node.text for node in svg.findall('s:text', ns) if node.get('class') == 'word']
+        annotation = validate_svg(svg, ex['tree'])
+        assert annotation['edge_glyph_overlaps'] == annotation['edge_crossings'] == 0, ex['id']
+        svg_leaves = [node['label'] for node in annotation['nodes'] if node['role'] == 'word']
         assert svg_leaves == [word for tag, word in leaves], ex['id']
-        for node in svg.findall('s:text', ns):
-            assert 0 < float(node.get('x')) < float(svg.get('width')), ex['id']
-            assert 0 < float(node.get('y')) < float(svg.get('height')), ex['id']
+        svg_pos = [node['label'] for node in annotation['nodes'] if node['role'] == 'pos']
+        assert svg_pos == [tag for tag, word in leaves], ex['id']
     assert (SITE / 'source/guidelines.pdf').read_bytes().startswith(b'%PDF-')
     assert sha256((ROOT / 'source/guidelines.tex').read_bytes()).hexdigest() == manifest['source_sha256']
     print('Checked 81 pages, all local links and anchors, 88 exact trees, source downloads and current-guideline prose.')

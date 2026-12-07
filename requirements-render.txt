@@ -1,0 +1,2 @@
+# Only required when regenerating the Forest SVG graphics.
+PyMuPDF==1.26.6
