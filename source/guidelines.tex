@@ -73,7 +73,7 @@
 
 주어는 S에, 목적어와 선택된 명사구·절 보충어는 해당 VP·ADJP에 둔다. N0·N1 등의 사전 변수, 의미역 또는 격 표지 하나만으로 문법 기능을 정하지 않는다. 은/는이 붙어도 주어·목적어·부가어의 기능이 확인되면 NP-SBJ·NP-OBJ·NP-ADV를 사용한다. NP-TPC와 NP-SBJ-TPC 같은 화제 전용 지표는 사용하지 않는다. 기능이 확인되지 않는 성분을 임의로 주어나 목적어로 확정하지 않는다.
 
-명사 핵이 없는 명사화절·의문절은 외부 기능에 따라 S-SBJ·S-OBJ·S-COMP로 표시한다. 명사화 어미가 붙은 어절뿐 아니라 그 술어에 속하는 목적어·보충어와 내부 주어까지 절 범위에 포함한다. 상위 술어의 수신자·동반자, 공유 논항, 시간·담화 성분을 단순 인접 때문에 내포절로 옮기지 않는다. 실제 일반명사·의존명사 핵을 가진 NP와 계사 술어의 수식어·논항을 포함한 명사구는 유지한다. 기능 지표 없는 NP가 긍정 계사가 포함된 단일 VERB 어절만 감쌀 때에는 그 NP만 생략한다. 계사문의 구체적인 표시 조건은 \ref{guide-01-08}절을 따른다.
+명사 핵이 없는 명사화절·의문절은 외부 기능에 따라 S-SBJ·S-OBJ·S-COMP로 표시한다. 명사화 어미가 붙은 어절뿐 아니라 그 술어에 속하는 목적어·보충어와 내부 주어까지 절 범위에 포함한다. 명사화된 어절의 UPOS는 NOUN으로 표시하며, 절 내부의 VP·ADJP와 그 논항·수식 관계는 유지한다. 상위 술어의 수신자·동반자, 공유 논항, 시간·담화 성분을 단순 인접 때문에 내포절로 옮기지 않는다. 실제 일반명사·의존명사 핵을 가진 NP와 계사 술어의 수식어·논항을 포함한 명사구는 유지한다. 기능 지표 없는 NP가 긍정 계사가 포함된 단일 VERB 어절만 감쌀 때에는 그 NP만 생략한다. 계사문의 구체적인 표시 조건은 \ref{guide-01-08}절을 따른다.
 
 독립된 주어 없이 명사를 수식하는 형용사 관형형은 ADJP로 표시한다. 자체 주어가 있는 형용사절은 S와 그 안의 ADJP를 구별한다. 동사 관계절은 S로 표시하며, 핵 명사와 그 관계를 해석하되 빈 연산자나 흔적을 출력하지 않는다. 관형사와 수사는 DET·NUM 전단말로 표시하고 명사구 내부에 직접 둔다. 통합 출력에서는 DANP를 사용하지 않는다. 관형사를 수식하는 부사구 ADVP와 실제 명사구 내부 구조는 보존한다. 접속부사구도 ADVP로 표시하고 ADCP는 사용하지 않는다. 명사 병렬의 및·또는 등은 별도 구로 감싸지 않고 NP 아래 CCONJ 전단말로 직접 둔다. 원래 명사 품사인 겸은 NOUN을 유지한다.
 
@@ -1622,7 +1622,7 @@ for tree={font=\footnotesize, align=center, s sep=3mm, l sep=4mm, inner sep=1pt,
 \begin{description}
 \item[문형] 명사화절-기/음-이/가 + 술어
 \item[문형] 의문절-이/가 + 술어
-\item[판정] 명사 핵이 없는 주어절은 S-SBJ로 표시한다. 내부 주어·목적어·보충어를 해당 술어와 함께 포함하고 명사화만을 위한 NP나 같은 범위의 S를 덧씌우지 않는다.
+\item[판정] 명사 핵이 없는 주어절은 S-SBJ로 표시한다. 내부 주어·목적어·보충어를 해당 술어와 함께 포함하고 명사화만을 위한 NP나 같은 범위의 S를 덧씌우지 않는다. 어절 기반 표시에서는 명사화된 어절의 UPOS를 \texttt{NOUN}으로 표시하며, 절 내부의 동사구 \texttt{VP}·형용사구 \texttt{ADJP}와 그 논항·수식 관계를 유지한다. 이에 따라 \texttt{VP}·\texttt{ADJP} 아래에 \texttt{NOUN} 전단말이 올 수 있다. 품사는 어절 바로 위에 한 번만 표시하고 \texttt{VERB}에서 \texttt{NOUN}으로 대응시키는 품사 층은 추가하지 않는다. 이 원리는 명사화된 목적어절·보충어절에도 적용한다.
 \end{description}
 
 \noindent{\small 관련 트리 패밀리: \texttt{T\allowbreak{}s0\allowbreak{}A}, \texttt{T\allowbreak{}s0\allowbreak{}V}, \texttt{T\allowbreak{}s0\allowbreak{}Adv\allowbreak{}V}, \texttt{T\allowbreak{}s0\allowbreak{}nx2\allowbreak{}A}, \texttt{T\allowbreak{}s0\allowbreak{}nx2\allowbreak{}V}, \texttt{T\allowbreak{}nx0\allowbreak{}s\allowbreak{}(\allowbreak{}s2\allowbreak{}A\allowbreak{})}, \texttt{T\allowbreak{}nx0\allowbreak{}s\allowbreak{}(\allowbreak{}s2\allowbreak{}V\allowbreak{})}, \texttt{T\allowbreak{}s0\allowbreak{}s\allowbreak{}(\allowbreak{}nx2\allowbreak{}A\allowbreak{})}, \texttt{T\allowbreak{}s0\allowbreak{}s\allowbreak{}(\allowbreak{}nx2\allowbreak{}V\allowbreak{})}, \texttt{T\allowbreak{}s0\allowbreak{}nx2\allowbreak{}nx3L\allowbreak{}lV}, \texttt{T\allowbreak{}nx0\allowbreak{}s\allowbreak{}(\allowbreak{}s2\allowbreak{}nx3\allowbreak{}A\allowbreak{})}}. 
@@ -1669,6 +1669,8 @@ for tree={font=\footnotesize, align=center, s sep=3mm, l sep=4mm, inner sep=1pt,
 \end{adjustbox}
 \end{center}
 \end{minipage}
+
+\noindent 예문에서 이해하기가는 \texttt{NOUN} 전단말로 표시한다. 이해하다의 목적어 그 개념을과 부사어 바로를 같은 \texttt{VP} 안에 포함한다.
 
 \subsection{절 목적어}
 \label{guide-05-02}

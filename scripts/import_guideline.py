@@ -30,7 +30,7 @@ def import_guideline(tex,examples,editorial):
         entry.update(editorial.get('items',{}).get(ident,{}));items.append(entry);group['items'].append(ident)
     assert len(sections)==11 and len(items)==77 and sum(len(x['examples']) for x in items)==88
     assert set(examples)=={x['id'] for x in items}
-    return {'title':'한국어 통합 구구조 지침','updated':'2026-12-08','sections':sections,'items':items,'principles':editorial['principles'],'references':editorial['references'],'source_sha256':hashlib.sha256(text.encode()).hexdigest()}
+    return {'title':'한국어 통합 구구조 지침','updated':'2026-12-15','sections':sections,'items':items,'principles':editorial['principles'],'references':editorial['references'],'source_sha256':hashlib.sha256(text.encode()).hexdigest()}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--tex',type=Path,default=Path('source/guidelines.tex'));p.add_argument('--examples',type=Path,default=Path('content/examples.json'));p.add_argument('--editorial',type=Path,default=Path('content/editorial.json'));p.add_argument('--output',type=Path,default=Path('content/guidelines.json'));a=p.parse_args()
