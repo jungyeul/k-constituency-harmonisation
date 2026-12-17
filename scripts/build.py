@@ -5,6 +5,7 @@ from html.parser import HTMLParser
 import json,re,shutil,hashlib
 from import_guideline import import_guideline
 from trees import parse,labels,load_svg
+from experiments import build_experiments
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT
 TITLE='한국어 통합 구구조 지침';CORPUS={'sejong':'세종','kaist':'KAIST','penn':'Penn Korean','klue':'KLUE'}
 
@@ -55,7 +56,7 @@ class Text(HTMLParser):
 def plain(s):return Text(inline(s)).text
 
 def page(title,body,current='',description='한국어 구구조의 문형별 판정 기준과 실제 트리뱅크 용례.'):
-    nav=[('index.html#patterns','문형 색인','index'),('principles.html','적용 원칙','principles'),('notation.html','범주와 기능','notation'),('resources.html','자료','resources')]
+    nav=[('index.html#patterns','문형 색인','index'),('principles.html','적용 원칙','principles'),('notation.html','범주와 기능','notation'),('experiments.html','실험 결과','experiments'),('resources.html','자료','resources')]
     links=''.join(f'<a href="{url}"'+(' aria-current="page"' if current==key else '')+f'>{label}</a>' for url,label,key in nav)
     return f'''<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)} | {TITLE}</title><meta name="description" content="{escape(description,quote=True)}"><meta name="color-scheme" content="light"><link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script></head>
@@ -80,7 +81,7 @@ def example(x,number,total):
 def build():
     content=import_guideline(ROOT/'source/guidelines.tex',json.loads((ROOT/'content/examples.json').read_text()),json.loads((ROOT/'content/editorial.json').read_text()));(ROOT/'content/guidelines.json').write_text(json.dumps(content,ensure_ascii=False,indent=2)+'\n')
     OUT.mkdir(exist_ok=True);(OUT/'assets/trees').mkdir(parents=True,exist_ok=True)
-    for name in ('style.css','app.js'):shutil.copy2(ROOT/'web'/name,OUT/'assets'/name)
+    for name in ('style.css','app.js','experiments.js'):shutil.copy2(ROOT/'web'/name,OUT/'assets'/name)
     (OUT/'.nojekyll').write_text('');items=content['items'];byid={x['id']:x for x in items};sections=content['sections']
     sections_nav=''.join(f'<li><a href="#section-{s["id"]}">{escape(s["title"])}</a></li>' for s in sections)
     groups=[]
@@ -90,7 +91,7 @@ def build():
             x=byid[key];text=' '.join([x['title'],*map(plain,x['patterns']),plain(x['criteria']),*(e['text'] for e in x['examples']),*(e['tree'] for e in x['examples'])]);num='.'.join(str(int(q)) for q in key.split('-'))
             lis.append(f'<li class="topic" data-search="{escape(text,quote=True)}"><a href="guide-{key}.html"><span class="topic-number">{num}</span><span>{escape(x["title"])}</span></a></li>')
         groups.append(f'<section class="topic-group section" id="section-{s["id"]}"><div class="section-heading"><h2>{escape(s["title"])}</h2><span class="metadata">{len(s["items"])}개 항목</span></div><ul class="topic-list">'+''.join(lis)+'</ul></section>')
-    body=f'''<main class="shell" id="main"><div class="hero"><p class="eyebrow">Korean constituency guidelines</p><h1>{TITLE}</h1><p>한국어 문장의 구범주, 문법 기능과 구성소의 계층 관계를 설명합니다.<br class="wide-only">문형별 판정 기준과 트리뱅크의 실제 용례를 살펴볼 수 있습니다.</p><div class="hero-links"><a href="principles.html">적용 원칙 읽기</a><a href="source/guidelines.pdf">PDF 전체 보기</a><a href="source/guidelines.tex" download>TeX 원본</a></div></div>
+    body=f'''<main class="shell" id="main"><div class="hero"><p class="eyebrow">Korean constituency guidelines</p><h1>{TITLE}</h1><p>한국어 문장의 구범주, 문법 기능과 구성소의 계층 관계를 설명합니다.<br class="wide-only">문형별 판정 기준과 트리뱅크의 실제 용례를 살펴볼 수 있습니다.</p><div class="hero-links"><a href="principles.html">적용 원칙 읽기</a><a href="source/guidelines.pdf">PDF 전체 보기</a><a href="source/guidelines.tex" download>TeX 원본</a><a href="experiments.html">실험 결과</a></div></div>
 <section class="browse" aria-labelledby="browse-title"><h2 id="browse-title">문형 찾아보기</h2><ul class="section-nav">{sections_nav}</ul></section>
 <section id="patterns" aria-labelledby="patterns-title"><div class="section-heading search-heading"><h2 id="patterns-title">문형 색인</h2><p id="search-count" class="metadata" aria-live="polite">77개 항목 · 88개 용례</p></div><form class="search" role="search" action="index.html"><label for="search">문형·구범주·예문 검색</label><div class="search-input"><input id="search" name="q" type="search" autocomplete="off" placeholder="예: 명사화, NP-OBJ, 따옴표" aria-describedby="search-count"><button type="reset" id="clear-search">지우기</button></div></form><p id="no-results" hidden>일치하는 항목이 없습니다. 다른 문형이나 예문으로 검색해 보세요.</p><div id="topic-groups">{''.join(groups)}</div></section></main>'''
     write('index.html',page(TITLE,body,'index'))
@@ -116,5 +117,6 @@ def build():
     refs=''.join(f'<li>{escape(r["authors"])}. {r["year"]}. <a href="{escape(r["url"],quote=True)}">{escape(r["title"])}</a>. {escape(r["publication"])}.</li>' for r in content['references'])
     body=f'''<main class="reading" id="main"><a class="breadcrumb" href="index.html">문형 색인</a><div class="entry-title"><h1>자료와 참고 지침</h1></div><section class="section"><h2>지침서</h2><ul class="download-list"><li><a href="source/guidelines.pdf">한국어 통합 구구조 지침 PDF</a><span>트리 그림을 포함한 전체 지침</span></li><li><a href="source/guidelines.tex" download>TeX 원본</a><span>하나의 LaTeX 문서와 Forest 트리</span></li><li><a href="examples.txt">용례 텍스트</a><span>문장·출처·토큰 범위·괄호 표기</span></li></ul></section><section class="section"><h2>용례 읽기</h2><p>용례의 출처는 세종·KAIST·Penn Korean·KLUE로 표시합니다. 문장 ID와 토큰 범위를 함께 기록하며, 부분구조는 문장 안의 해당 구성소만 보여 줍니다. 대조 예문은 해당 분석으로 확정할 수 없는 용례를 뜻합니다.</p><p>그림의 아래층에는 어절과 UPOS를 표시합니다. 각 용례의 ‘괄호 표기와 형태소 분석’에서 같은 트리의 괄호 표기와 해당 자료의 형태소·XPOS를 확인할 수 있습니다.</p></section><section class="section"><h2>참고 지침</h2><ol class="source-list">{refs}</ol></section><section class="section"><h2>함께 보기</h2><p><a href="https://jungyeul.github.io/k-ud-deprel/">다시 쓰는 한국어 UD 주석 지침</a></p><p><a href="https://github.com/jungyeul/k-constituency-harmonisation">구구조 지침 GitHub 저장소</a></p></section></main>'''
     write('resources.html',page('자료와 참고 지침',body,'resources'));write('examples.txt','\n\n'.join(texts)+'\n')
-    inventory={'sections':len(sections),'entries':len(items),'examples':sum(len(x['examples']) for x in items),'source_sha256':content['source_sha256'],'pages':['index.html','principles.html','notation.html','resources.html']+[f'guide-{x["id"]}.html' for x in items]};write('site-manifest.json',json.dumps(inventory,ensure_ascii=False,indent=2)+'\n');print(f'Built {len(inventory["pages"])} HTML pages and verified 88 Forest SVG trees in the repository root.')
+    build_experiments(ROOT,page)
+    inventory={'sections':len(sections),'entries':len(items),'examples':sum(len(x['examples']) for x in items),'source_sha256':content['source_sha256'],'pages':['index.html','principles.html','notation.html','resources.html','experiments.html']+[f'guide-{x["id"]}.html' for x in items]};write('site-manifest.json',json.dumps(inventory,ensure_ascii=False,indent=2)+'\n');print(f'Built {len(inventory["pages"])} HTML pages and verified 88 Forest SVG trees in the repository root.')
 if __name__=='__main__':build()

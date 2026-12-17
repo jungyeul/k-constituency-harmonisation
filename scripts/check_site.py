@@ -52,7 +52,7 @@ def main():
     assert (manifest['sections'], manifest['entries'], manifest['examples']) == (11, 77, 88)
     names = set(manifest['pages'])
     assert names == {p.name for p in SITE.glob('*.html')}
-    assert len(names) == 81
+    assert len(names) == 82
     pages = {name: Page((SITE / name).read_text()) for name in names}
     for name, page in pages.items():
         assert 'main' in page.ids, name
@@ -72,6 +72,21 @@ def main():
                 assert unquote(url.fragment) in pages[target.name].ids, (name, link)
         for img in page.images:
             assert img.get('alt') and int(img['width']) > 0 and int(img['height']) > 0, name
+    results = json.loads((SITE / 'results/final-v12.json').read_text())
+    assert results == json.loads((ROOT / 'content/experiments.json').read_text())
+    rows = results['results']
+    keys = {(r['corpus'],r['condition'],r['system']) for r in rows}
+    assert len(rows) == len(keys) == 18
+    assert results['verification']['mlp_predictions_and_references_verified']
+    for r in rows:
+        assert r['seed'] == 1111 and r['training_passes'] == 10
+        for score in r['scores'].values():
+            assert abs(score['f1'] - 200*score['matched']/(score['gold']+score['predicted'])) < 1e-10
+    import csv
+    with (SITE / 'results/final-v12.csv').open(newline='') as handle:
+        assert len(list(csv.DictReader(handle))) == 72
+    assert 'experiments.html' in pages['index.html'].links
+    assert 'experiments.html' in pages['resources.html'].links
     examples = [ex for item in content['items'] for ex in item['examples']]
     assert len({ex['id'] for ex in examples}) == 88
     assert Counter(ex['coverage'] for ex in examples) == {'positive': 86, 'contrast': 2}
@@ -92,7 +107,7 @@ def main():
         assert svg_pos == [tag for tag, word in leaves], ex['id']
     assert (SITE / 'source/guidelines.pdf').read_bytes().startswith(b'%PDF-')
     assert sha256((ROOT / 'source/guidelines.tex').read_bytes()).hexdigest() == manifest['source_sha256']
-    print('Checked 81 pages, all local links and anchors, 88 exact trees, source downloads and current-guideline prose.')
+    print('Checked 82 pages, all local links and anchors, 88 exact trees, source downloads and current-guideline prose.')
 
 
 if __name__ == '__main__':

@@ -1,6 +1,6 @@
 # 한국어 통합 구구조 지침
 
-[온라인 지침](https://jungyeul.github.io/k-constituency-harmonisation/) · [한국어 UD 지침](https://jungyeul.github.io/k-ud-deprel/)
+[온라인 지침](https://jungyeul.github.io/k-constituency-harmonisation/) · [최종 실험 결과](https://jungyeul.github.io/k-constituency-harmonisation/experiments.html) · [한국어 UD 지침](https://jungyeul.github.io/k-ud-deprel/)
 
 한국어 구범주, 문법 기능과 구성소의 계층 관계를 설명하는 지침입니다. 11개 절의 77개 문형 항목에 판정 기준과 실제 트리뱅크 용례 88개를 제공합니다.
 
@@ -21,6 +21,9 @@
 | `principles.html` | 적용 원칙 |
 | `notation.html` | 구범주와 문법 기능 |
 | `resources.html` | 지침서와 참고 자료 |
+| `experiments.html` | v12 최종 실험 결과와 평가 설정 |
+| `content/experiments.json` | 검증된 18개 최종 평가 기록 |
+| `results/final-v12.{json,csv}` | 점수·구성소 수·선택 회차 내려받기 |
 | `assets/` | 스타일·검색 기능·트리 SVG |
 | `source/guidelines.tex` | 지침의 단일 LaTeX 원본 |
 | `source/guidelines.pdf` | 해당 원본의 PDF |

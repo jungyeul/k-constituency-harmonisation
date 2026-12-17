@@ -1,0 +1,971 @@
+{
+  "release": "k-synt-guide-v12",
+  "input": "canonical morphemes with frozen predicted native XPOS",
+  "seed": 1111,
+  "training_passes": 10,
+  "checkpoint_selection": {
+    "source_specific_and_harmonised_single": "best target development full-label punctuation-excluded F1",
+    "harmonised_pooled": "best unweighted mean of the three development full-label punctuation-excluded F1 scores"
+  },
+  "evaluation": {
+    "evalb": "pinned EVALB-SPMRL executable after reference-mask punctuation removal",
+    "jp_evalb": "bundled jp-shared-v2 constituent matching with punctuation retained",
+    "with_functions": "complete phrase labels preserved using reversible category IDs",
+    "without_functions": "remove the suffix after the first hyphen",
+    "preterminals": "excluded from constituent scores",
+    "administrative_roots": "normalized and excluded",
+    "averaging": "micro-averaged labeled bracketing F1 over all test sentences"
+  },
+  "implementation_sha256": {
+    "scripts/evaluate_label_variants.py": "0540be134686a5b8b12d4fc5771fabd03d7e48cdb05fab3571c0063b08f954e4",
+    "scripts/evaluate_saved_parses.py": "cb920d1d993d3db2038a58d5d62109cdbe70aadd87aef5b8edabbcc64d1f048f",
+    "support/spmrl/evaluation/jp_evalb.py": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e",
+    "support/spmrl/evaluation/EVALB_SPMRL/evalb.c": "faa9e6749213af67d485f8ef76cad1d93c62be4990ddcf3a8647303db5fcf4c2"
+  },
+  "results": [
+    {
+      "sentences": 4051,
+      "tokens": 50456,
+      "punctuation_tokens": 8051,
+      "punctuation_only_sentences": 0,
+      "evalb_scored_sentences": 4051,
+      "scores": {
+        "evalb_with_functions": {
+          "matched": 69140,
+          "gold": 80704,
+          "predicted": 78784,
+          "precision": 87.7589358245329,
+          "recall": 85.67109436954797,
+          "f1": 86.7024478330658
+        },
+        "jp_evalb_with_functions": {
+          "matched": 70389,
+          "gold": 82127,
+          "predicted": 80265,
+          "precision": 87.69575780227994,
+          "recall": 85.70750179599888,
+          "f1": 86.69023104586432
+        },
+        "evalb_without_functions": {
+          "matched": 71610,
+          "gold": 80704,
+          "predicted": 78784,
+          "precision": 90.89409017059302,
+          "recall": 88.73166137985726,
+          "f1": 89.79985955056179
+        },
+        "jp_evalb_without_functions": {
+          "matched": 72868,
+          "gold": 82127,
+          "predicted": 80265,
+          "precision": 90.78427708216533,
+          "recall": 88.72599754039476,
+          "f1": 89.74333711020248
+        }
+      },
+      "corpus": "sejong",
+      "condition": "source-specific",
+      "system": "td",
+      "checkpoint_epoch": 8,
+      "seed": 1111,
+      "training_passes": 10,
+      "input_sha256": {
+        "gold": "7354b2df3fc7fc2b6408ec0f7daeae3c9a8a2ae2aabdaf4b314aacca9de81eb6",
+        "predicted": "0eae826665791aef04f10a79588e24148655a7b97bfacc7c551856f4c773e5fe",
+        "metadata": "8f31e08e139410353a2b9ca4f735f915c68901b428e1994f9b6865e2dae322b2"
+      }
+    },
+    {
+      "sentences": 4051,
+      "tokens": 50456,
+      "punctuation_tokens": 8051,
+      "punctuation_only_sentences": 0,
+      "evalb_scored_sentences": 4051,
+      "scores": {
+        "evalb_with_functions": {
+          "matched": 72438,
+          "gold": 80704,
+          "predicted": 79539,
+          "precision": 91.07230415267982,
+          "recall": 89.75763283108644,
+          "f1": 90.41018952465943
+        },
+        "jp_evalb_with_functions": {
+          "matched": 73735,
+          "gold": 82127,
+          "predicted": 81110,
+          "precision": 90.9074096905437,
+          "recall": 89.78167959379985,
+          "f1": 90.341037877442
+        },
+        "evalb_without_functions": {
+          "matched": 73873,
+          "gold": 80704,
+          "predicted": 79539,
+          "precision": 92.87645054627289,
+          "recall": 91.53573552735924,
+          "f1": 92.20121939803923
+        },
+        "jp_evalb_without_functions": {
+          "matched": 75194,
+          "gold": 82127,
+          "predicted": 81110,
+          "precision": 92.70620145481445,
+          "recall": 91.55819645183679,
+          "f1": 92.12862279997795
+        }
+      },
+      "corpus": "sejong",
+      "condition": "source-specific",
+      "system": "bu",
+      "checkpoint_epoch": 8,
+      "seed": 1111,
+      "training_passes": 10,
+      "input_sha256": {
+        "gold": "7354b2df3fc7fc2b6408ec0f7daeae3c9a8a2ae2aabdaf4b314aacca9de81eb6",
+        "predicted": "e04ffaee5b1541cee7b5a6a5eb6d61f8ee750cbbb18ecf21e42fd053f484de9f",
+        "metadata": "8f31e08e139410353a2b9ca4f735f915c68901b428e1994f9b6865e2dae322b2"
+      }
+    },
+    {
+      "sentences": 4051,
+      "tokens": 50456,
+      "punctuation_tokens": 8051,
+      "punctuation_only_sentences": 0,
+      "evalb_scored_sentences": 4051,
+      "scores": {
+        "evalb_with_functions": {
+          "matched": 41964,
+          "gold": 53614,
+          "predicted": 52215,
+          "precision": 80.36771042803792,
+          "recall": 78.27060096243518,
+          "f1": 79.30529439000652
+        },
+        "jp_evalb_with_functions": {
+          "matched": 41769,
+          "gold": 53616,
+          "predicted": 52216,
+          "precision": 79.99272253715337,
+          "recall": 77.90398388540734,
+          "f1": 78.93453775795601
+        },
+        "evalb_without_functions": {
+          "matched": 43353,
+          "gold": 53614,
+          "predicted": 52215,
+          "precision": 83.02786555587475,
+          "recall": 80.86134218674226,
+          "f1": 81.93028375965
+        },
+        "jp_evalb_without_functions": {
+          "matched": 43161,
+          "gold": 53616,
+          "predicted": 52216,
+          "precision": 82.65857208518462,
+          "recall": 80.50022381378693,
+          "f1": 81.56512208027817
+        }
+      },
+      "corpus": "sejong",
+      "condition": "harmonised-single",
+      "system": "td",
+      "checkpoint_epoch": 10,
+      "seed": 1111,
+      "training_passes": 10,
+      "input_sha256": {
+        "gold": "710b5f4cbd59d1573adae79cc06defbd643dfcdb23886a55f4621e2b775a972a",
+        "predicted": "1172ed9285f4e0fb73a19bc9d0a0dd07ca19babc3fa0ad8f0fa856128be87edd",
+        "metadata": "c4b4075e4294a65e7d6b66a7184f20c4cd8daa0079097a3909a495dc32b22612"
+      }
+    },
+    {
+      "sentences": 4051,
+      "tokens": 50456,
+      "punctuation_tokens": 8051,
+      "punctuation_only_sentences": 0,
+      "evalb_scored_sentences": 4051,
+      "scores": {
+        "evalb_with_functions": {
+          "matched": 43551,
+          "gold": 53614,
+          "predicted": 52793,
+          "precision": 82.49389123558048,
+          "recall": 81.23064871115753,
+          "f1": 81.85739659984776
+        },
+        "jp_evalb_with_functions": {
+          "matched": 43383,
+          "gold": 53616,
+          "predicted": 52793,
+          "precision": 82.17566722860985,
+          "recall": 80.91427931960608,
+          "f1": 81.5400952926914
+        },
+        "evalb_without_functions": {
+          "matched": 44747,
+          "gold": 53614,
+          "predicted": 52793,
+          "precision": 84.75934309472846,
+          "recall": 83.46140933338307,
+          "f1": 84.10536900767806
+        },
+        "jp_evalb_without_functions": {
+          "matched": 44577,
+          "gold": 53616,
+          "predicted": 52793,
+          "precision": 84.43733070672248,
+          "recall": 83.14122649955237,
+          "f1": 83.78426636844628
+        }
+      },
+      "corpus": "sejong",
+      "condition": "harmonised-single",
+      "system": "bu",
+      "checkpoint_epoch": 10,
+      "seed": 1111,
+      "training_passes": 10,
+      "input_sha256": {
+        "gold": "710b5f4cbd59d1573adae79cc06defbd643dfcdb23886a55f4621e2b775a972a",
+        "predicted": "d6c6549ff10a4f03c8ba3cebfe9c6ac823adfef2412005b0330f9638a312e14e",
+        "metadata": "c4b4075e4294a65e7d6b66a7184f20c4cd8daa0079097a3909a495dc32b22612"
+      }
+    },
+    {
+      "sentences": 4051,
+      "tokens": 50456,
+      "punctuation_tokens": 8051,
+      "punctuation_only_sentences": 0,
+      "evalb_scored_sentences": 4051,
+      "scores": {
+        "evalb_with_functions": {
+          "matched": 42557,
+          "gold": 53614,
+          "predicted": 52837,
+          "precision": 80.543937013835,
+          "recall": 79.37665535121424,
+          "f1": 79.95603611051094
+        },
+        "jp_evalb_with_functions": {
+          "matched": 42387,
+          "gold": 53616,
+          "predicted": 52843,
+          "precision": 80.21308404140568,
+          "recall": 79.05662488809311,
+          "f1": 79.63065593327009
+        },
+        "evalb_without_functions": {
+          "matched": 43970,
+          "gold": 53614,
+          "predicted": 52837,
+          "precision": 83.21819936786721,
+          "recall": 82.01216100272318,
+          "f1": 82.61077866811961
+        },
+        "jp_evalb_without_functions": {
+          "matched": 43802,
+          "gold": 53616,
+          "predicted": 52843,
+          "precision": 82.89082754574872,
+          "recall": 81.69576245896748,
+          "f1": 82.28895631181958
+        }
+      },
+      "corpus": "sejong",
+      "condition": "harmonised-pooled",
+      "system": "td",
+      "checkpoint_epoch": 10,
+      "seed": 1111,
+      "training_passes": 10,
+      "input_sha256": {
+        "gold": "710b5f4cbd59d1573adae79cc06defbd643dfcdb23886a55f4621e2b775a972a",
+        "predicted": "34ada65ca44841f7278878be0efce1746bde377b1d2badb03d188f3ef6a08cbb",
+        "metadata": "c4b4075e4294a65e7d6b66a7184f20c4cd8daa0079097a3909a495dc32b22612"
+      }
+    },
+    {
+      "sentences": 4051,
+      "tokens": 50456,
+      "punctuation_tokens": 8051,
+      "punctuation_only_sentences": 0,
+      "evalb_scored_sentences": 4051,
+      "scores": {
+        "evalb_with_functions": {
+          "matched": 43807,
+          "gold": 53614,
+          "predicted": 52925,
+          "precision": 82.77184695323571,
+          "recall": 81.70813593464393,
+          "f1": 82.23655187302302
+        },
+        "jp_evalb_with_functions": {
+          "matched": 43672,
+          "gold": 53616,
+          "predicted": 52926,
+          "precision": 82.5152099157314,
+          "recall": 81.45329752312742,
+          "f1": 81.98081507762197
+        },
+        "evalb_without_functions": {
+          "matched": 44935,
+          "gold": 53614,
+          "predicted": 52925,
+          "precision": 84.9031648559282,
+          "recall": 83.8120640131309,
+          "f1": 84.35408629703677
+        },
+        "jp_evalb_without_functions": {
+          "matched": 44798,
+          "gold": 53616,
+          "predicted": 52926,
+          "precision": 84.64270868760156,
+          "recall": 83.55341689048045,
+          "f1": 84.09453548835201
+        }
+      },
+      "corpus": "sejong",
+      "condition": "harmonised-pooled",
+      "system": "bu",
+      "checkpoint_epoch": 10,
+      "seed": 1111,
+      "training_passes": 10,
+      "input_sha256": {
+        "gold": "710b5f4cbd59d1573adae79cc06defbd643dfcdb23886a55f4621e2b775a972a",
+        "predicted": "dda5b01ec80c1fd7cb8967d07888e40ea091acc9355392c8c0888369147f665f",
+        "metadata": "c4b4075e4294a65e7d6b66a7184f20c4cd8daa0079097a3909a495dc32b22612"
+      }
+    },
+    {
+      "sentences": 2287,
+      "tokens": 28366,
+      "punctuation_tokens": 3109,
+      "punctuation_only_sentences": 0,
+      "evalb_scored_sentences": 2287,
+      "scores": {
+        "evalb_with_functions": {
+          "matched": 31316,
+          "gold": 35692,
+          "predicted": 35282,
+          "precision": 88.75914063828581,
+          "recall": 87.73954947887482,
+          "f1": 88.24640009017386
+        },
+        "jp_evalb_with_functions": {
+          "matched": 31315,
+          "gold": 35692,
+          "predicted": 35284,
+          "precision": 88.75127536560481,
+          "recall": 87.73674773058389,
+          "f1": 88.24109558160505
+        },
+        "evalb_without_functions": {
+          "matched": 31316,
+          "gold": 35692,
+          "predicted": 35282,
+          "precision": 88.75914063828581,
+          "recall": 87.73954947887482,
+          "f1": 88.24640009017386
+        },
+        "jp_evalb_without_functions": {
+          "matched": 31315,
+          "gold": 35692,
+          "predicted": 35284,
+          "precision": 88.75127536560481,
+          "recall": 87.73674773058389,
+          "f1": 88.24109558160505
+        }
+      },
+      "corpus": "kaist",
+      "condition": "source-specific",
+      "system": "td",
+      "checkpoint_epoch": 7,
+      "seed": 1111,
+      "training_passes": 10,
+      "input_sha256": {
+        "gold": "27de9a9a3f4d79822857332c28b62d04e7e8a64d66b3795cd7acadf71b008c67",
+        "predicted": "e9fb387703eb1c94fe1effe4c23ba7991376434e1ed15a3b70993e7186dc5270",
+        "metadata": "37ca72cb656605deed3a1237e307d1ee15f0d43bf1427ce82975c4ac62deb6c9"
+      }
+    },
+    {
+      "sentences": 2287,
+      "tokens": 28366,
+      "punctuation_tokens": 3109,
+      "punctuation_only_sentences": 0,
+      "evalb_scored_sentences": 2287,
+      "scores": {
+        "evalb_with_functions": {
+          "matched": 31981,
+          "gold": 35692,
+          "predicted": 35440,
+          "precision": 90.23984198645599,
+          "recall": 89.60271209234563,
+          "f1": 89.92014845639093
+        },
+        "jp_evalb_with_functions": {
+          "matched": 31979,
+          "gold": 35692,
+          "predicted": 35441,
+          "precision": 90.23165260573911,
+          "recall": 89.59710859576376,
+          "f1": 89.91326107432556
+        },
+        "evalb_without_functions": {
+          "matched": 31982,
+          "gold": 35692,
+          "predicted": 35440,
+          "precision": 90.24266365688487,
+          "recall": 89.60551384063656,
+          "f1": 89.92296013046168
+        },
+        "jp_evalb_without_functions": {
+          "matched": 31980,
+          "gold": 35692,
+          "predicted": 35441,
+          "precision": 90.23447419655201,
+          "recall": 89.59991034405469,
+          "f1": 89.91607270886931
+        }
+      },
+      "corpus": "kaist",
+      "condition": "source-specific",
+      "system": "bu",
+      "checkpoint_epoch": 6,
+      "seed": 1111,
+      "training_passes": 10,
+      "input_sha256": {
+        "gold": "27de9a9a3f4d79822857332c28b62d04e7e8a64d66b3795cd7acadf71b008c67",
+        "predicted": "9510b87a80b016a205c5caed226d4a719f3e1b26095c2ab2920e67d7d68f73ae",
+        "metadata": "37ca72cb656605deed3a1237e307d1ee15f0d43bf1427ce82975c4ac62deb6c9"
+      }
+    },
+    {
+      "sentences": 2287,
+      "tokens": 28366,
+      "punctuation_tokens": 3109,
+      "punctuation_only_sentences": 0,
+      "evalb_scored_sentences": 2287,
+      "scores": {
+        "evalb_with_functions": {
+          "matched": 26293,
+          "gold": 34130,
+          "predicted": 33451,
+          "precision": 78.60153657588712,
+          "recall": 77.03779665983006,
+          "f1": 77.81181101197082
+        },
+        "jp_evalb_with_functions": {
+          "matched": 26279,
+          "gold": 34130,
+          "predicted": 33456,
+          "precision": 78.54794356767097,
+          "recall": 76.99677702900674,
+          "f1": 77.76462581007901
+        },
+        "evalb_without_functions": {
+          "matched": 27726,
+          "gold": 34130,
+          "predicted": 33451,
+          "precision": 82.88541448686138,
+          "recall": 81.23644887196015,
+          "f1": 82.0526479335908
+        },
+        "jp_evalb_without_functions": {
+          "matched": 27711,
+          "gold": 34130,
+          "predicted": 33456,
+          "precision": 82.82819225251076,
+          "recall": 81.19249926750659,
+          "f1": 82.00218980262184
+        }
+      },
+      "corpus": "kaist",
+      "condition": "harmonised-single",
+      "system": "td",
+      "checkpoint_epoch": 6,
+      "seed": 1111,
+      "training_passes": 10,
+      "input_sha256": {
+        "gold": "779e97b6865e6e2430c450f280e7933d7b6d48fdbbee7b329abd6cb229b71c0d",
+        "predicted": "fa6cfc056cf453b1e27e871150dd97684667232b05ce2119dc5415843200505e",
+        "metadata": "bcd15468b010b58a3e08d14600b751a33642f10f1f52f259674ed13e23c1ec29"
+      }
+    },
+    {
+      "sentences": 2287,
+      "tokens": 28366,
+      "punctuation_tokens": 3109,
+      "punctuation_only_sentences": 0,
+      "evalb_scored_sentences": 2287,
+      "scores": {
+        "evalb_with_functions": {
+          "matched": 27583,
+          "gold": 34130,
+          "predicted": 33541,
+          "precision": 82.23666557347724,
+          "recall": 80.81746264283622,
+          "f1": 81.52088782491762
+        },
+        "jp_evalb_with_functions": {
+          "matched": 27570,
+          "gold": 34130,
+          "predicted": 33541,
+          "precision": 82.19790703914612,
+          "recall": 80.77937298564314,
+          "f1": 81.48246664006739
+        },
+        "evalb_without_functions": {
+          "matched": 28865,
+          "gold": 34130,
+          "predicted": 33541,
+          "precision": 86.05885334366894,
+          "recall": 84.57368883680047,
+          "f1": 85.30980774630196
+        },
+        "jp_evalb_without_functions": {
+          "matched": 28852,
+          "gold": 34130,
+          "predicted": 33541,
+          "precision": 86.02009480933782,
+          "recall": 84.53559917960739,
+          "f1": 85.27138656145173
+        }
+      },
+      "corpus": "kaist",
+      "condition": "harmonised-single",
+      "system": "bu",
+      "checkpoint_epoch": 5,
+      "seed": 1111,
+      "training_passes": 10,
+      "input_sha256": {
+        "gold": "779e97b6865e6e2430c450f280e7933d7b6d48fdbbee7b329abd6cb229b71c0d",
+        "predicted": "92eaee1b200c8cafc6b1e9aeffd5a433e46c0278db39656c0d1b52bd7db4d88f",
+        "metadata": "bcd15468b010b58a3e08d14600b751a33642f10f1f52f259674ed13e23c1ec29"
+      }
+    },
+    {
+      "sentences": 2287,
+      "tokens": 28366,
+      "punctuation_tokens": 3109,
+      "punctuation_only_sentences": 0,
+      "evalb_scored_sentences": 2287,
+      "scores": {
+        "evalb_with_functions": {
+          "matched": 26962,
+          "gold": 34130,
+          "predicted": 34161,
+          "precision": 78.92626094083897,
+          "recall": 78.99794901845884,
+          "f1": 78.9620887086146
+        },
+        "jp_evalb_with_functions": {
+          "matched": 26955,
+          "gold": 34130,
+          "predicted": 34165,
+          "precision": 78.89653153812381,
+          "recall": 78.97743920304717,
+          "f1": 78.93696463869976
+        },
+        "evalb_without_functions": {
+          "matched": 28356,
+          "gold": 34130,
+          "predicted": 34161,
+          "precision": 83.00693773601475,
+          "recall": 83.08233225900968,
+          "f1": 83.04461788522646
+        },
+        "jp_evalb_without_functions": {
+          "matched": 28349,
+          "gold": 34130,
+          "predicted": 34165,
+          "precision": 82.97673057222303,
+          "recall": 83.061822443598,
+          "f1": 83.01925470385827
+        }
+      },
+      "corpus": "kaist",
+      "condition": "harmonised-pooled",
+      "system": "td",
+      "checkpoint_epoch": 10,
+      "seed": 1111,
+      "training_passes": 10,
+      "input_sha256": {
+        "gold": "779e97b6865e6e2430c450f280e7933d7b6d48fdbbee7b329abd6cb229b71c0d",
+        "predicted": "3bbd1c26adf4c85234945ea4d9a28c15c1aa198ff508573548defa483898357b",
+        "metadata": "bcd15468b010b58a3e08d14600b751a33642f10f1f52f259674ed13e23c1ec29"
+      }
+    },
+    {
+      "sentences": 2287,
+      "tokens": 28366,
+      "punctuation_tokens": 3109,
+      "punctuation_only_sentences": 0,
+      "evalb_scored_sentences": 2287,
+      "scores": {
+        "evalb_with_functions": {
+          "matched": 27767,
+          "gold": 34130,
+          "predicted": 34001,
+          "precision": 81.66524513984882,
+          "recall": 81.35657779079989,
+          "f1": 81.510619248213
+        },
+        "jp_evalb_with_functions": {
+          "matched": 27745,
+          "gold": 34130,
+          "predicted": 34001,
+          "precision": 81.6005411605541,
+          "recall": 81.29211837093466,
+          "f1": 81.44603778015882
+        },
+        "evalb_without_functions": {
+          "matched": 29043,
+          "gold": 34130,
+          "predicted": 34001,
+          "precision": 85.41807593894298,
+          "recall": 85.09522414298272,
+          "f1": 85.25634439535601
+        },
+        "jp_evalb_without_functions": {
+          "matched": 29021,
+          "gold": 34130,
+          "predicted": 34001,
+          "precision": 85.35337195964824,
+          "recall": 85.03076472311749,
+          "f1": 85.19176292730181
+        }
+      },
+      "corpus": "kaist",
+      "condition": "harmonised-pooled",
+      "system": "bu",
+      "checkpoint_epoch": 10,
+      "seed": 1111,
+      "training_passes": 10,
+      "input_sha256": {
+        "gold": "779e97b6865e6e2430c450f280e7933d7b6d48fdbbee7b329abd6cb229b71c0d",
+        "predicted": "6813c6c2eea70ca6de0ff2046676c8e940a5ec8e783f87e58642d394dfcfd195",
+        "metadata": "bcd15468b010b58a3e08d14600b751a33642f10f1f52f259674ed13e23c1ec29"
+      }
+    },
+    {
+      "sentences": 685,
+      "tokens": 17354,
+      "punctuation_tokens": 1721,
+      "punctuation_only_sentences": 0,
+      "evalb_scored_sentences": 685,
+      "scores": {
+        "evalb_with_functions": {
+          "matched": 18392,
+          "gold": 22903,
+          "predicted": 22662,
+          "precision": 81.15788544700379,
+          "recall": 80.30389032004541,
+          "f1": 80.72862943048392
+        },
+        "jp_evalb_with_functions": {
+          "matched": 18320,
+          "gold": 22903,
+          "predicted": 22679,
+          "precision": 80.77957581903964,
+          "recall": 79.98952102344671,
+          "f1": 80.38260716949674
+        },
+        "evalb_without_functions": {
+          "matched": 19109,
+          "gold": 22903,
+          "predicted": 22662,
+          "precision": 84.32177212955608,
+          "recall": 83.43448456534078,
+          "f1": 83.87578185010425
+        },
+        "jp_evalb_without_functions": {
+          "matched": 19025,
+          "gold": 22903,
+          "predicted": 22679,
+          "precision": 83.88817849111513,
+          "recall": 83.06772038597563,
+          "f1": 83.47593348251503
+        }
+      },
+      "corpus": "penn",
+      "condition": "source-specific",
+      "system": "td",
+      "checkpoint_epoch": 10,
+      "seed": 1111,
+      "training_passes": 10,
+      "input_sha256": {
+        "gold": "ec4b2c16e31ffca09af6feb6629646cee7852af1d521ec1b9ce714b87c68e565",
+        "predicted": "723b14fe8688f74844f1015961af5475e5b33f2a76afc4994aaecf9b18ddf281",
+        "metadata": "1d2ac2a62c9484e76938bb7ed298a529467bd422432d3c08d05a303bf19b2031"
+      }
+    },
+    {
+      "sentences": 685,
+      "tokens": 17354,
+      "punctuation_tokens": 1721,
+      "punctuation_only_sentences": 0,
+      "evalb_scored_sentences": 685,
+      "scores": {
+        "evalb_with_functions": {
+          "matched": 19633,
+          "gold": 22903,
+          "predicted": 22515,
+          "precision": 87.19964468132356,
+          "recall": 85.72239444614243,
+          "f1": 86.45470958650755
+        },
+        "jp_evalb_with_functions": {
+          "matched": 19605,
+          "gold": 22903,
+          "predicted": 22516,
+          "precision": 87.07141588203943,
+          "recall": 85.60013971968738,
+          "f1": 86.32950967656707
+        },
+        "evalb_without_functions": {
+          "matched": 20022,
+          "gold": 22903,
+          "predicted": 22515,
+          "precision": 88.927381745503,
+          "recall": 87.4208618958215,
+          "f1": 88.16768682020344
+        },
+        "jp_evalb_without_functions": {
+          "matched": 19995,
+          "gold": 22903,
+          "predicted": 22516,
+          "precision": 88.80351749866762,
+          "recall": 87.302973409597,
+          "f1": 88.04685263876351
+        }
+      },
+      "corpus": "penn",
+      "condition": "source-specific",
+      "system": "bu",
+      "checkpoint_epoch": 10,
+      "seed": 1111,
+      "training_passes": 10,
+      "input_sha256": {
+        "gold": "ec4b2c16e31ffca09af6feb6629646cee7852af1d521ec1b9ce714b87c68e565",
+        "predicted": "904b2eb070c1405a58b068edaeadcf1bc26dceefbf155fac5039aec2b0c3ed70",
+        "metadata": "1d2ac2a62c9484e76938bb7ed298a529467bd422432d3c08d05a303bf19b2031"
+      }
+    },
+    {
+      "sentences": 685,
+      "tokens": 17354,
+      "punctuation_tokens": 1723,
+      "punctuation_only_sentences": 0,
+      "evalb_scored_sentences": 685,
+      "scores": {
+        "evalb_with_functions": {
+          "matched": 14741,
+          "gold": 19315,
+          "predicted": 18480,
+          "precision": 79.76731601731602,
+          "recall": 76.31892311674864,
+          "f1": 78.00502711998942
+        },
+        "jp_evalb_with_functions": {
+          "matched": 14703,
+          "gold": 19315,
+          "predicted": 18482,
+          "precision": 79.55307867113949,
+          "recall": 76.12218483044266,
+          "f1": 77.7998253829669
+        },
+        "evalb_without_functions": {
+          "matched": 15471,
+          "gold": 19315,
+          "predicted": 18480,
+          "precision": 83.71753246753246,
+          "recall": 80.098369143153,
+          "f1": 81.86797195396217
+        },
+        "jp_evalb_without_functions": {
+          "matched": 15428,
+          "gold": 19315,
+          "predicted": 18482,
+          "precision": 83.47581430581106,
+          "recall": 79.8757442402278,
+          "f1": 81.63610868587455
+        }
+      },
+      "corpus": "penn",
+      "condition": "harmonised-single",
+      "system": "td",
+      "checkpoint_epoch": 8,
+      "seed": 1111,
+      "training_passes": 10,
+      "input_sha256": {
+        "gold": "b614f2714fff3b885f698814f9ca7576beea6f371a1752782fecd0b8e66db0f6",
+        "predicted": "645b105374653241ce16d088f3f087dd9c5253ed68c4351200636452af17f8a0",
+        "metadata": "5ebf6fd35118f4dbb0951b78a2db2aa19ad3768e7b9cfcbda7b5665344e64831"
+      }
+    },
+    {
+      "sentences": 685,
+      "tokens": 17354,
+      "punctuation_tokens": 1723,
+      "punctuation_only_sentences": 0,
+      "evalb_scored_sentences": 685,
+      "scores": {
+        "evalb_with_functions": {
+          "matched": 16344,
+          "gold": 19315,
+          "predicted": 19124,
+          "precision": 85.46329219828488,
+          "recall": 84.61817240486668,
+          "f1": 85.0386326387263
+        },
+        "jp_evalb_with_functions": {
+          "matched": 16294,
+          "gold": 19315,
+          "predicted": 19124,
+          "precision": 85.20184061911733,
+          "recall": 84.3593062386746,
+          "f1": 84.77848018939099
+        },
+        "evalb_without_functions": {
+          "matched": 16676,
+          "gold": 19315,
+          "predicted": 19124,
+          "precision": 87.19933068395733,
+          "recall": 86.33704374838209,
+          "f1": 86.76604490231276
+        },
+        "jp_evalb_without_functions": {
+          "matched": 16626,
+          "gold": 19315,
+          "predicted": 19124,
+          "precision": 86.93787910478979,
+          "recall": 86.07817758219001,
+          "f1": 86.50589245297745
+        }
+      },
+      "corpus": "penn",
+      "condition": "harmonised-single",
+      "system": "bu",
+      "checkpoint_epoch": 7,
+      "seed": 1111,
+      "training_passes": 10,
+      "input_sha256": {
+        "gold": "b614f2714fff3b885f698814f9ca7576beea6f371a1752782fecd0b8e66db0f6",
+        "predicted": "5676a9bf1791727458ef2c121a9fac41cca9609eb42ef1e981871ee245a637c4",
+        "metadata": "5ebf6fd35118f4dbb0951b78a2db2aa19ad3768e7b9cfcbda7b5665344e64831"
+      }
+    },
+    {
+      "sentences": 685,
+      "tokens": 17354,
+      "punctuation_tokens": 1723,
+      "punctuation_only_sentences": 0,
+      "evalb_scored_sentences": 685,
+      "scores": {
+        "evalb_with_functions": {
+          "matched": 15962,
+          "gold": 19315,
+          "predicted": 19282,
+          "precision": 82.7818691007157,
+          "recall": 82.6404348951592,
+          "f1": 82.71109153561157
+        },
+        "jp_evalb_with_functions": {
+          "matched": 15952,
+          "gold": 19315,
+          "predicted": 19283,
+          "precision": 82.72571695275631,
+          "recall": 82.58866166192078,
+          "f1": 82.6571324939116
+        },
+        "evalb_without_functions": {
+          "matched": 16470,
+          "gold": 19315,
+          "predicted": 19282,
+          "precision": 85.41645057566643,
+          "recall": 85.27051514367072,
+          "f1": 85.34342047309376
+        },
+        "jp_evalb_without_functions": {
+          "matched": 16458,
+          "gold": 19315,
+          "predicted": 19283,
+          "precision": 85.34978997044028,
+          "recall": 85.20838726378463,
+          "f1": 85.27903000155449
+        }
+      },
+      "corpus": "penn",
+      "condition": "harmonised-pooled",
+      "system": "td",
+      "checkpoint_epoch": 10,
+      "seed": 1111,
+      "training_passes": 10,
+      "input_sha256": {
+        "gold": "b614f2714fff3b885f698814f9ca7576beea6f371a1752782fecd0b8e66db0f6",
+        "predicted": "cab0b99267d93e26014f548af6348de6ba33204b06970ff8273078da290cb008",
+        "metadata": "5ebf6fd35118f4dbb0951b78a2db2aa19ad3768e7b9cfcbda7b5665344e64831"
+      }
+    },
+    {
+      "sentences": 685,
+      "tokens": 17354,
+      "punctuation_tokens": 1723,
+      "punctuation_only_sentences": 0,
+      "evalb_scored_sentences": 685,
+      "scores": {
+        "evalb_with_functions": {
+          "matched": 16475,
+          "gold": 19315,
+          "predicted": 19206,
+          "precision": 85.78048526502134,
+          "recall": 85.29640176028992,
+          "f1": 85.5377586251655
+        },
+        "jp_evalb_with_functions": {
+          "matched": 16466,
+          "gold": 19315,
+          "predicted": 19206,
+          "precision": 85.73362490888265,
+          "recall": 85.24980585037535,
+          "f1": 85.49103086628072
+        },
+        "evalb_without_functions": {
+          "matched": 16817,
+          "gold": 19315,
+          "predicted": 19206,
+          "precision": 87.5611787982922,
+          "recall": 87.06704633704375,
+          "f1": 87.31341346278653
+        },
+        "jp_evalb_without_functions": {
+          "matched": 16804,
+          "gold": 19315,
+          "predicted": 19206,
+          "precision": 87.49349161720296,
+          "recall": 86.99974113383381,
+          "f1": 87.24591781106409
+        }
+      },
+      "corpus": "penn",
+      "condition": "harmonised-pooled",
+      "system": "bu",
+      "checkpoint_epoch": 10,
+      "seed": 1111,
+      "training_passes": 10,
+      "input_sha256": {
+        "gold": "b614f2714fff3b885f698814f9ca7576beea6f371a1752782fecd0b8e66db0f6",
+        "predicted": "abef1aaee850f757af06a184a6fa9ea5d4b665ce6f0ee40cbdc27c0974c71c90",
+        "metadata": "5ebf6fd35118f4dbb0951b78a2db2aa19ad3768e7b9cfcbda7b5665344e64831"
+      }
+    }
+  ],
+  "verification": {
+    "mlp_predictions_and_references_verified": true,
+    "verified_at_utc": "2026-12-17T06:44:59.176820+00:00",
+    "evaluation_records": 18,
+    "selected_models": 14,
+    "unique_verified_files": 58,
+    "method": "Live completed-run records, selected model hashes, and SHA-256 of every final test prediction, reference and metadata file."
+  }
+}
